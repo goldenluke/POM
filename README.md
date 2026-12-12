@@ -6,8 +6,6 @@ A questão central é: **quantos históricos são necessários para reproduzir o
 
 ## Artigos
 
-[Acessar o PDF completo](Teoria Matemática dos Perfis de Obstrução Minimax.pdf)
-
 O documento reúne dois manuscritos em português, com resumos em inglês:
 
 ### 1. Teoria Matemática dos Perfis de Obstrução Minimax
