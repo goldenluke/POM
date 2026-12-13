@@ -1,0 +1,42 @@
+201bn 41 1 36000 15:00:00 12/04/2018
+201bn.dat 16 468.1(-27149)/bpm 16 0 10299 29797 0 HR
+201bn.dat 16 10/unknown 16 0 -32768 0 0 HR_1/3
+201bn.dat 16 10/unknown 16 0 -32768 0 0 HR_2/3
+201bn.dat 16 10/unknown 16 0 -32768 0 0 HR_3/3
+201bn.dat 16 202.265(-5056)/bpm 16 0 11530 -6544 0 PULSE
+201bn.dat 16 1000(24233)/unknown 16 0 -32768 0 0 PULSE_1/3
+201bn.dat 16 1000(-32767)/unknown 16 0 -32768 0 0 PULSE_2/3
+201bn.dat 16 1000(7233)/unknown 16 0 -32768 0 0 PULSE_3/3
+201bn.dat 16 138.257(276)/mmHg 16 0 -32768 28609 0 ABP
+201bn.dat 16 214.163(-14777)/mmHg 16 0 4926 -23518 0 ABP Sys
+201bn.dat 16 138.843(2776)/mmHg 16 0 11940 -16819 0 ABP Dias
+201bn.dat 16 372.352(-13404)/mmHg 16 0 16757 -32747 0 ABP Mean
+201bn.dat 16 404.531(809)/mmHg 16 0 4854 19055 0 CVP
+201bn.dat 16 94.9768(474)/mmHg 16 0 -32768 -699 0 PAP
+201bn.dat 16 96.9438(290)/mmHg 16 0 -32768 -24779 0 PAP Sys
+201bn.dat 16 96.0909(864)/mmHg 16 0 -32768 -18811 0 PAP Dias
+201bn.dat 16 96.6578(579)/mmHg 16 0 -32768 -25400 0 PAP Mean
+201bn.dat 16 104.022(312)/mmHg 16 0 -32768 21623 0 ART
+201bn.dat 16 436.893(-24466)/mmHg 16 0 17039 6306 0 ART Sys
+201bn.dat 16 682.646(-19114)/mmHg 16 0 23210 24347 0 ART Dias
+201bn.dat 16 574.86(-22994)/mmHg 16 0 22420 -20331 0 ART Mean
+201bn.dat 16 330.98/mmHg 16 0 -32768 0 0 NBP
+201bn.dat 16 1057(-124726)/mmHg 16 0 -32768 0 0 NBP Sys
+201bn.dat 16 1057(-67648)/mmHg 16 0 -32768 0 0 NBP Dias
+201bn.dat 16 1489.41(-116173)/mmHg 16 0 -32768 0 0 NBP Mean
+201bn.dat 16 555.373/pm 16 0 7220 30545 0 RESP
+201bn.dat 16 10/unknown 16 0 -32768 0 0 RESP_1/3
+201bn.dat 16 10/unknown 16 0 -32768 0 0 RESP_2/3
+201bn.dat 16 10/unknown 16 0 -32768 0 0 RESP_3/3
+201bn.dat 16 inf(-2147483648)/? 16 0 -32768 0 0 PAWP
+201bn.dat 16 364.078(-3640)/% 16 0 30947 16180 0 SpO2
+201bn.dat 16 10/unknown 16 0 -32768 0 0 SpO2_1/3
+201bn.dat 16 10/unknown 16 0 -32768 0 0 SpO2_2/3
+201bn.dat 16 10/unknown 16 0 -32768 0 0 SpO2_3/3
+201bn.dat 16 186.176/? 16 0 0 -3957 0 PVC Rate per Minute
+201bn.dat 16 0.520012(-4)/? 16 0 32764 -12913 0 Rhythm Status
+201bn.dat 16 2978.82(-187817465)/unknown 16 0 32767 -23479 0 Ectopic Status_1/2
+201bn.dat 16 2520.54/unknown 16 0 -32768 -257 0 Ectopic Status_2/2
+201bn.dat 16 10/unknown 16 0 -32768 0 0 Ectopic Status_1/3
+201bn.dat 16 10/unknown 16 0 -32768 0 0 Ectopic Status_2/3
+201bn.dat 16 10/unknown 16 0 -32768 0 0 Ectopic Status_3/3

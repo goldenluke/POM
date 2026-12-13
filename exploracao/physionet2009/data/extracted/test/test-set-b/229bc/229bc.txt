@@ -1,0 +1,394 @@
+[07:27:00 16/06/2019]	ch	id=785	t0=[04:22:00 16/06/2019]	el=0	cg=1663	cu=1	v1=42	n1=42	rs=Final	st=NotStopd
+[08:53:00 16/06/2019]	ch	id=1286	t0=[08:08:00 16/06/2019]	el=0	cg=1663	cu=1	v1=74.3	n1=74.3	rs=Final	st=NotStopd
+[08:53:00 16/06/2019]	ch	id=824	t0=[08:08:00 16/06/2019]	el=0	cg=1663	cu=1	v1=74.3	n1=74.3	rs=Final	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=1125	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=MICU	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=128	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Full Code	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=1337	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Calm/Cooperative	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=1484	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Yes	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=154	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Diabetic	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=159	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Rare	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=161	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=PAC's	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=1622	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=ON	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=1623	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Yes	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=165	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=None	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=166	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Not Given	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=167	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Patient	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=168	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Explanation	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=169	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Yes	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=170	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Understands	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=171	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Medications	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=172	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Plan of Care	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=184	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=4 Spontaneously	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=198	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=15	n1=15	u1=points	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=210	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=45 degrees	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=211	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=88	n1=88	u1=BPM	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=212	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Normal Sinus	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=229	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=A-Line	v2=Left Radial	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=230	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Yes	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=231	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=4	n1=4	v2=22	n2=22	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=232	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=WNL	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=27	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Soft	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=283	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Sharp	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=292	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=4	n1=4	v2=20	n2=20	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=294	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=RL Ant Forearm	v2=18 gauge	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=296	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=4	n1=4	v2=22	n2=22	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=297	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Other/Remarks	v2=18 gauge	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=31	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Bedrest	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=31	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Dangle	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=324	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=WNL	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=325	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=WNL	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=32	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Tolerated Well	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=32	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Tolerated Well	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=425	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Coarse	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=428	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Coarse	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=432	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Alert	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=454	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=6 Obeys Commands	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=467	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Nasal Cannula	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=467	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Nasal Cannula	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=470	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=4	n1=4	u1=lpm	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=470	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=3	n1=3	u1=lpm	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=478	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Teeth/Tissue WNL	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=479	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Oriented x 3	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=49	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Compress Sleeves	v2=On	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=51	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=122	n1=122	u1=mmHg	v2=62	n2=62	u2=mmHg	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=52	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=83	n1=83	u1=mmHg	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=547	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Supine	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=54	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=2 Person Assist	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=54	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=2 Person Assist	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=550	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Universal	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=5815	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=5817	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=5819	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=581	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=89.1	n1=89.1	u1=kg	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=5820	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=593	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Coarse	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=599	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Coarse	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=604	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Chest Xray	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=617	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Regular	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=618	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=21	n1=21	u1=BPM	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=637	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=2 rails up	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=644	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Intact	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=646	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=100	n1=100	u1=%	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=646	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=99	n1=99	u1=%	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=656	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Tan	v2=Thick	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=657	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Expectorated	v2=Small	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=663	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Children	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=674	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Oral	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=677	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=36.5556	n1=36.5556	u1=Deg. C	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=678	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=97.8	n1=97.8	u1=Deg. F	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=680	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=AtmosAir Mattres	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=704	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Side to Side	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=706	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Amber	v2=Clear	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=707	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Indwelling Cath	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=723	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=5 Oriented	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=742	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=80	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Present	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=82	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Bedfast	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=83	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Potential Prob	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=84	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Sl. Limited	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=85	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Rarely Moist	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=86	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Adequate	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=87	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=17	n1=17	u1=number	st=NotStopd
+[09:23:00 16/06/2019]	ch	id=88	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=No Impairment	st=NotStopd
+[09:23:00 16/06/2019]	io	id=55	t0=[08:00:00 16/06/2019]	el=1	cg=2750	cu=1	vo=65	vu=ml
+[10:00:00 16/06/2019]	po	pi=4745772	hi=25908	t0=[11:00:00 16/06/2019]	tf=[10:00:00 17/06/2019]	mn=Furosemide	pt=Unit Dose	st=Expired	rt=IV	fr=ONCE	ds=11	dn=1	dt=1	di=Doses	xv=36	xu=Hours
+[10:22:00 16/06/2019]	ch	id=1125	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=MICU	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=1125	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=MICU	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=128	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Full Code	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=128	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Full Code	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=1484	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Yes	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=1484	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Yes	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=159	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Rare	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=159	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Rare	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=161	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=PVC's	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=161	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=PAC's	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=211	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=84	n1=84	u1=BPM	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=211	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=86	n1=86	u1=BPM	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=212	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Normal Sinus	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=212	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Normal Sinus	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=31	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Chair	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=467	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Nasal Cannula	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=470	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=3	n1=3	u1=lpm	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=51	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=127	n1=127	u1=mmHg	v2=64	n2=64	u2=mmHg	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=51	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=116	n1=116	u1=mmHg	v2=52	n2=52	u2=mmHg	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=52	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=85	n1=85	u1=mmHg	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=52	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=75	n1=75	u1=mmHg	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=550	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Universal	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=550	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Universal	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=5815	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=5815	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=5817	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=5817	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=5819	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=5819	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=581	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=89.1	n1=89.1	u1=kg	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=581	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=89.1	n1=89.1	u1=kg	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=5820	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=5820	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=618	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=22	n1=22	u1=BPM	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=618	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=24	n1=24	u1=BPM	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=642	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Done	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=646	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=100	n1=100	u1=%	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=72	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Done	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=742	t0=[09:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[10:22:00 16/06/2019]	ch	id=742	t0=[10:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[10:22:00 16/06/2019]	io	id=102	t0=[09:00:00 16/06/2019]	el=1	ai=103	cg=2750	cu=1	vo=210	vu=ml
+[10:22:00 16/06/2019]	io	id=55	t0=[10:00:00 16/06/2019]	el=1	cg=2750	cu=1	vo=50	vu=ml
+[11:00:00 16/06/2019]	po	pi=4745789	hi=25908	t0=[12:00:00 16/06/2019]	tf=[11:00:00 17/06/2019]	mn=Furosemide	pt=Unit Dose	st=Expired	rt=IV	fr=ONCE	ds=12	dn=1	dt=1	di=Doses	xv=36	xu=Hours
+[11:00:00 16/06/2019]	po	pi=4745794	hi=25908	t0=[12:00:00 16/06/2019]	tf=[11:00:00 17/06/2019]	mn=Phytonadione	pt=Unit Dose	st=Expired	rt=PO	fr=ONCE	ds=12	dn=1	dt=1	di=Doses	xv=36	xu=Hours
+[11:00:00 16/06/2019]	po	pi=4745795	hi=25908	t0=[16:00:00 16/06/2019]	tf=[20:00:00 19/06/2019]	mn=Metoprolol	pt=Unit Dose	st=Discontinued via patient discharge	rt=PO	fr=TID	ds=08, 16, 22	dn=3	di=Ongoing	xv=36	xu=Hours
+[11:24:00 16/06/2019]	ch	id=1125	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=MICU	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=128	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Full Code	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=1484	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Yes	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=159	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=None	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=161	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=None	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=211	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=84	n1=84	u1=BPM	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=212	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Normal Sinus	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=467	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Nasal Cannula	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=470	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=2	n1=2	u1=lpm	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=51	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=121	n1=121	u1=mmHg	v2=52	n2=52	u2=mmHg	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=52	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=76	n1=76	u1=mmHg	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=550	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Universal	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=5815	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=5817	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=5819	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=581	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=89.1	n1=89.1	u1=kg	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=5820	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=618	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=19	n1=19	u1=BPM	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=646	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=100	n1=100	u1=%	st=NotStopd
+[11:24:00 16/06/2019]	ch	id=742	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[11:24:00 16/06/2019]	io	id=163	t0=[11:00:00 16/06/2019]	el=1	ai=107	cg=2750	cu=1	vo=0	vu=ml	uu=Units	nb=1
+[11:59:00 16/06/2019]	ch	id=807	t0=[12:00:00 16/06/2019]	el=0	cg=7644	cu=1	v1=109	n1=109	rs=Manual	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=1125	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=MICU	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=128	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Full Code	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=1484	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Yes	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=154	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Diabetic	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=159	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=None	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=161	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=None	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=1622	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=ON	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=1623	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Yes	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=184	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=4 Spontaneously	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=198	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=15	n1=15	u1=points	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=211	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=92	n1=92	u1=BPM	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=212	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Normal Sinus	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=27	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Soft	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=425	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Coarse	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=428	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Exp Wheeze	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=432	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Alert	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=454	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=6 Obeys Commands	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=467	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Nasal Cannula	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=470	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=2	n1=2	u1=lpm	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=478	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Teeth/Tissue WNL	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=479	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Oriented x 3	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=51	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=120	n1=120	u1=mmHg	v2=55	n2=55	u2=mmHg	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=52	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=78	n1=78	u1=mmHg	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=550	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Universal	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=5815	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=5817	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=5819	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=581	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=89.1	n1=89.1	u1=kg	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=5820	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=593	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Coarse	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=599	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Coarse	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=617	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Regular	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=618	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=21	n1=21	u1=BPM	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=646	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=100	n1=100	u1=%	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=674	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Oral	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=674	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Oral	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=677	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=36.3333	n1=36.3333	u1=Deg. C	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=677	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=36.6667	n1=36.6667	u1=Deg. C	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=678	t0=[11:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=97.4	n1=97.4	u1=Deg. F	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=678	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=98	n1=98	u1=Deg. F	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=706	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Light Yellow	v2=Clear	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=707	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Indwelling Cath	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=723	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=5 Oriented	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=742	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[12:10:00 16/06/2019]	ch	id=80	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Present	st=NotStopd
+[12:10:00 16/06/2019]	io	id=163	t0=[12:00:00 16/06/2019]	el=1	ai=107	cg=2750	cu=1	vo=300	vu=ml	uu=Units	nb=1
+[12:10:00 16/06/2019]	io	id=55	t0=[11:00:00 16/06/2019]	el=1	cg=2750	cu=1	vo=45	vu=ml
+[12:10:00 16/06/2019]	io	id=55	t0=[12:00:00 16/06/2019]	el=1	cg=2750	cu=1	vo=160	vu=ml
+[13:00:00 16/06/2019]	po	pi=4746082	hi=25908	t0=[14:00:00 16/06/2019]	tf=[20:00:00 19/06/2019]	mn=Aluminum-Magnesium Hydrox.-Simethicone	pt=Unit Dose	st=Discontinued via patient discharge	rt=PO	fr=QID:PRN	di=Ongoing	xv=36	xu=Hours
+[13:00:00 16/06/2019]	po	pi=4746085	hi=25908	t0=[14:00:00 16/06/2019]	tf=[20:00:00 19/06/2019]	mn=Maalox/Diphenhydramine/Lidocaine	pt=Unit Dose	st=Discontinued via patient discharge	rt=PO	fr=TID:PRN	di=Ongoing	xv=36	xu=Hours
+[13:10:00 16/06/2019]	ch	id=1125	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=MICU	st=NotStopd
+[13:10:00 16/06/2019]	ch	id=128	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Full Code	st=NotStopd
+[13:10:00 16/06/2019]	ch	id=1484	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Yes	st=NotStopd
+[13:10:00 16/06/2019]	ch	id=159	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=None	st=NotStopd
+[13:10:00 16/06/2019]	ch	id=161	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=None	st=NotStopd
+[13:10:00 16/06/2019]	ch	id=211	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=96	n1=96	u1=BPM	st=NotStopd
+[13:10:00 16/06/2019]	ch	id=212	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Normal Sinus	st=NotStopd
+[13:10:00 16/06/2019]	ch	id=51	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=124	n1=124	u1=mmHg	v2=63	n2=63	u2=mmHg	st=NotStopd
+[13:10:00 16/06/2019]	ch	id=52	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=84	n1=84	u1=mmHg	st=NotStopd
+[13:10:00 16/06/2019]	ch	id=550	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Universal	st=NotStopd
+[13:10:00 16/06/2019]	ch	id=5815	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[13:10:00 16/06/2019]	ch	id=5817	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[13:10:00 16/06/2019]	ch	id=5819	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[13:10:00 16/06/2019]	ch	id=581	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=89.1	n1=89.1	u1=kg	st=NotStopd
+[13:10:00 16/06/2019]	ch	id=5820	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[13:10:00 16/06/2019]	ch	id=618	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=24	n1=24	u1=BPM	st=NotStopd
+[13:10:00 16/06/2019]	ch	id=646	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=100	n1=100	u1=%	st=NotStopd
+[13:10:00 16/06/2019]	ch	id=742	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[13:10:00 16/06/2019]	io	id=163	t0=[13:00:00 16/06/2019]	el=1	ai=107	cg=2750	cu=1	vo=280	vu=ml	uu=Units
+[13:10:00 16/06/2019]	io	id=55	t0=[13:00:00 16/06/2019]	el=1	cg=2750	cu=1	vo=200	vu=ml
+[13:10:00 16/06/2019]	to	id=3	t0=[23:00:00 16/06/2019]	el=2	cg=2750	cu=1	cv=580	ac=24	ap=none	re=0
+[14:04:00 16/06/2019]	ch	id=1125	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=MICU	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=128	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Full Code	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=1484	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Yes	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=159	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Rare	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=161	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=PVC's	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=211	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=97	n1=97	u1=BPM	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=212	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Normal Sinus	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=467	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Nasal Cannula	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=467	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Nasal Cannula	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=470	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=2	n1=2	u1=lpm	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=470	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=2	n1=2	u1=lpm	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=51	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=123	n1=123	u1=mmHg	v2=59	n2=59	u2=mmHg	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=52	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=82	n1=82	u1=mmHg	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=550	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Universal	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=5815	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=5817	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=5819	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=581	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=89.1	n1=89.1	u1=kg	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=5820	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=618	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=23	n1=23	u1=BPM	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=646	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=99	n1=99	u1=%	st=NotStopd
+[14:04:00 16/06/2019]	ch	id=742	t0=[14:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[14:04:00 16/06/2019]	io	id=102	t0=[13:00:00 16/06/2019]	el=1	ai=103	cg=2750	cu=1	vo=180	vu=ml
+[14:04:00 16/06/2019]	io	id=104	t0=[13:00:00 16/06/2019]	el=1	ai=105	cg=2750	cu=1	vo=50	vu=ml
+[14:04:00 16/06/2019]	io	id=55	t0=[14:00:00 16/06/2019]	el=1	cg=2750	cu=1	vo=220	vu=ml
+[15:00:00 16/06/2019]	po	pi=4746272	hi=25908	t0=[16:00:00 16/06/2019]	tf=[15:00:00 17/06/2019]	mn=Furosemide	pt=Unit Dose	st=Expired	rt=IV	fr=ONCE	ds=16	dn=1	dt=1	di=Doses	xv=36	xu=Hours
+[15:04:00 16/06/2019]	ch	id=1125	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=MICU	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=128	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Full Code	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=1484	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Yes	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=159	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Rare	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=161	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=PVC's	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=211	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=100	n1=100	u1=BPM	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=212	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Normal Sinus	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=446	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=atr	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=446	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=alb	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=467	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Nasal Cannula	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=470	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=2	n1=2	u1=lpm	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=51	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=128	n1=128	u1=mmHg	v2=64	n2=64	u2=mmHg	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=52	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=87	n1=87	u1=mmHg	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=550	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Universal	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=5815	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=5817	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=5819	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=581	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=89.1	n1=89.1	u1=kg	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=5820	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=618	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=26	n1=26	u1=BPM	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=646	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=100	n1=100	u1=%	st=NotStopd
+[15:04:00 16/06/2019]	ch	id=742	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[15:05:00 16/06/2019]	io	id=55	t0=[15:00:00 16/06/2019]	el=1	cg=2750	cu=1	vo=130	vu=ml
+[15:23:00 16/06/2019]	ch	id=1125	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=MICU	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=128	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Full Code	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=1484	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Yes	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=154	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Diabetic	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=159	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Rare	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=161	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=PVC's	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=184	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=4 Spontaneously	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=198	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=15	n1=15	u1=points	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=211	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=108	n1=108	u1=BPM	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=212	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Normal Sinus	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=27	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Soft	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=425	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Exp Wheeze	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=428	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Exp Wheeze	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=432	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Alert	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=454	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=6 Obeys Commands	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=478	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Teeth/Tissue WNL	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=479	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Oriented x 3	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=51	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=122	n1=122	u1=mmHg	v2=58	n2=58	u2=mmHg	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=52	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=80	n1=80	u1=mmHg	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=550	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Universal	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=5815	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=5817	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=5819	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=581	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=89.1	n1=89.1	u1=kg	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=5820	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=593	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Exp Wheeze	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=599	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Exp Wheeze	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=617	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Regular	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=618	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=27	n1=27	u1=BPM	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=646	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=100	n1=100	u1=%	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=674	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Oral	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=677	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=37.6667	n1=37.6667	u1=Deg. C	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=678	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=99.8	n1=99.8	u1=Deg. F	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=706	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Light Yellow	v2=Clear	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=707	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Indwelling Cath	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=723	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=5 Oriented	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=742	t0=[15:15:00 16/06/2019]	el=0	cg=2750	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[15:23:00 16/06/2019]	ch	id=80	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Present	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=171	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Plan of Care	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=187	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Family Visited	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=229	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=A-Line	v2=Left Radial	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=231	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=4	n1=4	v2=22	n2=22	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=232	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=WNL	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=292	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=4	n1=4	v2=20	n2=20	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=294	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=RL Ant Forearm	v2=18 gauge	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=296	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=4	n1=4	v2=22	n2=22	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=297	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Other/Remarks	v2=18 gauge	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=31	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Bedrest	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=324	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=WNL	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=325	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=WNL	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=32	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Good	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=49	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Compress Sleeves	v2=On	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=547	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Supine	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=54	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=2 Person Assist	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=637	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=2 rails up	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=663	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Children	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=680	t0=[13:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=AtmosAir Mattres	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=77	t0=[08:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Calm	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=77	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Calm	st=NotStopd
+[15:55:00 16/06/2019]	ch	id=77	t0=[15:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Calm	st=NotStopd
+[16:17:00 16/06/2019]	ch	id=1125	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=MICU	st=NotStopd
+[16:17:00 16/06/2019]	ch	id=128	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Full Code	st=NotStopd
+[16:17:00 16/06/2019]	ch	id=1484	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Yes	st=NotStopd
+[16:17:00 16/06/2019]	ch	id=159	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Rare	st=NotStopd
+[16:17:00 16/06/2019]	ch	id=161	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=PVC's	st=NotStopd
+[16:17:00 16/06/2019]	ch	id=211	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=112	n1=112	u1=BPM	st=NotStopd
+[16:17:00 16/06/2019]	ch	id=212	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Normal Sinus	st=NotStopd
+[16:17:00 16/06/2019]	ch	id=51	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=127	n1=127	u1=mmHg	v2=61	n2=61	u2=mmHg	st=NotStopd
+[16:17:00 16/06/2019]	ch	id=52	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=84	n1=84	u1=mmHg	st=NotStopd
+[16:17:00 16/06/2019]	ch	id=550	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Universal	st=NotStopd
+[16:17:00 16/06/2019]	ch	id=5815	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[16:17:00 16/06/2019]	ch	id=5817	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[16:17:00 16/06/2019]	ch	id=5819	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[16:17:00 16/06/2019]	ch	id=581	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=89.1	n1=89.1	u1=kg	st=NotStopd
+[16:17:00 16/06/2019]	ch	id=5820	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[16:17:00 16/06/2019]	ch	id=618	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=26	n1=26	u1=BPM	st=NotStopd
+[16:17:00 16/06/2019]	ch	id=646	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=100	n1=100	u1=%	st=NotStopd
+[16:17:00 16/06/2019]	ch	id=742	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[16:17:00 16/06/2019]	io	id=55	t0=[16:00:00 16/06/2019]	el=1	cg=2750	cu=1	vo=320	vu=ml
+[16:31:00 16/06/2019]	ch	id=1337	t0=[12:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Calm/Cooperative	st=NotStopd
+[16:31:00 16/06/2019]	ch	id=1337	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Calm/Cooperative	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=1125	t0=[17:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=MICU	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=128	t0=[17:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Full Code	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=1484	t0=[17:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Yes	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=159	t0=[17:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Rare	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=161	t0=[17:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=PVC's	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=211	t0=[17:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=104	n1=104	u1=BPM	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=212	t0=[17:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Sinus Tachy	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=229	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=A-Line	v2=Left Radial	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=231	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=4	n1=4	v2=22	n2=22	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=232	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=WNL	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=292	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=4	n1=4	v2=20	n2=20	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=294	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=RL Ant Forearm	v2=18 gauge	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=296	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=4	n1=4	v2=22	n2=22	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=297	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Other/Remarks	v2=18 gauge	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=324	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=WNL	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=325	t0=[16:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=WNL	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=51	t0=[17:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=122	n1=122	u1=mmHg	v2=59	n2=59	u2=mmHg	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=52	t0=[17:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=81	n1=81	u1=mmHg	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=550	t0=[17:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=Universal	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=5815	t0=[17:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=5817	t0=[17:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=5819	t0=[17:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=581	t0=[17:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=89.1	n1=89.1	u1=kg	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=5820	t0=[17:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=618	t0=[17:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=22	n1=22	u1=BPM	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=646	t0=[17:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=100	n1=100	u1=%	st=NotStopd
+[16:58:00 16/06/2019]	ch	id=742	t0=[17:00:00 16/06/2019]	el=0	cg=2750	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[16:58:00 16/06/2019]	io	id=102	t0=[16:00:00 16/06/2019]	el=1	ai=103	cg=2750	cu=1	vo=30	vu=ml
+[16:58:00 16/06/2019]	io	id=55	t0=[17:00:00 16/06/2019]	el=1	cg=2750	cu=1	vo=180	vu=ml
+[17:00:00 16/06/2019]	po	pi=4746438	hi=25908	t0=[18:00:00 16/06/2019]	tf=[09:00:00 18/06/2019]	mn=CeftriaXONE	pt=IV Piggyback	st=Inactive (Due to a change order)	rt=IV	fr=Q24H	ds=18	dn=1	di=Ongoing	xv=36	xu=Hours
+[17:00:00 16/06/2019]	po	pi=4746439	hi=25908	t0=[18:00:00 16/06/2019]	tf=[09:00:00 18/06/2019]	mn=MetRONIDAZOLE (FLagyl)	pt=IV Piggyback	st=Discontinued	rt=IV	fr=Q8H	ds=18, 2, 10	dn=3	di=Ongoing	xv=36	xu=Hours
+[17:00:00 16/06/2019]	po	pi=4746440	hi=25908	t0=[18:00:00 16/06/2019]	tf=[09:00:00 18/06/2019]	mn=Azithromycin	pt=Unit Dose	st=Inactive (Due to a change order)	rt=PO	fr=Q24H	ds=18	dn=1	dt=5	di=Days	xv=36	xu=Hours

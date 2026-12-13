@@ -1,0 +1,48 @@
+[00:00:00 05/09/2016]	ic	dd=0388	ds=3	ld=SEPTICEMIA NEC
+[00:00:00 05/09/2016]	ic	dd=1120	ds=9	ld=THRUSH
+[00:00:00 05/09/2016]	ic	dd=39891	ds=6	ld=RHEUMATIC HEART FAILURE
+[00:00:00 05/09/2016]	ic	dd=4210	ds=2	ld=AC/SUBAC BACT ENDOCARD
+[00:00:00 05/09/2016]	ic	dd=4820	ds=7	ld=K. PNEUMONIAE PNEUMONIA
+[02:00:00 06/09/2016]	po	tf=[12:00:00 06/09/2016]	pt=Unit Dose	rt=IH	fr=Q6H:PRN	m1=Albuterol Neb Soln	v1=1	u1=NEB
+[02:00:00 06/09/2016]	po	tf=[12:00:00 06/09/2016]	pt=Unit Dose	rt=IH	fr=Q6H:PRN	m1=Ipratropium Bromide Neb	v1=1	u1=NEB
+[02:00:00 06/09/2016]	po	tf=[19:00:00 06/09/2016]	pt=IV Piggyback	rt=IV	fr=Q24H	fs=2	dn=1	m1=Ceftriaxone	v1=1	u1=gm	m2=Iso-Osmotic Dextrose	v2=50	u2=ml
+[02:00:00 06/09/2016]	po	tf=[19:00:00 06/09/2016]	pt=IV Piggyback	rt=IV	fr=Q4H	fs=2, 6, 10, 14, 18, 22	dn=6	m1=Ampicillin Sodium	v1=2	u1=gm	m2=NS	v2=100	u2=ml
+[02:00:00 06/09/2016]	po	tf=[19:00:00 06/09/2016]	pt=Unit Dose	rt=PO	fr=Q12H	fs=2, 14	dn=2	m1=Ciprofloxacin HCl	v1=500	u1=mg
+[15:01:00 06/09/2016]	ce	tf=[15:58:00 24/10/2016]	dt=69177	cu=69	di=No Disch Status
+[15:01:00 06/09/2016]	so	id=13	el=1	cu=69	cg=-1	io=104	vo=100	du=ml	rt=Intravenous Push
+[15:01:00 06/09/2016]	so	id=56	el=1	cu=69	cg=-1	io=102	du=ml	rt=Oral
+[15:48:00 06/09/2016]	ch	t0=[15:00:00 06/09/2016]	id=211	el=0	cu=69	cg=2393	v1=98	u1=BPM	st=NotStopd
+[15:48:00 06/09/2016]	ch	t0=[15:00:00 06/09/2016]	id=212	el=0	cu=69	cg=2393	v1=Normal Sinus	st=NotStopd
+[15:48:00 06/09/2016]	ch	t0=[15:00:00 06/09/2016]	id=455	el=0	cu=69	cg=2393	v1=135	u1=mmHg	v2=53	u2=mmHg	st=NotStopd
+[15:48:00 06/09/2016]	ch	t0=[15:00:00 06/09/2016]	id=456	el=0	cu=69	cg=2393	v1=80.3333	u1=mmHg	st=NotStopd
+[15:48:00 06/09/2016]	ch	t0=[15:00:00 06/09/2016]	id=646	el=0	cu=69	cg=2393	v1=97	u1=%	st=NotStopd
+[17:00:00 06/09/2016]	so	id=13	el=2	cu=69	cg=2393	io=104	vo=100	du=ml	rt=Intravenous Push
+[17:00:00 06/09/2016]	so	id=18	el=1	cu=69	cg=2393	io=134	vo=1000	du=ml	rt=Intravenous Push
+[17:10:00 06/09/2016]	io	t0=[16:00:00 06/09/2016]	tf=[00:00:00 08/09/2016]	dt=1920	id=55	el=1	cu=69	cg=2393	vo=400	vu=ml
+[17:10:00 06/09/2016]	io	t0=[16:00:00 06/09/2016]	tf=[10:00:00 18/09/2016]	dt=16920	id=104	el=1	cu=69	cg=2393	ai=105	vo=100	vu=ml
+[17:10:00 06/09/2016]	io	t0=[17:00:00 06/09/2016]	id=55	el=1	cu=69	cg=2393	vo=60	vu=ml
+[18:55:00 06/09/2016]	io	t0=[19:00:00 06/09/2016]	id=55	el=1	cu=69	cg=2393	vo=300	vu=ml
+[19:36:00 06/09/2016]	io	t0=[19:30:00 06/09/2016]	tf=[08:00:00 18/09/2016]	dt=16590	id=102	el=1	cu=69	cg=2610	ai=103	vo=50	vu=ml
+[19:36:00 06/09/2016]	to	t0=[23:00:00 06/09/2016]	dt=24	id=20	el=2	cu=69	cg=2610	cv=50	ap=none
+[22:00:00 06/09/2016]	to	t0=[23:00:00 06/09/2016]	dt=24	id=18	el=2	cu=69	cg=2610	cv=250	ap=none
+[22:00:00 06/09/2016]	to	t0=[23:00:00 06/09/2016]	dt=24	id=1	el=2	cu=69	cg=2610	cv=300	ap=none
+[23:08:00 06/09/2016]	to	t0=[23:00:00 06/09/2016]	dt=1	id=23	el=2	cu=69	cg=2610	pv=50	cv=50	ap=none
+[23:08:00 06/09/2016]	to	t0=[23:00:00 06/09/2016]	dt=1	id=29	el=2	cu=69	cg=2610	pv=-50	cv=-50	ap=none
+[23:00:00 07/09/2016]	ad	id=131	el=100	cu=69	cg=2404	io=141	am=500	du=mcgkgmin	rt=IV Drip
+[23:00:00 07/09/2016]	so	id=140	el=1	cu=69	cg=2404	io=141	vo=50	du=vl	rt=Intravenous Push
+[23:42:00 07/09/2016]	me	t0=[23:15:00 07/09/2016]	tf=[15:58:00 24/10/2016]	dt=67243	id=131	el=1	cu=69	cg=2404	so=140	vo=0	v1=50	du=mcgkgmin	sv=50	su=vl	rt=IV Drip
+[00:00:00 08/09/2016]	me	t0=[00:00:00 08/09/2016]	id=131	el=1	cu=69	cg=2404	so=140	vo=0	v1=50	du=mcgkgmin	sv=50	su=vl	rt=IV Drip
+[00:00:00 08/09/2016]	me	t0=[23:30:00 07/09/2016]	id=131	el=1	cu=69	cg=2404	so=140	vo=0	v1=50	du=mcgkgmin	sv=50	su=vl	rt=IV Drip
+[01:01:00 08/09/2016]	me	t0=[00:30:00 08/09/2016]	id=131	el=1	cu=69	cg=2404	so=140	vo=0	v1=50	du=mcgkgmin	sv=50	su=vl	rt=IV Drip
+[01:01:00 08/09/2016]	me	t0=[01:00:00 08/09/2016]	id=131	el=1	cu=69	cg=2404	so=140	vo=0	v1=30	du=mcgkgmin	sv=50	su=vl	rt=IV Drip
+[14:00:00 10/09/2016]	de	io=481	el=1	cu=69	cg=1986	ra=10	ru=ml/hr
+[10:00:00 13/09/2016]	de	io=168	el=1	cu=69	cg=2291	ra=80	ru=ml/hr
+[09:00:00 14/09/2016]	ad	id=131	el=103	cu=69	cg=2528	io=149	am=1000	du=mcgkgmin	rt=IV Drip
+[17:00:00 14/09/2016]	de	io=854	el=1	cu=69	cg=2528	ra=75	ru=ml/hr
+[16:00:00 19/09/2016]	de	io=370	el=1	cu=69	cg=2147	ra=20	ru=ml/hr
+[00:00:00 20/09/2016]	ad	id=26	el=100	cu=69	cg=2528	io=132	am=20	du=mEq	rt=Intravenous Push
+[18:00:00 21/09/2016]	ad	id=118	el=100	cu=69	cg=2147	io=418	am=2500	du=mcghr	rt=IV Drip
+[18:00:00 21/09/2016]	ad	id=141	el=100	cu=69	cg=2147	io=166	am=60	du=mghr	rt=IV Drip
+[18:00:00 21/09/2016]	de	io=168	el=2	cu=69	cg=2147	ra=100	ru=ml/hr
+[16:36:00 24/10/2016]	ce	tf=[16:40:00 24/10/2016]	dt=4	cu=69	di=Other Facility
+[13:47:00 07/11/2016]	ce	tf=[15:18:00 28/11/2016]	dt=30331	cu=54	di=No Disch Status

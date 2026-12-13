@@ -345,6 +345,15 @@ import PerfisMinimax
 #print axioms PerfisMinimax.certifiedSchedulerChoice_sound
 #print axioms PerfisMinimax.publishedReplay_check
 #print axioms PerfisMinimax.publishedReplay_minimax_exact
+#print axioms PerfisMinimax.pythonSolverReplay_check
+#print axioms PerfisMinimax.pythonSolverReplay_minimax_exact
+#print axioms PerfisMinimax.pythonRuntime_decision_replay
+#print axioms PerfisMinimax.pythonRuntime_survivors_replay
+#print axioms PerfisMinimax.pythonRuntime_choice_replay
+#print axioms PerfisMinimax.pythonRuntime_choice_rejects_smaller_gap
+#print axioms PerfisMinimax.pythonRuntime_scheduler_sound_on_survivors
+#print axioms PerfisMinimax.pythonRuntime_removed_candidate_sound
+#print axioms PerfisMinimax.pythonRuntime_choice_sound_all_candidates
 #print axioms PerfisMinimax.empiricalMass_sum_one
 #print axioms PerfisMinimax.empiricalPushforwardKernel_row_sum
 #print axioms PerfisMinimax.empiricalCountKernel_isStochastic

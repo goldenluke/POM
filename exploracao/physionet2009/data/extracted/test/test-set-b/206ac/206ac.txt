@@ -1,0 +1,1692 @@
+[00:00:00 13/01/2014]	ch	id=20001	t0=[00:00:00 13/01/2014]	el=0	cg=20001	cu=20001	n1=12
+[21:00:00 13/01/2014]	po	pi=4230736	hi=24795	t0=[22:00:00 13/01/2014]	tf=[07:00:00 14/01/2014]	pt=IV Large Volume	st=Discontinued	rt=IV	fr=ASDIR	iv=1000 ml 1/2NS Continuous  at 150 ml/hr for 2000 ml	ir=150	it=C	ss=N	dt=13	di=Hours	xu=Enter on Label
+[21:00:00 13/01/2014]	po	pi=4230737	hi=24795	t0=[22:00:00 13/01/2014]	tf=[18:00:00 18/01/2014]	mn=Atropine Sulfate	pt=Unit Dose	st=Discontinued via patient discharge	rt=IV	fr=X1:PRN	di=Ongoing	xv=36	xu=Hours
+[21:00:00 13/01/2014]	po	pi=4230738	hi=24795	t0=[10:00:00 13/01/2014]	tf=[18:00:00 18/01/2014]	mn=Aspirin EC	pt=Unit Dose	st=Discontinued via patient discharge	rt=PO	fr=DAILY	ds=10	dn=1	di=Ongoing	xv=36	xu=Hours
+[21:00:00 13/01/2014]	po	pi=4230739	hi=24795	t0=[22:00:00 13/01/2014]	tf=[16:00:00 14/01/2014]	mn=Eptifibatide	pt=IV Piggyback	st=Expired	rt=IV DRIP	fr=INFUSION	dt=18	di=Hours	xv=36	xu=Hours
+[21:00:00 13/01/2014]	po	pi=4230740	hi=24795	t0=[10:00:00 13/01/2014]	tf=[18:00:00 18/01/2014]	mn=Clopidogrel Bisulfate	pt=Unit Dose	st=Discontinued via patient discharge	rt=PO	fr=DAILY	ds=10	dn=1	di=Ongoing	xv=36	xu=Hours
+[21:00:00 13/01/2014]	po	pi=4230741	hi=24795	t0=[22:00:00 13/01/2014]	tf=[18:00:00 18/01/2014]	mn=Sodium Chloride 0.9%  Flush	pt=Unit Dose	st=Discontinued via patient discharge	rt=IV	fr=DAILY:PRN	di=Ongoing	xv=36	xu=Hours
+[21:00:00 13/01/2014]	po	pi=4230742	hi=24795	t0=[20:00:00 13/01/2014]	tf=[07:00:00 14/01/2014]	mn=Metoprolol	pt=Unit Dose	st=Inactive (Due to a change order)	rt=PO	fr=BID	ds=08, 20	dn=2	di=Ongoing	xv=36	xu=Hours
+[21:00:00 13/01/2014]	po	pi=4230743	hi=24795	t0=[10:00:00 13/01/2014]	tf=[11:00:00 14/01/2014]	mn=Lisinopril	pt=Unit Dose	st=Discontinued	rt=PO	fr=DAILY	ds=10	dn=1	di=Ongoing	xv=36	xu=Hours
+[21:00:00 13/01/2014]	po	pi=4230744	hi=24795	t0=[10:00:00 13/01/2014]	tf=[02:00:00 14/01/2014]	mn=Atorvastatin	pt=Unit Dose	st=Discontinued	rt=PO	fr=DAILY	ds=10	dn=1	di=Ongoing	xv=36	xu=Hours
+[21:00:00 13/01/2014]	po	pi=4230847	hi=24795	t0=[22:00:00 13/01/2014]	tf=[18:00:00 18/01/2014]	mn=Docusate Sodium	pt=Unit Dose	st=Discontinued via patient discharge	rt=PO	fr=BID:PRN	di=Ongoing	xv=36	xu=Hours
+[21:00:00 13/01/2014]	po	pi=4230848	hi=24795	t0=[22:00:00 13/01/2014]	tf=[18:00:00 18/01/2014]	mn=Senna	pt=Unit Dose	st=Discontinued via patient discharge	rt=PO	fr=BID:PRN	di=Ongoing	xv=36	xu=Hours
+[21:00:00 13/01/2014]	po	pi=4230849	hi=24795	t0=[22:00:00 13/01/2014]	tf=[18:00:00 18/01/2014]	mn=Pantoprazole	pt=Unit Dose	st=Discontinued via patient discharge	rt=PO	fr=Q24H	ds=22	dn=1	di=Ongoing	xv=36	xu=Hours
+[21:00:00 13/01/2014]	po	pi=4230850	hi=24795	t0=[22:00:00 13/01/2014]	tf=[10:00:00 14/01/2014]	mn=Morphine Sulfate	pt=Unit Dose	st=Inactive (Due to a change order)	rt=IV	fr=Q4-6H:PRN	di=Ongoing	xv=36	xu=Hours
+[21:31:00 13/01/2014]	ch	id=1125	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=CCU	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=128	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Full Code	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=1337	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Calm/Cooperative	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=1517	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=No	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=154	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=NPO	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=156	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Easily Palpable	v2=Easily Palpable	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=159	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Runs Vtach	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=161	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=PVC's	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=1622	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=ON	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=1623	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Yes	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=184	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=4 Spontaneously	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=198	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=15	n1=15	u1=points	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=210	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Flat in Bed	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=211	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=114	n1=114	u1=BPM	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=212	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Atrial Fib	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=27	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Soft	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=292	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=11	n1=11	v2=13	n2=13	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=294	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Right Antecub	v2=20 gauge	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=296	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=11	n1=11	v2=13	n2=13	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=297	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Left Antecub	v2=18 gauge	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=31	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Bedrest	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=324	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=WNL	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=325	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=WNL	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=432	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Alert	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=454	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=6 Obeys Commands	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=455	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=129	n1=129	u1=mmHg	v2=85	n2=85	u2=mmHg	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=456	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=96	n1=96	u1=mmHg	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=478	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Teeth/Tissue WNL	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=479	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Oriented x 3	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=547	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Supine	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=549	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Easily Palpable	v2=Easily Palpable	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=550	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Universal	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=5815	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=5817	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=5819	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=5820	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=617	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Regular	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=637	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=2 rails up	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=644	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Intact	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=646	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=93	n1=93	u1=%	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=663	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Relative	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=706	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Yellow	v2=Clear	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=707	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Condom Catheter	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=723	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=5 Oriented	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=742	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=77	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Calm	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=80	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Present	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=82	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Bedfast	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=83	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=No Apparent Prob	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=84	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Sl. Limited	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=85	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Rarely Moist	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=86	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Adequate	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=87	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=18	n1=18	u1=number	st=NotStopd
+[21:31:00 13/01/2014]	ch	id=88	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=No Impairment	st=NotStopd
+[22:00:00 13/01/2014]	ad	id=142	io=136	el=100	cg=1641	cu=1	am=75	du=mcgkgmin	rt=IV Drip
+[22:00:00 13/01/2014]	de	io=136	el=1	cg=1641	cu=1	ra=16	ru=ml/hr
+[22:00:00 13/01/2014]	po	pi=4230880	hi=24795	t0=[10:00:00 13/01/2014]	tf=[02:00:00 14/01/2014]	mn=Ezetimibe	pt=Unit Dose	st=Discontinued	rt=PO	fr=DAILY	ds=10	dn=1	di=Ongoing	xv=36	xu=Hours
+[22:00:00 13/01/2014]	po	pi=4230881	hi=24795	t0=[23:00:00 13/01/2014]	tf=[07:00:00 14/01/2014]	pt=IV Large Volume	st=Discontinued	rt=IV	fr=ASDIR	iv=1000 ml 1/2NS Continuous  at 150 ml/hr for 2500 ml	ir=150	it=C	ss=N	dt=16	di=Hours	xu=Enter on Label
+[22:00:00 13/01/2014]	po	pi=4230883	hi=24795	t0=[22:00:00 13/01/2014]	tf=[22:00:00 13/01/2014]	mn=Zolpidem Tartrate	pt=Unit Dose	st=Inactive (Due to a change order)	rt=PO	fr=HS	ds=22	dn=1	di=Ongoing	xv=36	xu=Hours
+[22:00:00 13/01/2014]	po	pi=4230908	hi=24795	t0=[23:00:00 13/01/2014]	tf=[11:00:00 14/01/2014]	mn=Lorazepam	pt=Unit Dose	st=Discontinued	rt=PO	fr=Q4-6H:PRN	di=Ongoing	xv=36	xu=Hours
+[22:00:00 13/01/2014]	po	pi=4230974	hi=24795	t0=[23:00:00 13/01/2014]	tf=[18:00:00 18/01/2014]	mn=Zolpidem Tartrate	pt=Unit Dose	st=Discontinued via patient discharge	rt=PO	fr=HS:PRN	di=Ongoing	xv=36	xu=Hours
+[22:39:00 13/01/2014]	ch	id=1125	t0=[22:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=CCU	st=NotStopd
+[22:39:00 13/01/2014]	ch	id=128	t0=[22:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Full Code	st=NotStopd
+[22:39:00 13/01/2014]	ch	id=159	t0=[22:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Occasional	st=NotStopd
+[22:39:00 13/01/2014]	ch	id=161	t0=[22:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=PVC's	st=NotStopd
+[22:39:00 13/01/2014]	ch	id=211	t0=[22:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=103	n1=103	u1=BPM	st=NotStopd
+[22:39:00 13/01/2014]	ch	id=212	t0=[22:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Atrial Fib	st=NotStopd
+[22:39:00 13/01/2014]	ch	id=455	t0=[22:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=120	n1=120	u1=mmHg	v2=70	n2=70	u2=mmHg	st=NotStopd
+[22:39:00 13/01/2014]	ch	id=456	t0=[22:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=80	n1=80	u1=mmHg	st=NotStopd
+[22:39:00 13/01/2014]	ch	id=550	t0=[22:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Universal	st=NotStopd
+[22:39:00 13/01/2014]	ch	id=5815	t0=[22:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[22:39:00 13/01/2014]	ch	id=5817	t0=[22:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[22:39:00 13/01/2014]	ch	id=5819	t0=[22:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[22:39:00 13/01/2014]	ch	id=5820	t0=[22:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[22:39:00 13/01/2014]	ch	id=618	t0=[22:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=13	n1=13	u1=BPM	st=NotStopd
+[22:39:00 13/01/2014]	ch	id=646	t0=[22:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=92	n1=92	u1=%	st=NotStopd
+[22:39:00 13/01/2014]	ch	id=742	t0=[22:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[22:39:00 13/01/2014]	io	id=94	t0=[22:00:00 13/01/2014]	el=1	cg=1641	cu=1	vo=650	vu=ml
+[22:39:00 13/01/2014]	to	id=23	t0=[23:00:00 13/01/2014]	el=2	cg=1641	cu=1	cv=0	ac=1	ap=none	re=0
+[22:39:00 13/01/2014]	to	id=26	t0=[23:00:00 13/01/2014]	el=2	cg=1641	cu=1	cv=650	ac=24	ap=none	re=0
+[22:39:00 13/01/2014]	to	id=2	t0=[23:00:00 13/01/2014]	el=2	cg=1641	cu=1	cv=650	ac=24	ap=none	re=0
+[22:49:00 13/01/2014]	io	id=136	t0=[22:00:00 13/01/2014]	el=1	ai=189	cg=1641	cu=1	vo=0	vu=ml	nb=1
+[22:51:00 13/01/2014]	io	id=151	t0=[22:00:00 13/01/2014]	el=1	ai=189	cg=1641	cu=1	vo=0	vu=ml	nb=1
+[22:51:00 13/01/2014]	me	id=142	t0=[22:00:00 13/01/2014]	el=1	cg=1641	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[23:00:00 13/01/2014]	po	pi=4231008	hi=24795	t0=[00:00:00 14/01/2014]	tf=[11:00:00 14/01/2014]	mn=Lorazepam	pt=Unit Dose	st=Inactive (Due to a change order)	rt=IV	fr=Q4H:PRN	di=Ongoing	xv=36	xu=Hours
+[23:00:00 13/01/2014]	po	pi=4231009	hi=24795	t0=[00:00:00 14/01/2014]	tf=[18:00:00 18/01/2014]	mn=Dolasetron Mesylate	pt=Unit Dose	st=Discontinued via patient discharge	rt=IV	fr=Q8H:PRN	di=Ongoing	xv=36	xu=Hours
+[23:02:00 13/01/2014]	ch	id=1125	t0=[23:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=CCU	st=NotStopd
+[23:02:00 13/01/2014]	ch	id=128	t0=[23:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Full Code	st=NotStopd
+[23:02:00 13/01/2014]	ch	id=159	t0=[23:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Occasional	st=NotStopd
+[23:02:00 13/01/2014]	ch	id=161	t0=[23:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=PVC's	st=NotStopd
+[23:02:00 13/01/2014]	ch	id=211	t0=[23:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=101	n1=101	u1=BPM	st=NotStopd
+[23:02:00 13/01/2014]	ch	id=212	t0=[23:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Atrial Fib	st=NotStopd
+[23:02:00 13/01/2014]	ch	id=455	t0=[23:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=120	n1=120	u1=mmHg	v2=90	n2=90	u2=mmHg	st=NotStopd
+[23:02:00 13/01/2014]	ch	id=456	t0=[23:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=96	n1=96	u1=mmHg	st=NotStopd
+[23:02:00 13/01/2014]	ch	id=550	t0=[23:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Universal	st=NotStopd
+[23:02:00 13/01/2014]	ch	id=5815	t0=[23:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[23:02:00 13/01/2014]	ch	id=5817	t0=[23:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[23:02:00 13/01/2014]	ch	id=5819	t0=[23:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[23:02:00 13/01/2014]	ch	id=5820	t0=[23:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[23:02:00 13/01/2014]	ch	id=618	t0=[23:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=23	n1=23	u1=BPM	st=NotStopd
+[23:02:00 13/01/2014]	ch	id=646	t0=[23:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=92	n1=92	u1=%	st=NotStopd
+[23:02:00 13/01/2014]	ch	id=742	t0=[23:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[23:02:00 13/01/2014]	io	id=136	t0=[23:00:00 13/01/2014]	el=1	ai=189	cg=1641	cu=1	vo=16	vu=ml
+[23:02:00 13/01/2014]	io	id=151	t0=[23:00:00 13/01/2014]	el=1	ai=189	cg=1641	cu=1	vo=150	vu=ml
+[23:02:00 13/01/2014]	me	id=142	t0=[23:00:00 13/01/2014]	el=1	cg=1641	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[23:02:00 13/01/2014]	to	id=18	t0=[23:00:00 13/01/2014]	el=2	cg=1641	cu=1	pv=166	cv=166	ac=24	ap=none	re=0
+[23:02:00 13/01/2014]	to	id=1	t0=[23:00:00 13/01/2014]	el=2	cg=1641	cu=1	pv=166	cv=166	ac=24	ap=none	re=0
+[23:02:00 13/01/2014]	to	id=27	t0=[23:00:00 13/01/2014]	el=2	cg=1641	cu=1	pv=166	cv=-484	ac=24	ap=none	re=0
+[23:02:00 13/01/2014]	to	id=28	t0=[23:00:00 13/01/2014]	el=2	cg=1641	cu=1	pv=166	cv=-484	ac=multiple days	ap=none	re=0
+[23:02:00 13/01/2014]	to	id=29	t0=[23:00:00 13/01/2014]	el=2	cg=1641	cu=1	pv=166	cv=166	ac=1	ap=none	re=0
+[23:22:00 13/01/2014]	ch	id=1127	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=17.3	n1=17.3	rs=Final	st=NotStopd
+[23:22:00 13/01/2014]	ch	id=1542	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=17.3	n1=17.3	rs=Final	st=NotStopd
+[23:22:00 13/01/2014]	ch	id=813	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=38.2	n1=38.2	u1=%	rs=Final	st=NotStopd
+[23:22:00 13/01/2014]	ch	id=814	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=14.2	n1=14.2	u1=gm/dl	rs=Final	st=NotStopd
+[23:22:00 13/01/2014]	ch	id=828	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=300	n1=300	rs=Final	st=NotStopd
+[23:22:00 13/01/2014]	ch	id=833	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=4.17	n1=4.17	u1=/mic l	rs=Final	st=NotStopd
+[23:22:00 13/01/2014]	ch	id=861	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=17.3	n1=17.3	rs=Final	st=NotStopd
+[23:37:00 13/01/2014]	ch	id=1162	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=12	n1=12	rs=Final	st=NotStopd
+[23:37:00 13/01/2014]	ch	id=1523	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=92	n1=92	rs=Final	st=NotStopd
+[23:37:00 13/01/2014]	ch	id=1525	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=0.8	n1=0.8	rs=Final	st=NotStopd
+[23:37:00 13/01/2014]	ch	id=1529	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=132	n1=132	rs=Final	st=NotStopd
+[23:37:00 13/01/2014]	ch	id=1532	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=1.9	n1=1.9	rs=Final	st=NotStopd
+[23:37:00 13/01/2014]	ch	id=1535	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=4.8	n1=4.8	rs=Final	st=NotStopd
+[23:37:00 13/01/2014]	ch	id=1536	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=129	n1=129	rs=Final	st=NotStopd
+[23:37:00 13/01/2014]	ch	id=769	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=72	n1=72	rs=Final	st=NotStopd
+[23:37:00 13/01/2014]	ch	id=781	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=12	n1=12	rs=Final	st=NotStopd
+[23:37:00 13/01/2014]	ch	id=787	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=25	n1=25	rs=Final	st=NotStopd
+[23:37:00 13/01/2014]	ch	id=788	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=92	n1=92	rs=Final	st=NotStopd
+[23:37:00 13/01/2014]	ch	id=791	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=0.8	n1=0.8	rs=Final	st=NotStopd
+[23:37:00 13/01/2014]	ch	id=811	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=132	n1=132	rs=Final	st=NotStopd
+[23:37:00 13/01/2014]	ch	id=821	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=1.9	n1=1.9	rs=Final	st=NotStopd
+[23:37:00 13/01/2014]	ch	id=829	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=4.8	n1=4.8	rs=Final	st=NotStopd
+[23:37:00 13/01/2014]	ch	id=837	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=129	n1=129	rs=Final	st=NotStopd
+[23:38:00 13/01/2014]	ch	id=1533	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=32.8	n1=32.8	rs=Final	st=NotStopd
+[23:38:00 13/01/2014]	ch	id=825	t0=[23:00:00 13/01/2014]	el=0	cg=1663	cu=1	v1=32.8	n1=32.8	rs=Final	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=1125	t0=[00:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=CCU	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=1125	t0=[01:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=CCU	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=128	t0=[00:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Full Code	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=128	t0=[01:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Full Code	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=159	t0=[00:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Occasional	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=159	t0=[01:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Occasional	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=161	t0=[00:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=PVC's	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=161	t0=[01:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=PVC's	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=1622	t0=[01:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=ON	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=1623	t0=[01:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Yes	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=211	t0=[00:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=99	n1=99	u1=BPM	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=211	t0=[01:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=99	n1=99	u1=BPM	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=212	t0=[00:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Atrial Fib	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=212	t0=[01:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Atrial Fib	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=455	t0=[00:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=117	n1=117	u1=mmHg	v2=83	n2=83	u2=mmHg	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=455	t0=[01:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=99	n1=99	u1=mmHg	v2=67	n2=67	u2=mmHg	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=456	t0=[00:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=92	n1=92	u1=mmHg	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=456	t0=[01:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=75	n1=75	u1=mmHg	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=550	t0=[00:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Universal	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=550	t0=[01:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Universal	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=5815	t0=[00:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=5815	t0=[01:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=5817	t0=[00:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=5817	t0=[01:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=5819	t0=[00:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=5819	t0=[01:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=5820	t0=[00:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=5820	t0=[01:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=618	t0=[00:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=21	n1=21	u1=BPM	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=618	t0=[01:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=23	n1=23	u1=BPM	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=646	t0=[00:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=93	n1=93	u1=%	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=646	t0=[01:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=89	n1=89	u1=%	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=742	t0=[00:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[01:36:00 14/01/2014]	ch	id=742	t0=[01:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[01:36:00 14/01/2014]	io	id=136	t0=[00:00:00 14/01/2014]	el=1	ai=189	cg=1641	cu=1	vo=16	vu=ml
+[01:36:00 14/01/2014]	io	id=151	t0=[00:00:00 14/01/2014]	el=1	ai=189	cg=1641	cu=1	vo=150	vu=ml
+[01:36:00 14/01/2014]	me	id=142	t0=[00:00:00 14/01/2014]	el=1	cg=1641	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[01:36:00 14/01/2014]	me	id=142	t0=[01:00:00 14/01/2014]	el=1	cg=1641	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[01:40:00 14/01/2014]	ch	id=674	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Oral	st=NotStopd
+[01:40:00 14/01/2014]	ch	id=677	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=36.4444	n1=36.4444	u1=Deg. C	st=NotStopd
+[01:40:00 14/01/2014]	ch	id=678	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=97.6	n1=97.6	u1=Deg. F	st=NotStopd
+[03:10:00 14/01/2014]	ch	id=1125	t0=[02:06:00 14/01/2014]	el=0	cg=1641	cu=1	v1=CCU	st=NotStopd
+[03:10:00 14/01/2014]	ch	id=128	t0=[02:06:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Full Code	st=NotStopd
+[03:10:00 14/01/2014]	ch	id=159	t0=[02:06:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Occasional	st=NotStopd
+[03:10:00 14/01/2014]	ch	id=161	t0=[02:06:00 14/01/2014]	el=0	cg=1641	cu=1	v1=PVC's	st=NotStopd
+[03:10:00 14/01/2014]	ch	id=211	t0=[02:06:00 14/01/2014]	el=0	cg=1641	cu=1	v1=99	n1=99	u1=BPM	st=NotStopd
+[03:10:00 14/01/2014]	ch	id=212	t0=[02:06:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Atrial Fib	st=NotStopd
+[03:10:00 14/01/2014]	ch	id=455	t0=[02:06:00 14/01/2014]	el=0	cg=1641	cu=1	v1=92	n1=92	u1=mmHg	v2=62	n2=62	u2=mmHg	st=NotStopd
+[03:10:00 14/01/2014]	ch	id=456	t0=[02:06:00 14/01/2014]	el=0	cg=1641	cu=1	v1=68	n1=68	u1=mmHg	st=NotStopd
+[03:10:00 14/01/2014]	ch	id=550	t0=[02:06:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Universal	st=NotStopd
+[03:10:00 14/01/2014]	ch	id=5815	t0=[02:06:00 14/01/2014]	el=0	cg=1641	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[03:10:00 14/01/2014]	ch	id=5817	t0=[02:06:00 14/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[03:10:00 14/01/2014]	ch	id=5819	t0=[02:06:00 14/01/2014]	el=0	cg=1641	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[03:10:00 14/01/2014]	ch	id=5820	t0=[02:06:00 14/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[03:10:00 14/01/2014]	ch	id=618	t0=[02:06:00 14/01/2014]	el=0	cg=1641	cu=1	v1=24	n1=24	u1=BPM	st=NotStopd
+[03:10:00 14/01/2014]	ch	id=742	t0=[02:06:00 14/01/2014]	el=0	cg=1641	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[03:10:00 14/01/2014]	me	id=142	t0=[02:06:00 14/01/2014]	el=1	cg=1641	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[04:44:00 14/01/2014]	ch	id=1125	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=CCU	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=1125	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=CCU	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=128	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Full Code	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=128	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Full Code	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=159	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Occasional	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=159	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Occasional	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=161	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=PVC's	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=161	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=PVC's	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=211	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=97	n1=97	u1=BPM	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=211	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=95	n1=95	u1=BPM	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=212	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Atrial Fib	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=212	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Atrial Fib	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=455	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=96	n1=96	u1=mmHg	v2=74	n2=74	u2=mmHg	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=455	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=127	n1=127	u1=mmHg	v2=90	n2=90	u2=mmHg	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=456	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=80	n1=80	u1=mmHg	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=456	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=99	n1=99	u1=mmHg	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=550	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Universal	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=550	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Universal	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=5815	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=5815	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=5817	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=5817	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=5819	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=5819	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=5820	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=5820	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=618	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=23	n1=23	u1=BPM	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=618	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=25	n1=25	u1=BPM	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=646	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=94	n1=94	u1=%	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=674	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Oral	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=677	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=36.8889	n1=36.8889	u1=Deg. C	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=678	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=98.4	n1=98.4	u1=Deg. F	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=742	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[04:44:00 14/01/2014]	ch	id=742	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[04:44:00 14/01/2014]	io	id=136	t0=[04:00:00 14/01/2014]	el=1	ai=189	cg=1641	cu=1	vo=64	vu=ml
+[04:44:00 14/01/2014]	io	id=151	t0=[04:00:00 14/01/2014]	el=1	ai=189	cg=1641	cu=1	vo=600	vu=ml
+[04:44:00 14/01/2014]	io	id=94	t0=[04:00:00 14/01/2014]	el=1	cg=1641	cu=1	vo=450	vu=ml
+[04:44:00 14/01/2014]	me	id=142	t0=[03:00:00 14/01/2014]	el=1	cg=1641	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[04:44:00 14/01/2014]	me	id=142	t0=[04:00:00 14/01/2014]	el=1	cg=1641	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[04:47:00 14/01/2014]	ch	id=154	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=NPO	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=156	t0=[00:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Easily Palpable	v2=Easily Palpable	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=156	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Easily Palpable	v2=Easily Palpable	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=1622	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=ON	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=1623	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Yes	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=184	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=4 Spontaneously	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=198	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=15	n1=15	u1=points	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=27	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Soft	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=292	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=11	n1=11	v2=13	n2=13	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=294	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Right Antecub	v2=20 gauge	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=296	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=11	n1=11	v2=13	n2=13	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=297	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Left Antecub	v2=18 gauge	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=31	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Bedrest	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=324	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=WNL	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=325	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=WNL	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=425	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Crackles	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=428	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Clear	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=432	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Alert	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=454	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=6 Obeys Commands	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=478	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Teeth/Tissue WNL	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=479	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Oriented x 3	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=549	t0=[00:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Easily Palpable	v2=Easily Palpable	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=549	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Easily Palpable	v2=Easily Palpable	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=54	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Independent	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=593	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Crackles	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=599	t0=[21:00:00 13/01/2014]	el=0	cg=1641	cu=1	v1=Clear	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=617	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Regular	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=637	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=2 rails up	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=663	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Relative	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=704	t0=[03:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Turns by self	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=707	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Voids	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=723	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=5 Oriented	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=77	t0=[02:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Sleeping	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=77	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Calm	st=NotStopd
+[04:47:00 14/01/2014]	ch	id=80	t0=[04:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Present	st=NotStopd
+[04:57:00 14/01/2014]	ch	id=1127	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=19.7	n1=19.7	rs=Final	st=NotStopd
+[04:57:00 14/01/2014]	ch	id=1542	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=19.7	n1=19.7	rs=Final	st=NotStopd
+[04:57:00 14/01/2014]	ch	id=813	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=40.6	n1=40.6	u1=%	rs=Final	st=NotStopd
+[04:57:00 14/01/2014]	ch	id=814	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=14.2	n1=14.2	u1=gm/dl	rs=Final	st=NotStopd
+[04:57:00 14/01/2014]	ch	id=828	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=295	n1=295	rs=Final	st=NotStopd
+[04:57:00 14/01/2014]	ch	id=833	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=4.34	n1=4.34	u1=/mic l	rs=Final	st=NotStopd
+[04:57:00 14/01/2014]	ch	id=861	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=19.7	n1=19.7	rs=Final	st=NotStopd
+[05:17:00 14/01/2014]	ch	id=1286	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=20.2	n1=20.2	rs=Final	st=NotStopd
+[05:17:00 14/01/2014]	ch	id=1530	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=1.9	n1=1.9	rs=Final	st=NotStopd
+[05:17:00 14/01/2014]	ch	id=1533	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=31	n1=31	rs=Final	st=NotStopd
+[05:17:00 14/01/2014]	ch	id=815	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=1.9	n1=1.9	rs=Final	st=NotStopd
+[05:17:00 14/01/2014]	ch	id=824	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=20.2	n1=20.2	rs=Final	st=NotStopd
+[05:17:00 14/01/2014]	ch	id=825	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=31	n1=31	rs=Final	st=NotStopd
+[05:20:00 14/01/2014]	ch	id=1162	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=12	n1=12	rs=Final	st=NotStopd
+[05:20:00 14/01/2014]	ch	id=1525	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=0.8	n1=0.8	rs=Final	st=NotStopd
+[05:20:00 14/01/2014]	ch	id=1535	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=4.8	n1=4.8	rs=Final	st=NotStopd
+[05:20:00 14/01/2014]	ch	id=781	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=12	n1=12	rs=Final	st=NotStopd
+[05:20:00 14/01/2014]	ch	id=791	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=0.8	n1=0.8	rs=Final	st=NotStopd
+[05:20:00 14/01/2014]	ch	id=829	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=4.8	n1=4.8	rs=Final	st=NotStopd
+[05:44:00 14/01/2014]	ch	id=785	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=234	n1=234	rs=Final	st=NotStopd
+[07:00:00 14/01/2014]	po	pi=4231558	hi=24795	t0=[08:00:00 14/01/2014]	tf=[11:00:00 14/01/2014]	mn=Furosemide	pt=Unit Dose	st=Discontinued	rt=IV	fr=ONCE	ds=8	dn=1	dt=1	di=Doses	xv=36	xu=Hours
+[07:00:00 14/01/2014]	po	pi=4231605	hi=24795	t0=[08:00:00 14/01/2014]	tf=[11:00:00 14/01/2014]	mn=Metoprolol	pt=Unit Dose	st=Discontinued	rt=PO	fr=BID	ds=08, 20	dn=2	di=Ongoing	xv=36	xu=Hours
+[07:00:00 14/01/2014]	po	pi=4231610	hi=24795	t0=[08:00:00 14/01/2014]	tf=[18:00:00 18/01/2014]	mn=Ipratropium Bromide Neb	pt=Unit Dose	st=Discontinued via patient discharge	rt=IH	fr=Q6H:PRN	di=Ongoing	xv=36	xu=Hours
+[07:00:00 14/01/2014]	po	pi=4231633	hi=24795	t0=[08:00:00 14/01/2014]	tf=[11:00:00 14/01/2014]	mn=Metoprolol	pt=Unit Dose	st=Discontinued	rt=IV	fr=ONCE	ds=8	dn=1	dt=1	di=Doses	xv=36	xu=Hours
+[07:36:00 14/01/2014]	ch	id=1125	t0=[05:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=CCU	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=1125	t0=[06:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=CCU	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=1125	t0=[07:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=CCU	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=128	t0=[05:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Full Code	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=128	t0=[06:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Full Code	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=128	t0=[07:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Full Code	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=159	t0=[05:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Occasional	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=159	t0=[06:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Occasional	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=159	t0=[07:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Occasional	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=161	t0=[05:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=PVC's	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=161	t0=[06:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=PVC's	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=161	t0=[07:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=PVC's	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=1622	t0=[07:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=ON	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=1623	t0=[07:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Yes	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=211	t0=[05:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=92	n1=92	u1=BPM	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=211	t0=[06:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=102	n1=102	u1=BPM	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=211	t0=[07:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=108	n1=108	u1=BPM	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=212	t0=[05:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Atrial Fib	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=212	t0=[06:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Atrial Fib	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=212	t0=[07:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Atrial Fib	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=455	t0=[05:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=125	n1=125	u1=mmHg	v2=101	n2=101	u2=mmHg	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=455	t0=[06:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=103	n1=103	u1=mmHg	v2=73	n2=73	u2=mmHg	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=456	t0=[05:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=107	n1=107	u1=mmHg	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=456	t0=[06:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=79	n1=79	u1=mmHg	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=550	t0=[05:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Universal	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=550	t0=[06:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Universal	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=550	t0=[07:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=Universal	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=5815	t0=[05:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=5815	t0=[06:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=5815	t0=[07:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=5817	t0=[05:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=5817	t0=[06:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=5817	t0=[07:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=5819	t0=[05:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=5819	t0=[06:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=5819	t0=[07:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=5820	t0=[05:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=5820	t0=[06:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=5820	t0=[07:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=618	t0=[05:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=21	n1=21	u1=BPM	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=618	t0=[06:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=28	n1=28	u1=BPM	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=618	t0=[07:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=34	n1=34	u1=BPM	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=646	t0=[05:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=92	n1=92	u1=%	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=646	t0=[06:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=92	n1=92	u1=%	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=742	t0=[05:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=742	t0=[06:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[07:36:00 14/01/2014]	ch	id=742	t0=[07:00:00 14/01/2014]	el=0	cg=1641	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[07:36:00 14/01/2014]	io	id=136	t0=[05:00:00 14/01/2014]	el=1	ai=189	cg=1641	cu=1	vo=16	vu=ml
+[07:36:00 14/01/2014]	io	id=136	t0=[07:00:00 14/01/2014]	el=1	ai=189	cg=1641	cu=1	vo=32	vu=ml
+[07:36:00 14/01/2014]	io	id=151	t0=[05:00:00 14/01/2014]	el=1	ai=189	cg=1641	cu=1	vo=150	vu=ml
+[07:36:00 14/01/2014]	io	id=151	t0=[07:00:00 14/01/2014]	el=1	ai=189	cg=1641	cu=1	vo=300	vu=ml
+[07:36:00 14/01/2014]	io	id=94	t0=[07:00:00 14/01/2014]	el=1	cg=1641	cu=1	vo=240	vu=ml
+[07:36:00 14/01/2014]	me	id=142	t0=[05:00:00 14/01/2014]	el=1	cg=1641	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[07:36:00 14/01/2014]	me	id=142	t0=[06:00:00 14/01/2014]	el=1	cg=1641	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[07:36:00 14/01/2014]	me	id=142	t0=[07:00:00 14/01/2014]	el=1	cg=1641	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[07:37:00 14/01/2014]	io	id=54	t0=[07:00:00 14/01/2014]	el=1	cg=1641	cu=1	vu=ml	es=Medium
+[07:37:00 14/01/2014]	to	id=22	t0=[23:00:00 14/01/2014]	el=2	cg=1641	cu=1	cv=0	ac=24	ap=carryForward	re=0
+[08:00:00 14/01/2014]	po	pi=4231662	hi=24795	t0=[09:00:00 14/01/2014]	tf=[19:00:00 15/01/2014]	mn=Heparin	pt=IV Piggyback	st=Inactive (Due to a change order)	rt=IV	fr=ASDIR	it=N	ss=Y	di=Ongoing	xv=36	xu=Hours
+[08:25:00 14/01/2014]	ch	id=446	t0=[08:25:00 14/01/2014]	el=0	cg=5241	cu=1	v1=atr	st=NotStopd
+[08:43:00 14/01/2014]	ch	id=1126	t0=[08:43:00 14/01/2014]	el=0	cg=1663	cu=1	v1=7.47	n1=7.47	rs=Final	st=NotStopd
+[08:43:00 14/01/2014]	ch	id=776	t0=[08:43:00 14/01/2014]	el=0	cg=1663	cu=1	v1=2	n1=2	rs=Final	st=NotStopd
+[08:43:00 14/01/2014]	ch	id=777	t0=[08:43:00 14/01/2014]	el=0	cg=1663	cu=1	v1=25	n1=25	rs=Final	st=NotStopd
+[08:43:00 14/01/2014]	ch	id=778	t0=[08:43:00 14/01/2014]	el=0	cg=1663	cu=1	v1=34	n1=34	u1=mmHg	rs=Final	st=NotStopd
+[08:43:00 14/01/2014]	ch	id=779	t0=[08:43:00 14/01/2014]	el=0	cg=1663	cu=1	v1=140	n1=140	u1=mmHg	rs=Final	st=NotStopd
+[08:43:00 14/01/2014]	ch	id=780	t0=[08:43:00 14/01/2014]	el=0	cg=1663	cu=1	v1=7.47	n1=7.47	rs=Final	st=NotStopd
+[08:44:00 14/01/2014]	ch	id=1531	t0=[08:43:00 14/01/2014]	el=0	cg=1663	cu=1	v1=1.6	n1=1.6	rs=Final	st=NotStopd
+[08:44:00 14/01/2014]	ch	id=818	t0=[08:43:00 14/01/2014]	el=0	cg=1663	cu=1	v1=1.6	n1=1.6	rs=Final	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=1125	t0=[07:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=CCU	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=1125	t0=[07:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=CCU	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=1125	t0=[07:45:00 14/01/2014]	el=0	cg=1665	cu=1	v1=CCU	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=1125	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=CCU	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=128	t0=[07:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Full Code	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=128	t0=[07:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Full Code	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=128	t0=[07:45:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Full Code	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=128	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Full Code	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=159	t0=[07:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=159	t0=[07:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=159	t0=[07:45:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=159	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=159	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=161	t0=[07:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=161	t0=[07:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=161	t0=[07:45:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=161	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=161	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=1622	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=ON	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=1623	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Yes	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=211	t0=[07:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=104	n1=104	u1=BPM	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=211	t0=[07:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=89	n1=89	u1=BPM	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=211	t0=[07:45:00 14/01/2014]	el=0	cg=1665	cu=1	v1=112	n1=112	u1=BPM	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=211	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=94	n1=94	u1=BPM	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=211	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=BPM	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=212	t0=[07:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Atrial Fib	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=212	t0=[07:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Atrial Fib	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=212	t0=[07:45:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Atrial Fib	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=212	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Atrial Fib	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=212	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Atrial Fib	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=455	t0=[07:00:00 14/01/2014]	el=0	cg=1665	cu=1	u1=mmHg	u2=mmHg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=455	t0=[07:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=121	n1=121	u1=mmHg	v2=91	n2=91	u2=mmHg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=455	t0=[07:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=110	n1=110	u1=mmHg	v2=66	n2=66	u2=mmHg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=455	t0=[07:45:00 14/01/2014]	el=0	cg=1665	cu=1	v1=125	n1=125	u1=mmHg	v2=93	n2=93	u2=mmHg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=455	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=106	n1=106	u1=mmHg	v2=77	n2=77	u2=mmHg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=456	t0=[07:00:00 14/01/2014]	el=0	cg=1665	cu=1	u1=mmHg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=456	t0=[07:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=95	n1=95	u1=mmHg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=456	t0=[07:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=77	n1=77	u1=mmHg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=456	t0=[07:45:00 14/01/2014]	el=0	cg=1665	cu=1	v1=100	n1=100	u1=mmHg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=456	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=84	n1=84	u1=mmHg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=467	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Nasal Cannula	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=550	t0=[07:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Universal	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=550	t0=[07:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Universal	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=550	t0=[07:45:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Universal	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=550	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Universal	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=580	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=5815	t0=[07:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=5815	t0=[07:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=5815	t0=[07:45:00 14/01/2014]	el=0	cg=1665	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=5815	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=5817	t0=[07:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=5817	t0=[07:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=5817	t0=[07:45:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=5817	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=5819	t0=[07:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=5819	t0=[07:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=5819	t0=[07:45:00 14/01/2014]	el=0	cg=1665	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=5819	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=581	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=5820	t0=[07:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=5820	t0=[07:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=5820	t0=[07:45:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=5820	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=582	t0=[07:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=EKG	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=604	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Chest Xray	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=618	t0=[07:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=32	n1=32	u1=BPM	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=618	t0=[07:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=26	n1=26	u1=BPM	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=618	t0=[07:45:00 14/01/2014]	el=0	cg=1665	cu=1	v1=22	n1=22	u1=BPM	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=618	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=25	n1=25	u1=BPM	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=646	t0=[07:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=93	n1=93	u1=%	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=646	t0=[07:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=92	n1=92	u1=%	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=646	t0=[07:45:00 14/01/2014]	el=0	cg=1665	cu=1	v1=91	n1=91	u1=%	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=646	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=97	n1=97	u1=%	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=733	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=0	n1=0	u1=kg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=742	t0=[07:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=742	t0=[07:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=742	t0=[07:45:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=742	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=742	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[08:54:00 14/01/2014]	ch	id=763	t0=[08:15:00 14/01/2014]	el=0	cg=1665	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[08:54:00 14/01/2014]	me	id=142	t0=[07:15:00 14/01/2014]	el=1	cg=1665	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[08:54:00 14/01/2014]	me	id=142	t0=[07:30:00 14/01/2014]	el=1	cg=1665	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[08:54:00 14/01/2014]	me	id=142	t0=[07:45:00 14/01/2014]	el=1	cg=1665	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[08:54:00 14/01/2014]	me	id=142	t0=[08:15:00 14/01/2014]	el=1	cg=1665	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[08:57:00 14/01/2014]	ch	id=154	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=NPO	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=156	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Easily Palpable	v2=Easily Palpable	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=184	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=4 Spontaneously	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=190	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1	n1=1	u1=torr	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=190	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1	n1=1	u1=torr	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=198	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=15	n1=15	u1=points	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=210	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=45 degrees	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=27	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Soft	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=292	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=11	n1=11	v2=13	n2=13	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=294	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Right Antecub	v2=20 gauge	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=296	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=11	n1=11	v2=13	n2=13	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=297	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Left Antecub	v2=18 gauge	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=31	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Bedrest	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=324	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=WNL	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=325	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=WNL	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=32	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Good	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=419	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Off	v2=Right Knee	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=424	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=425	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Crackles	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=428	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Crackles	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=432	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Alert	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=43	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Clean and Dry	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=454	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=6 Obeys Commands	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=45	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=467	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Nasal Cannula	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=468	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Non-Rebreather	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=468	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Non-Rebreather	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=470	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=5	n1=5	u1=lpm	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=470	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=5	n1=5	u1=lpm	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=471	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=15	n1=15	u1=lpm	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=471	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=15	n1=15	u1=lpm	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=478	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Teeth/Tissue WNL	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=479	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Oriented x 3	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=47	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=R Femoral	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=549	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Easily Palpable	v2=Easily Palpable	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=54	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Independent	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=591	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=593	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Crackles	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=599	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Crackles	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=617	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Tachypneic	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=621	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=637	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=2 rails up	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=674	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Oral	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=677	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=37.2222	n1=37.2222	u1=Deg. C	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=678	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=99	n1=99	u1=Deg. F	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=680	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=AtmosAir Mattres	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=704	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Turns by self	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=706	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Yellow	v2=Clear	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=707	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Condom Catheter	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=723	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=5 Oriented	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=77	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Restless	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=80	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Present	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=82	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Chairfast	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=83	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=No Apparent Prob	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=84	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Sl. Limited	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=85	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Moist	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=86	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Adequate	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=87	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=17	n1=17	u1=number	st=NotStopd
+[08:57:00 14/01/2014]	ch	id=88	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=No Impairment	st=NotStopd
+[08:57:00 14/01/2014]	io	id=136	t0=[07:45:00 14/01/2014]	el=1	ai=189	cg=1665	cu=1	vo=12	vu=ml
+[08:57:00 14/01/2014]	io	id=151	t0=[07:45:00 14/01/2014]	el=1	ai=189	cg=1665	cu=1	vo=112.5	vu=ml	st=Stopped
+[08:57:00 14/01/2014]	io	id=94	t0=[08:15:00 14/01/2014]	el=1	cg=1665	cu=1	vo=400	vu=ml
+[09:00:00 14/01/2014]	ad	id=121	io=133	el=100	cg=1665	cu=1	am=100	du=mcgkgmin	rt=IV Drip
+[09:00:00 14/01/2014]	ad	id=25	io=137	el=100	cg=1665	cu=1	am=25000	du=Uhr	rt=IV Drip
+[09:00:00 14/01/2014]	ch	id=1125	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=CCU	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=128	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Full Code	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=128	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Full Code	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=1337	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Agitated	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=1484	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Yes	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=159	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=161	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=211	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=BPM	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=212	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Atrial Fib	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=455	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=122	n1=122	u1=mmHg	v2=71	n2=71	u2=mmHg	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=456	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=82	n1=82	u1=mmHg	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=550	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Universal	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=550	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Universal	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=5815	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=5817	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=5819	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=581	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=5820	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=582	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Cardiac Cath	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=604	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Chest Xray	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=618	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=25	n1=25	u1=BPM	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=646	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=99	n1=99	u1=%	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=742	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[09:00:00 14/01/2014]	ch	id=7914	t0=[08:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Off Guideline	st=NotStopd
+[09:00:00 14/01/2014]	me	id=121	t0=[08:30:00 14/01/2014]	el=1	cg=1665	cu=1	vo=0	do=1	du=mcgkgmin	so=13	sv=250	su=ml	rt=IV Drip
+[09:00:00 14/01/2014]	me	id=142	t0=[08:30:00 14/01/2014]	el=1	cg=1665	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[09:14:00 14/01/2014]	ch	id=1126	t0=[09:11:00 14/01/2014]	el=0	cg=1663	cu=1	v1=7.45	n1=7.45	rs=Final	st=NotStopd
+[09:14:00 14/01/2014]	ch	id=114	t0=[08:43:00 14/01/2014]	el=0	cg=1663	cu=1	v1=18.5106	n1=18.5106	u1=ml/dl	st=NotStopd
+[09:14:00 14/01/2014]	ch	id=114	t0=[09:11:00 14/01/2014]	el=0	cg=1663	cu=1	v1=18.3339	n1=18.3339	u1=ml/dl	st=NotStopd
+[09:14:00 14/01/2014]	ch	id=1529	t0=[09:11:00 14/01/2014]	el=0	cg=1663	cu=1	v1=125	n1=125	rs=Final	st=NotStopd
+[09:14:00 14/01/2014]	ch	id=1535	t0=[09:11:00 14/01/2014]	el=0	cg=1663	cu=1	v1=4.2	n1=4.2	rs=Final	st=NotStopd
+[09:14:00 14/01/2014]	ch	id=776	t0=[09:11:00 14/01/2014]	el=0	cg=1663	cu=1	v1=2	n1=2	rs=Final	st=NotStopd
+[09:14:00 14/01/2014]	ch	id=777	t0=[09:11:00 14/01/2014]	el=0	cg=1663	cu=1	v1=28	n1=28	rs=Final	st=NotStopd
+[09:14:00 14/01/2014]	ch	id=778	t0=[09:11:00 14/01/2014]	el=0	cg=1663	cu=1	v1=39	n1=39	u1=mmHg	rs=Final	st=NotStopd
+[09:14:00 14/01/2014]	ch	id=779	t0=[09:11:00 14/01/2014]	el=0	cg=1663	cu=1	v1=83	n1=83	u1=mmHg	rs=Final	st=NotStopd
+[09:14:00 14/01/2014]	ch	id=780	t0=[09:11:00 14/01/2014]	el=0	cg=1663	cu=1	v1=7.45	n1=7.45	rs=Final	st=NotStopd
+[09:14:00 14/01/2014]	ch	id=811	t0=[09:11:00 14/01/2014]	el=0	cg=1663	cu=1	v1=125	n1=125	rs=Final	st=NotStopd
+[09:14:00 14/01/2014]	ch	id=813	t0=[09:11:00 14/01/2014]	el=0	cg=1663	cu=1	v1=44	n1=44	u1=%	rs=Final	st=NotStopd
+[09:14:00 14/01/2014]	ch	id=829	t0=[09:11:00 14/01/2014]	el=0	cg=1663	cu=1	v1=4.2	n1=4.2	rs=Final	st=NotStopd
+[09:14:00 14/01/2014]	ch	id=834	t0=[09:11:00 14/01/2014]	el=0	cg=1663	cu=1	v1=95	n1=95	u1=%	rs=Final	st=NotStopd
+[10:00:00 14/01/2014]	po	pi=4232018	hi=24795	t0=[11:00:00 14/01/2014]	tf=[20:00:00 16/01/2014]	mn=Morphine Sulfate	pt=Unit Dose	st=Discontinued	rt=IV	fr=Q4-6H:PRN	di=Ongoing	xv=36	xu=Hours
+[10:00:00 14/01/2014]	po	pi=4232059	hi=24795	t0=[11:00:00 14/01/2014]	tf=[12:00:00 16/01/2014]	mn=Hydromorphone	pt=Unit Dose	st=Discontinued	rt=IV	fr=Q6H:PRN	di=Ongoing	xv=36	xu=Hours
+[10:02:00 14/01/2014]	ch	id=1286	t0=[09:00:00 14/01/2014]	el=0	cg=1663	cu=1	v1=23.9	n1=23.9	rs=Final	st=NotStopd
+[10:02:00 14/01/2014]	ch	id=1530	t0=[09:00:00 14/01/2014]	el=0	cg=1663	cu=1	v1=2.4	n1=2.4	rs=Final	st=NotStopd
+[10:02:00 14/01/2014]	ch	id=1533	t0=[09:00:00 14/01/2014]	el=0	cg=1663	cu=1	v1=35	n1=35	rs=Final	st=NotStopd
+[10:02:00 14/01/2014]	ch	id=815	t0=[09:00:00 14/01/2014]	el=0	cg=1663	cu=1	v1=2.4	n1=2.4	rs=Final	st=NotStopd
+[10:02:00 14/01/2014]	ch	id=824	t0=[09:00:00 14/01/2014]	el=0	cg=1663	cu=1	v1=23.9	n1=23.9	rs=Final	st=NotStopd
+[10:02:00 14/01/2014]	ch	id=825	t0=[09:00:00 14/01/2014]	el=0	cg=1663	cu=1	v1=35	n1=35	rs=Final	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=1125	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=CCU	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=1337	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Calm/Cooperative	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=1484	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Yes	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=153	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=5	n1=5	u1=%	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=159	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Rare	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=161	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=PVC's	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=211	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=90	n1=90	u1=BPM	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=212	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Atrial Fib	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=224	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=93	n1=93	u1=mmHg	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=225	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=1:1	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=491	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=32	n1=32	u1=mmHg	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=492	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=46	n1=46	u1=mmHg	v2=23	n2=23	u2=mmHg	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=51	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=106	n1=106	u1=mmHg	v2=78	n2=78	u2=mmHg	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=52	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=93	n1=93	u1=mmHg	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=55	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=126	n1=126	u1=mmHg	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=581	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=59	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=104	n1=104	u1=mmHg	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=618	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=25	n1=25	u1=BPM	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=62	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=73	n1=73	u1=mmHg	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=646	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=97	n1=97	u1=%	st=NotStopd
+[10:32:00 14/01/2014]	ch	id=742	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[10:32:00 14/01/2014]	me	id=121	t0=[10:30:00 14/01/2014]	el=1	cg=2143	cu=1	vo=0	do=0	du=mcgkgmin	so=13	sv=250	su=ml	rt=IV Drip
+[10:32:00 14/01/2014]	me	id=142	t0=[10:30:00 14/01/2014]	el=1	cg=2143	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[10:36:00 14/01/2014]	ch	id=1044	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=6-Mod to Severe	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=1046	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Yes	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=1425	t0=[10:30:00 14/01/2014]	el=1	cg=2143	cu=1	v1=No/Not Sedated	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=154	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=NPO	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=156	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Doppler	v2=Doppler	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=184	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=4 Spontaneously	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=198	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=15	n1=15	u1=points	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=229	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=IABP	v2=Left Femoral	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=231	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=11	n1=11	v2=14	n2=14	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=232	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=WNL	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=235	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=PA line	v2=Left Femoral	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=237	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=11	n1=11	v2=14	n2=14	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=238	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=WNL	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=27	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Soft	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=424	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=427	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=432	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Alert	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=44	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Clean and Dry	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=454	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=6 Obeys Commands	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=455	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=125	n1=125	u1=mmHg	v2=85	n2=85	u2=mmHg	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=456	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=95	n1=95	u1=mmHg	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=46	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Dry Sterile Dsg	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=478	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Teeth/Tissue WNL	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=479	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Oriented x 3	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=48	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=L Femoral	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=522	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Situational	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=524	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=6-Mod to Severe	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=525	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Back	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=527	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Aching	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=549	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Doppler	v2=Doppler	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=591	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=617	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Tachypneic	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=674	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Oral	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=677	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=37.1111	n1=37.1111	u1=Deg. C	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=678	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=98.8	n1=98.8	u1=Deg. F	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=707	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Condom Catheter	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=723	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=5 Oriented	st=NotStopd
+[10:36:00 14/01/2014]	ch	id=80	t0=[10:30:00 14/01/2014]	el=0	cg=2143	cu=1	v1=Present	st=NotStopd
+[11:00:00 14/01/2014]	po	pi=4232127	hi=24795	t0=[12:00:00 14/01/2014]	tf=[11:00:00 15/01/2014]	mn=Furosemide	pt=Unit Dose	st=Expired	rt=IV	fr=ONCE	ds=12	dn=1	dt=1	di=Doses	xv=36	xu=Hours
+[11:00:00 14/01/2014]	po	pi=4232128	hi=24795	t0=[10:00:00 14/01/2014]	tf=[10:00:00 15/01/2014]	mn=Amiodarone HCl	pt=Unit Dose	st=Inactive (Due to a change order)	rt=PO	fr=DAILY	ds=10	dn=1	di=Ongoing	xv=36	xu=Hours
+[11:00:00 14/01/2014]	po	pi=4232129	hi=24795	t0=[12:00:00 14/01/2014]	tf=[18:00:00 18/01/2014]	mn=Lorazepam	pt=Unit Dose	st=Discontinued via patient discharge	rt=IV	fr=Q4H:PRN	di=Ongoing	xv=36	xu=Hours
+[11:40:00 14/01/2014]	ch	id=807	t0=[12:00:00 14/01/2014]	el=0	cg=2165	cu=1	v1=109	n1=109	rs=Manual	st=NotStopd
+[12:00:00 14/01/2014]	po	pi=4232381	hi=24795	t0=[13:00:00 14/01/2014]	tf=[12:00:00 15/01/2014]	mn=Metoprolol	pt=Unit Dose	st=Expired	rt=PO	fr=ONCE	ds=13	dn=1	dt=1	di=Doses	xv=36	xu=Hours
+[12:00:00 14/01/2014]	po	pi=4232382	hi=24795	t0=[13:00:00 14/01/2014]	tf=[12:00:00 15/01/2014]	mn=Metoprolol	pt=Unit Dose	st=Expired	rt=IV	fr=ONCE	ds=13	dn=1	dt=1	di=Doses	xv=36	xu=Hours
+[12:00:00 14/01/2014]	po	pi=4232383	hi=24795	t0=[13:00:00 14/01/2014]	tf=[12:00:00 15/01/2014]	mn=Furosemide	pt=Unit Dose	st=Expired	rt=IV	fr=ONCE	ds=13	dn=1	dt=1	di=Doses	xv=36	xu=Hours
+[12:00:00 14/01/2014]	po	pi=4232384	hi=24795	t0=[13:00:00 14/01/2014]	tf=[13:00:00 14/01/2014]	mn=Lorazepam	pt=Unit Dose	st=Discontinued	rt=PO	fr=Q4-6H:PRN	di=Ongoing	xv=36	xu=Hours
+[12:03:00 14/01/2014]	ch	id=1529	t0=[11:59:00 14/01/2014]	el=0	cg=1663	cu=1	v1=96	n1=96	rs=Final	st=NotStopd
+[12:03:00 14/01/2014]	ch	id=1531	t0=[11:59:00 14/01/2014]	el=0	cg=1663	cu=1	v1=1.11	n1=1.11	rs=Final	st=NotStopd
+[12:03:00 14/01/2014]	ch	id=1535	t0=[11:59:00 14/01/2014]	el=0	cg=1663	cu=1	v1=3.4	n1=3.4	rs=Final	st=NotStopd
+[12:03:00 14/01/2014]	ch	id=811	t0=[11:59:00 14/01/2014]	el=0	cg=1663	cu=1	v1=96	n1=96	rs=Final	st=NotStopd
+[12:03:00 14/01/2014]	ch	id=816	t0=[11:59:00 14/01/2014]	el=0	cg=1663	cu=1	v1=1.01	n1=1.01	rs=Final	st=NotStopd
+[12:03:00 14/01/2014]	ch	id=818	t0=[11:59:00 14/01/2014]	el=0	cg=1663	cu=1	v1=1.11	n1=1.11	rs=Final	st=NotStopd
+[12:03:00 14/01/2014]	ch	id=829	t0=[11:59:00 14/01/2014]	el=0	cg=1663	cu=1	v1=3.4	n1=3.4	rs=Final	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=1125	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=CCU	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=128	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Full Code	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=1337	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Calm/Cooperative	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=1484	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Yes	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=153	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=3	n1=3	u1=%	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=159	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Rare	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=161	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=PVC's	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=211	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=100	n1=100	u1=BPM	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=212	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Atrial Fib	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=224	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=83	n1=83	u1=mmHg	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=225	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1:1	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=455	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=105	n1=105	u1=mmHg	v2=83	n2=83	u2=mmHg	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=456	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=88	n1=88	u1=mmHg	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=491	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=31	n1=31	u1=mmHg	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=492	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=43	n1=43	u1=mmHg	v2=23	n2=23	u2=mmHg	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=51	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=98	n1=98	u1=mmHg	v2=72	n2=72	u2=mmHg	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=52	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=83	n1=83	u1=mmHg	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=550	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Universal	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=55	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=94	n1=94	u1=mmHg	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=5815	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=5817	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=5819	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=581	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=5820	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=59	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=115	n1=115	u1=mmHg	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=618	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=26	n1=26	u1=BPM	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=62	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=69	n1=69	u1=mmHg	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=666	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=4	n1=4	u1=%	st=NotStopd
+[12:05:00 14/01/2014]	ch	id=742	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[12:05:00 14/01/2014]	me	id=121	t0=[11:00:00 14/01/2014]	el=1	cg=1665	cu=1	vo=0	do=0	du=mcgkgmin	so=13	sv=250	su=ml	rt=IV Drip
+[12:05:00 14/01/2014]	me	id=142	t0=[11:00:00 14/01/2014]	el=1	cg=1665	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[12:07:00 14/01/2014]	ch	id=5813	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=mmHg	v2=150	n2=150	u2=mmHg	st=NotStopd
+[12:10:00 14/01/2014]	ch	id=190	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1	n1=1	u1=torr	st=NotStopd
+[12:10:00 14/01/2014]	ch	id=190	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1	n1=1	u1=torr	st=NotStopd
+[12:10:00 14/01/2014]	ch	id=468	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Non-Rebreather	st=NotStopd
+[12:10:00 14/01/2014]	ch	id=468	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Non-Rebreather	st=NotStopd
+[12:10:00 14/01/2014]	ch	id=471	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=15	n1=15	u1=lpm	st=NotStopd
+[12:10:00 14/01/2014]	ch	id=471	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=15	n1=15	u1=lpm	st=NotStopd
+[12:10:00 14/01/2014]	ch	id=646	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=96	n1=96	u1=%	st=NotStopd
+[12:10:00 14/01/2014]	ch	id=646	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=96	n1=96	u1=%	st=NotStopd
+[12:10:00 14/01/2014]	ch	id=664	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=63	n1=63	u1=%	st=NotStopd
+[12:10:00 14/01/2014]	io	id=133	t0=[08:00:00 14/01/2014]	el=1	ai=189	cg=1665	cu=1	vo=0	vu=ml	nb=1
+[12:12:00 14/01/2014]	ch	id=153	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=3	n1=3	u1=%	st=NotStopd
+[12:12:00 14/01/2014]	ch	id=159	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Occasional	st=NotStopd
+[12:12:00 14/01/2014]	ch	id=161	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=PVC's	st=NotStopd
+[12:12:00 14/01/2014]	ch	id=211	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=116	n1=116	u1=BPM	st=NotStopd
+[12:12:00 14/01/2014]	ch	id=212	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Atrial Fib	st=NotStopd
+[12:12:00 14/01/2014]	ch	id=224	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=mmHg	st=NotStopd
+[12:12:00 14/01/2014]	ch	id=225	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1:1	st=NotStopd
+[12:12:00 14/01/2014]	ch	id=51	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=100	n1=100	u1=mmHg	v2=76	n2=76	u2=mmHg	st=NotStopd
+[12:12:00 14/01/2014]	ch	id=52	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=88	n1=88	u1=mmHg	st=NotStopd
+[12:12:00 14/01/2014]	ch	id=55	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=93	n1=93	u1=mmHg	st=NotStopd
+[12:12:00 14/01/2014]	ch	id=581	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[12:12:00 14/01/2014]	ch	id=59	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=114	n1=114	u1=mmHg	st=NotStopd
+[12:12:00 14/01/2014]	ch	id=618	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=27	n1=27	u1=BPM	st=NotStopd
+[12:12:00 14/01/2014]	ch	id=62	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=73	n1=73	u1=mmHg	st=NotStopd
+[12:12:00 14/01/2014]	ch	id=646	t0=[11:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=97	n1=97	u1=%	st=NotStopd
+[12:12:00 14/01/2014]	ch	id=666	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=7	n1=7	u1=%	st=NotStopd
+[12:12:00 14/01/2014]	ch	id=742	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[12:13:00 14/01/2014]	ch	id=491	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=32	n1=32	u1=mmHg	st=NotStopd
+[12:13:00 14/01/2014]	ch	id=492	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=42	n1=42	u1=mmHg	v2=23	n2=23	u2=mmHg	st=NotStopd
+[12:13:00 14/01/2014]	ch	id=823	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=63	n1=63	rs=Manual	st=NotStopd
+[12:13:00 14/01/2014]	ch	id=89	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=4.59849	n1=4.59849	u1=L/min	st=NotStopd
+[12:21:00 14/01/2014]	ch	id=1622	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=ON	st=NotStopd
+[12:21:00 14/01/2014]	ch	id=1623	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Yes	st=NotStopd
+[12:21:00 14/01/2014]	ch	id=823	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	rs=Manual	st=NotStopd
+[12:21:00 14/01/2014]	ch	id=823	t0=[11:30:00 14/01/2014]	el=0	cg=1665	cu=1	rs=Manual	st=NotStopd
+[12:21:00 14/01/2014]	ch	id=89	t0=[11:30:00 14/01/2014]	el=0	cg=1665	cu=1	u1=L/min	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1337	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Calm/Cooperative	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1420	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=...	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1420	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=...	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1421	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Mod anxiety	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1421	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=...	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1422	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=No	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1423	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Not present	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1423	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Not present	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1424	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=16	n1=16	u1=sum	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1424	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=13	n1=13	u1=sum	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1426	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=No	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1428	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Not present	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1428	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Mild	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1430	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=..	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1430	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Mild Nau, No Vom	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1431	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Oriented	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1431	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Oriented	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1432	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Beads/ forehead	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1432	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=...	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1434	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=No	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1435	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=No	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1436	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Very mild	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1436	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1437	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=..	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1437	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Not visible	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1439	t0=[08:30:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[12:44:00 14/01/2014]	ch	id=1439	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[12:44:00 14/01/2014]	me	id=121	t0=[12:00:00 14/01/2014]	el=1	cg=1665	cu=1	vo=0	do=0	du=mcgkgmin	so=13	sv=250	su=ml	rt=IV Drip
+[12:44:00 14/01/2014]	me	id=142	t0=[12:00:00 14/01/2014]	el=1	cg=1665	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[12:45:00 14/01/2014]	ch	id=1429	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=No	st=NotStopd
+[12:45:00 14/01/2014]	ch	id=1433	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=No	st=NotStopd
+[13:00:00 14/01/2014]	po	pi=4232472	hi=24795	t0=[14:00:00 14/01/2014]	tf=[10:00:00 16/01/2014]	mn=Diazepam	pt=Unit Dose	st=Inactive (Due to a change order)	rt=PO	fr=Q6H:PRN	di=Ongoing	xv=36	xu=Hours
+[13:00:00 14/01/2014]	po	pi=4232473	hi=24795	t0=[14:00:00 14/01/2014]	tf=[10:00:00 16/01/2014]	mn=Diazepam	pt=Unit Dose	st=Inactive (Due to a change order)	rt=IV	fr=Q6H:PRN	di=Ongoing	xv=36	xu=Hours
+[13:00:00 14/01/2014]	po	pi=4232474	hi=24795	t0=[14:00:00 14/01/2014]	tf=[13:00:00 15/01/2014]	mn=Potassium Chloride	pt=IV Piggyback	st=Expired	rt=IV	fr=ONCE	ds=14	dn=1	dt=1	di=Doses	xu=Enter on Label
+[13:00:00 14/01/2014]	po	pi=4232475	hi=24795	t0=[14:00:00 14/01/2014]	tf=[13:00:00 15/01/2014]	mn=Potassium Chloride	pt=Unit Dose	st=Expired	rt=PO	fr=ONCE	ds=14	dn=1	dt=1	di=Doses	xv=36	xu=Hours
+[13:00:00 14/01/2014]	po	pi=4232476	hi=24795	t0=[14:00:00 14/01/2014]	tf=[13:00:00 15/01/2014]	mn=Potassium Chloride	pt=Unit Dose	st=Expired	rt=PO	fr=ONCE	ds=14	dn=1	dt=1	di=Doses	xv=36	xu=Hours
+[13:00:00 14/01/2014]	po	pi=4232593	hi=24795	t0=[10:00:00 14/01/2014]	tf=[18:00:00 18/01/2014]	mn=Thiamine HCl	pt=Unit Dose	st=Discontinued via patient discharge	rt=PO	fr=DAILY	ds=10	dn=1	di=Ongoing	xv=36	xu=Hours
+[13:00:00 14/01/2014]	po	pi=4232594	hi=24795	t0=[10:00:00 14/01/2014]	tf=[18:00:00 18/01/2014]	mn=Folic Acid	pt=Unit Dose	st=Discontinued via patient discharge	rt=PO	fr=DAILY	ds=10	dn=1	di=Ongoing	xv=36	xu=Hours
+[13:00:00 14/01/2014]	po	pi=4232626	hi=24795	t0=[10:00:00 14/01/2014]	tf=[18:00:00 18/01/2014]	mn=Multivitamins	pt=Unit Dose	st=Discontinued via patient discharge	rt=PO	fr=DAILY	ds=10	dn=1	di=Ongoing	xv=36	xu=Hours
+[13:33:00 14/01/2014]	io	id=94	t0=[13:30:00 14/01/2014]	el=1	cg=2165	cu=1	vo=900	vu=ml
+[13:34:00 14/01/2014]	ch	id=1540	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=140	n1=140	rs=Final	st=NotStopd
+[13:34:00 14/01/2014]	ch	id=850	t0=[04:20:00 14/01/2014]	el=0	cg=1663	cu=1	v1=140	n1=140	rs=Final	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=1125	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=CCU	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=1125	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=CCU	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=128	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Full Code	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=128	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Full Code	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=1484	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Yes	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=1484	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Yes	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=153	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1	n1=1	u1=%	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=154	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Clear Liquid	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=156	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Weak Palpable	v2=Weak Palpable	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=156	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Easily Palpable	v2=Easily Palpable	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=159	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=159	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=161	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=161	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=None	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=184	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=4 Spontaneously	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=190	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1	n1=1	u1=torr	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=198	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=15	n1=15	u1=points	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=211	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=109	n1=109	u1=BPM	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=211	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=107	n1=107	u1=BPM	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=212	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Atrial Fib	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=212	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Atrial Flutter	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=224	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=70	n1=70	u1=mmHg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=225	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1:1	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=225	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1:1	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=27	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Soft	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=424	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=424	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=425	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Crackles	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=425	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Crackles	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=427	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=427	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=428	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Clear	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=428	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Clear	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=432	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Alert	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=43	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Clean and Dry	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=44	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Clean and Dry	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=44	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Clean and Dry	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=454	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=6 Obeys Commands	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=45	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Dry Sterile Dsg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=468	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Non-Rebreather	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=46	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Dry Sterile Dsg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=46	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Dry Sterile Dsg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=471	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=15	n1=15	u1=lpm	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=478	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Teeth/Tissue WNL	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=479	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Oriented x 3	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=47	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=R Femoral	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=48	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=L Femoral	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=48	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=L Femoral	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=491	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=32	n1=32	u1=mmHg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=492	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=43	n1=43	u1=mmHg	v2=25	n2=25	u2=mmHg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=51	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=93	n1=93	u1=mmHg	v2=71	n2=71	u2=mmHg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=51	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=96	n1=96	u1=mmHg	v2=66	n2=66	u2=mmHg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=52	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=79	n1=79	u1=mmHg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=52	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=64	n1=64	u1=mmHg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=549	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Weak Palpable	v2=Weak Palpable	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=549	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Weak Palpable	v2=Weak Palpable	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=550	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Universal	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=550	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Universal	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=55	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=89	n1=89	u1=mmHg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=5813	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=mmHg	v2=150	n2=150	u2=mmHg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=5813	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=mmHg	v2=150	n2=150	u2=mmHg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=5815	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=5815	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=5817	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=5817	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=5819	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=5819	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=581	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=581	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=5820	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=5820	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=591	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=591	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=593	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Crackles	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=593	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Crackles	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=599	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Clear	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=599	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Clear	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=59	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=104	n1=104	u1=mmHg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=617	t0=[12:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Regular	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=617	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Regular	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=618	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=17	n1=17	u1=BPM	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=618	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=16	n1=16	u1=BPM	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=62	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=65	n1=65	u1=mmHg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=646	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=95	n1=95	u1=%	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=646	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=95	n1=95	u1=%	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=666	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=7	n1=7	u1=%	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=674	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Oral	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=677	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=37.1667	n1=37.1667	u1=Deg. C	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=678	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=98.9	n1=98.9	u1=Deg. F	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=706	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Yellow	v2=Clear	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=707	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Condom Catheter	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=723	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=5 Oriented	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=742	t0=[13:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=742	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[14:58:00 14/01/2014]	ch	id=80	t0=[14:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Present	st=NotStopd
+[14:58:00 14/01/2014]	io	id=102	t0=[13:00:00 14/01/2014]	el=1	ai=103	cg=1665	cu=1	vo=240	vu=ml
+[14:58:00 14/01/2014]	io	id=104	t0=[12:00:00 14/01/2014]	el=1	ai=105	cg=1665	cu=1	vo=50	vu=ml
+[14:58:00 14/01/2014]	io	id=104	t0=[13:00:00 14/01/2014]	el=1	ai=105	cg=1665	cu=1	vo=50	vu=ml
+[14:58:00 14/01/2014]	io	id=136	t0=[13:30:00 14/01/2014]	el=1	ai=189	cg=1665	cu=1	vo=93.2	vu=ml	st=Stopped
+[14:58:00 14/01/2014]	io	id=136	t0=[14:00:00 14/01/2014]	el=1	ai=189	cg=1665	cu=1	vu=ml	st=Stopped
+[14:58:00 14/01/2014]	io	id=137	t0=[14:00:00 14/01/2014]	el=1	ai=189	cg=1665	cu=1	vo=0	vu=ml	nb=1
+[14:58:00 14/01/2014]	io	id=190	t0=[11:00:00 14/01/2014]	el=1	ai=107	cg=1665	cu=1	vo=60	vu=ml
+[14:58:00 14/01/2014]	me	id=121	t0=[13:00:00 14/01/2014]	el=1	cg=1665	cu=1	vo=0	do=0	du=mcgkgmin	so=13	sv=250	su=ml	rt=IV Drip
+[14:58:00 14/01/2014]	me	id=121	t0=[14:00:00 14/01/2014]	el=1	cg=1665	cu=1	vo=0	do=0	du=mcgkgmin	so=13	sv=250	su=ml	rt=IV Drip
+[14:58:00 14/01/2014]	me	id=142	t0=[13:00:00 14/01/2014]	el=1	cg=1665	cu=1	vo=0	do=2	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[14:58:00 14/01/2014]	me	id=142	t0=[14:00:00 14/01/2014]	el=1	cg=1665	cu=1	vo=0	do=0	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[14:58:00 14/01/2014]	me	id=25	t0=[14:00:00 14/01/2014]	el=1	cg=1665	cu=1	vo=0	do=1250	du=Uhr	so=13	sv=250	su=ml	rt=IV Drip
+[15:00:00 14/01/2014]	ch	id=822	t0=[15:00:00 14/01/2014]	el=0	cg=-1	cu=1	st=D/C'd
+[15:01:00 14/01/2014]	ch	id=663	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Friend	st=NotStopd
+[15:01:00 14/01/2014]	ch	id=77	t0=[11:00:00 14/01/2014]	el=0	cg=1665	cu=1	v1=Uncomfortable	st=NotStopd
+[15:01:00 14/01/2014]	ch	id=822	t0=[11:59:00 14/01/2014]	el=0	cg=1665	cu=1	rs=Manual	st=NotStopd
+[17:00:00 14/01/2014]	po	pi=4233599	hi=24795	t0=[18:00:00 14/01/2014]	tf=[17:00:00 14/01/2014]	mn=Hydromorphone	pt=Unit Dose	st=Discontinued	rt=SC	fr=Q4H:PRN	di=Ongoing	xv=36	xu=Hours
+[17:00:00 14/01/2014]	po	pi=4233645	hi=24795	t0=[18:00:00 14/01/2014]	tf=[12:00:00 16/01/2014]	mn=Hydromorphone	pt=Unit Dose	st=Discontinued	rt=IV	fr=Q4H:PRN	di=Ongoing	xv=36	xu=Hours
+[17:38:00 14/01/2014]	ch	id=1046	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=No	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1125	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=CCU	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1125	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=CCU	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=128	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Full Code	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=128	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Full Code	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1337	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Calm/Cooperative	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1420	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=> Norm activity	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1420	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=...	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1421	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=...	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1421	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Mod anxiety	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1423	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Not present	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1423	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Not present	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1424	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=7	n1=7	u1=sum	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1424	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=15	n1=15	u1=sum	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1425	t0=[16:00:00 14/01/2014]	el=1	cg=1563	cu=1	v1=No/Not Sedated	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1426	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Yes	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1426	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=No	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1428	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Very mild	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1428	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Mild	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1429	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=No	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1429	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=No	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1430	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=No N/V	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1430	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=No N/V	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1431	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Oriented	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1431	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Oriented	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1432	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Palms moist	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1432	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=..	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1433	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=No	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1433	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=No	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1434	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=No	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1434	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Yes	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1435	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=No	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1435	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=No	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1436	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=None	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1436	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Mild	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1437	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Not visible	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1437	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=..	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1439	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=None	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1439	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=None	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1484	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Yes	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1484	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Yes	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=153	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=9	n1=9	u1=%	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=154	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=NAS/Low Cholest	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=156	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Weak Palpable	v2=Weak Palpable	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=159	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=None	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=159	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=None	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=161	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=None	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=161	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=None	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1622	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=ON	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=1623	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Yes	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=184	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=4 Spontaneously	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=198	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=15	n1=15	u1=points	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=210	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=15 degrees	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=211	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=107	n1=107	u1=BPM	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=211	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=120	n1=120	u1=BPM	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=212	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Atrial Fib	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=212	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Atrial Fib	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=224	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=81	n1=81	u1=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=224	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=83	n1=83	u1=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=225	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=1:1	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=225	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=1:1	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=229	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=IABP	v2=Left Femoral	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=231	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=11	n1=11	v2=14	n2=14	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=235	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=PA line	v2=Left Femoral	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=237	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=11	n1=11	v2=14	n2=14	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=27	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Soft	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=292	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=11	n1=11	v2=13	n2=13	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=294	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Right Antecub	v2=20 gauge	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=296	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=11	n1=11	v2=13	n2=13	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=297	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Left Antecub	v2=18 gauge	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=31	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Bedrest	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=419	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=On	v2=Left Knee	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=424	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=425	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Crackles	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=427	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=428	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Clear	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=432	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Alert	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=43	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Clean and Dry	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=44	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Clean and Dry	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=454	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=6 Obeys Commands	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=467	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Nasal Cannula	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=46	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Dry Sterile Dsg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=470	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=5	n1=5	u1=lpm	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=471	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=15	n1=15	u1=lpm	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=478	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Teeth/Tissue WNL	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=479	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Oriented x 3	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=47	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=R Femoral	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=48	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=L Femoral	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=491	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=32	n1=32	u1=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=491	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=35	n1=35	u1=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=492	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=45	n1=45	u1=mmHg	v2=24	n2=24	u2=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=492	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=46	n1=46	u1=mmHg	v2=26	n2=26	u2=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=51	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=81	n1=81	u1=mmHg	v2=63	n2=63	u2=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=51	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=99	n1=99	u1=mmHg	v2=77	n2=77	u2=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=52	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=70	n1=70	u1=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=52	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=86	n1=86	u1=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=547	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Supine	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=549	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Weak Palpable	v2=Weak Palpable	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=550	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Universal	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=550	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Universal	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=55	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=89	n1=89	u1=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=55	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=91	n1=91	u1=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=5813	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=60	n1=60	u1=mmHg	v2=110	n2=110	u2=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=5813	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=90	n1=90	u1=mmHg	v2=150	n2=150	u2=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=5815	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=5815	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=5817	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=5817	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=5819	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=5819	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=581	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=581	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=5820	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=5820	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=591	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=593	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Crackles	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=599	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Clear	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=59	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=101	n1=101	u1=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=59	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=110	n1=110	u1=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=617	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Regular	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=618	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=24	n1=24	u1=BPM	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=618	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=24	n1=24	u1=BPM	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=62	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=69	n1=69	u1=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=62	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=68	n1=68	u1=mmHg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=646	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=95	n1=95	u1=%	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=646	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=96	n1=96	u1=%	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=666	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=8	n1=8	u1=%	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=680	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=AtmosAir Mattres	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=704	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Back	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=707	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Condom Catheter	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=723	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=5 Oriented	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=742	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=742	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[17:38:00 14/01/2014]	ch	id=80	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Present	st=NotStopd
+[17:38:00 14/01/2014]	me	id=121	t0=[16:00:00 14/01/2014]	el=1	cg=1563	cu=1	vo=0	do=0	du=mcgkgmin	so=13	sv=250	su=ml	rt=IV Drip
+[17:38:00 14/01/2014]	me	id=121	t0=[17:00:00 14/01/2014]	el=1	cg=1563	cu=1	vo=0	do=0	du=mcgkgmin	so=13	sv=250	su=ml	rt=IV Drip
+[17:38:00 14/01/2014]	me	id=142	t0=[16:00:00 14/01/2014]	el=1	cg=1563	cu=1	vo=0	do=0	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[17:38:00 14/01/2014]	me	id=142	t0=[17:00:00 14/01/2014]	el=1	cg=1563	cu=1	vo=0	do=0	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[17:38:00 14/01/2014]	me	id=25	t0=[16:00:00 14/01/2014]	el=1	cg=1563	cu=1	vo=0	do=1250	du=Uhr	so=13	sv=250	su=ml	rt=IV Drip
+[17:38:00 14/01/2014]	me	id=25	t0=[17:00:00 14/01/2014]	el=1	cg=1563	cu=1	vo=0	do=1250	du=Uhr	so=13	sv=250	su=ml	rt=IV Drip
+[17:41:00 14/01/2014]	ch	id=785	t0=[15:55:00 14/01/2014]	el=0	cg=1663	cu=1	v1=76	n1=76	rs=Final	st=NotStopd
+[18:00:00 14/01/2014]	io	id=133	t0=[18:00:00 14/01/2014]	el=1	ai=189	cg=-1	cu=1	vo=0	st=D/C'd
+[18:00:00 14/01/2014]	io	id=136	t0=[18:00:00 14/01/2014]	el=1	ai=189	cg=-1	cu=1	vo=0	st=D/C'd
+[18:34:00 14/01/2014]	ch	id=1125	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=CCU	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=128	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Full Code	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=1430	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=1484	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Yes	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=159	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=None	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=161	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=None	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=211	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=112	n1=112	u1=BPM	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=212	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Atrial Fib	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=224	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=63	n1=63	u1=mmHg	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=225	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=1:1	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=455	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=86	n1=86	u1=mmHg	v2=57	n2=57	u2=mmHg	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=456	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=63	n1=63	u1=mmHg	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=491	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=32	n1=32	u1=mmHg	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=492	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=41	n1=41	u1=mmHg	v2=26	n2=26	u2=mmHg	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=51	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=73	n1=73	u1=mmHg	v2=60	n2=60	u2=mmHg	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=52	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=65	n1=65	u1=mmHg	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=550	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Universal	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=55	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=75	n1=75	u1=mmHg	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=5813	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=90	n1=90	u1=mmHg	v2=150	n2=150	u2=mmHg	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=5815	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=5817	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=5819	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=581	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=5820	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=59	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=78	n1=78	u1=mmHg	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=618	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=15	n1=15	u1=BPM	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=621	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=None	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=62	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=61	n1=61	u1=mmHg	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=637	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=3 rails up	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=644	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Intact	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=646	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=96	n1=96	u1=%	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=663	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Friend	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=674	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Oral	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=677	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=36.7778	n1=36.7778	u1=Deg. C	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=678	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=98.2	n1=98.2	u1=Deg. F	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=742	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=77	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Calm	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=77	t0=[17:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Agitated	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=77	t0=[18:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Sleeping	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=82	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Bedfast	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=83	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=No Apparent Prob	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=84	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Very Limited	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=85	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Rarely Moist	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=86	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Adequate	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=87	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=16	n1=16	u1=number	st=NotStopd
+[18:34:00 14/01/2014]	ch	id=88	t0=[16:00:00 14/01/2014]	el=0	cg=1563	cu=1	v1=Sl. Limited	st=NotStopd
+[18:34:00 14/01/2014]	io	id=102	t0=[16:00:00 14/01/2014]	el=1	ai=103	cg=1563	cu=1	vo=120	vu=ml
+[18:34:00 14/01/2014]	io	id=102	t0=[17:00:00 14/01/2014]	el=1	ai=103	cg=1563	cu=1	vo=120	vu=ml
+[18:34:00 14/01/2014]	io	id=137	t0=[18:00:00 14/01/2014]	el=1	ai=189	cg=1563	cu=1	vo=50	vu=ml
+[18:34:00 14/01/2014]	io	id=151	t0=[18:00:00 14/01/2014]	el=1	ai=189	cg=1563	cu=1	vo=100	vu=ml
+[18:34:00 14/01/2014]	io	id=94	t0=[18:00:00 14/01/2014]	el=1	cg=1563	cu=1	vo=500	vu=ml
+[18:34:00 14/01/2014]	me	id=121	t0=[18:00:00 14/01/2014]	el=1	cg=1563	cu=1	vo=0	do=0	du=mcgkgmin	so=13	sv=250	su=ml	rt=IV Drip
+[18:34:00 14/01/2014]	me	id=142	t0=[18:00:00 14/01/2014]	el=1	cg=1563	cu=1	vo=0	do=0	du=mcgkgmin	so=13	sv=100	su=ml	rt=IV Drip
+[18:34:00 14/01/2014]	me	id=25	t0=[18:00:00 14/01/2014]	el=1	cg=1563	cu=1	vo=0	do=1250	du=Uhr	so=13	sv=250	su=ml	rt=IV Drip
+[19:22:00 14/01/2014]	ch	id=1125	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=CCU	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=128	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Full Code	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=1484	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=159	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=161	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=211	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=119	n1=119	u1=BPM	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=212	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Atrial Fib	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=225	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=1:1	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=455	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=93	n1=93	u1=mmHg	v2=44	n2=44	u2=mmHg	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=456	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=57	n1=57	u1=mmHg	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=491	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=29	n1=29	u1=mmHg	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=492	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=40	n1=40	u1=mmHg	v2=22	n2=22	u2=mmHg	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=51	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=70	n1=70	u1=mmHg	v2=54	n2=54	u2=mmHg	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=52	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=62	n1=62	u1=mmHg	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=550	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Universal	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=5813	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=150	n2=150	u2=mmHg	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=5815	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=50	n1=50	u1=BPM	v2=140	n2=140	u2=BPM	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=5817	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=5819	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=581	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=5820	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=618	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=14	n1=14	u1=BPM	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=646	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=95	n1=95	u1=%	st=NotStopd
+[19:22:00 14/01/2014]	ch	id=742	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[19:22:00 14/01/2014]	me	id=25	t0=[19:00:00 14/01/2014]	el=1	cg=1865	cu=1	vo=0	do=1250	du=Uhr	so=13	sv=250	su=ml	rt=IV Drip
+[19:23:00 14/01/2014]	io	id=137	t0=[19:00:00 14/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=12.5	vu=ml
+[19:23:00 14/01/2014]	io	id=151	t0=[19:00:00 14/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=10	vu=ml
+[19:24:00 14/01/2014]	ch	id=154	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=NAS/Low Cholest	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=184	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=4 Spontaneously	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=198	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=15	n1=15	u1=points	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=27	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Soft Distended	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=424	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=425	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Crackles	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=427	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=428	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Clear	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=432	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Alert	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=43	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Clean and Dry	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=44	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Clean and Dry	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=454	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=6 Obeys Commands	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=45	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Dry Sterile Dsg	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=46	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Dry Sterile Dsg	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=478	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Teeth/Tissue WNL	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=479	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Oriented x 2	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=47	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=R Femoral	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=48	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=L Femoral	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=591	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=593	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Crackles	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=599	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Clear	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=617	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Regular	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=707	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Voids	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=723	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=5 Oriented	st=NotStopd
+[19:24:00 14/01/2014]	ch	id=80	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Present	st=NotStopd
+[19:27:00 14/01/2014]	ch	id=1420	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=> Norm activity	st=NotStopd
+[19:27:00 14/01/2014]	ch	id=1421	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Mildly anxious	st=NotStopd
+[19:27:00 14/01/2014]	ch	id=1423	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Not present	st=NotStopd
+[19:27:00 14/01/2014]	ch	id=1424	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=3	n1=3	u1=sum	st=NotStopd
+[19:27:00 14/01/2014]	ch	id=1426	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[19:27:00 14/01/2014]	ch	id=1428	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Not present	st=NotStopd
+[19:27:00 14/01/2014]	ch	id=1429	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[19:27:00 14/01/2014]	ch	id=1430	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=No N/V	st=NotStopd
+[19:27:00 14/01/2014]	ch	id=1431	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=No addit/ ? date	st=NotStopd
+[19:27:00 14/01/2014]	ch	id=1432	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=No sweat visible	st=NotStopd
+[19:27:00 14/01/2014]	ch	id=1433	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[19:27:00 14/01/2014]	ch	id=1434	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[19:27:00 14/01/2014]	ch	id=1435	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[19:27:00 14/01/2014]	ch	id=1436	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[19:27:00 14/01/2014]	ch	id=1437	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=No Tremor	st=NotStopd
+[19:27:00 14/01/2014]	ch	id=1439	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[20:00:00 14/01/2014]	ch	id=468	t0=[20:00:00 14/01/2014]	el=0	cg=-1	cu=1	st=D/C'd
+[20:00:00 14/01/2014]	ch	id=471	t0=[20:00:00 14/01/2014]	el=0	cg=-1	cu=1	st=D/C'd
+[20:07:00 14/01/2014]	ch	id=813	t0=[20:07:00 14/01/2014]	el=0	cg=1663	cu=1	v1=39	n1=39	u1=%	rs=Final	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=1125	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=CCU	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=128	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Full Code	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=1484	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=159	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=161	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=1622	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=ON	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=1623	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=211	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=111	n1=111	u1=BPM	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=212	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Atrial Fib	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=225	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=1:1	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=455	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=96	n1=96	u1=mmHg	v2=70	n2=70	u2=mmHg	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=456	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=75	n1=75	u1=mmHg	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=491	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=27	n1=27	u1=mmHg	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=492	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=37	n1=37	u1=mmHg	v2=17	n2=17	u2=mmHg	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=51	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=73	n1=73	u1=mmHg	v2=56	n2=56	u2=mmHg	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=52	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=65	n1=65	u1=mmHg	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=550	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Universal	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=5813	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=150	n2=150	u2=mmHg	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=5815	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=50	n1=50	u1=BPM	v2=140	n2=140	u2=BPM	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=5817	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=5819	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=581	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=5820	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=618	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=16	n1=16	u1=BPM	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=646	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=96	n1=96	u1=%	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=674	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Oral	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=677	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=37.7222	n1=37.7222	u1=Deg. C	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=678	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=99.9	n1=99.9	u1=Deg. F	st=NotStopd
+[20:29:00 14/01/2014]	ch	id=742	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[20:29:00 14/01/2014]	me	id=25	t0=[20:00:00 14/01/2014]	el=1	cg=1865	cu=1	vo=0	do=1250	du=Uhr	so=13	sv=250	su=ml	rt=IV Drip
+[20:32:00 14/01/2014]	ch	id=224	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=69	n1=69	u1=mmHg	st=NotStopd
+[20:32:00 14/01/2014]	ch	id=55	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=76	n1=76	u1=mmHg	st=NotStopd
+[20:32:00 14/01/2014]	ch	id=59	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=78	n1=78	u1=mmHg	st=NotStopd
+[20:32:00 14/01/2014]	ch	id=62	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=58	n1=58	u1=mmHg	st=NotStopd
+[20:33:00 14/01/2014]	ch	id=1046	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[20:33:00 14/01/2014]	ch	id=1087	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Pt Verbalized	st=NotStopd
+[20:33:00 14/01/2014]	ch	id=1337	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Calm/Cooperative	st=NotStopd
+[20:33:00 14/01/2014]	ch	id=224	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=65	n1=65	u1=mmHg	st=NotStopd
+[20:33:00 14/01/2014]	ch	id=55	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=71	n1=71	u1=mmHg	st=NotStopd
+[20:33:00 14/01/2014]	ch	id=59	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=80	n1=80	u1=mmHg	st=NotStopd
+[20:33:00 14/01/2014]	ch	id=62	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=58	n1=58	u1=mmHg	st=NotStopd
+[20:34:00 14/01/2014]	ch	id=187	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Fam Talked to MD	st=NotStopd
+[20:34:00 14/01/2014]	ch	id=467	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Nasal Cannula	st=NotStopd
+[20:34:00 14/01/2014]	ch	id=470	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=5	n1=5	u1=lpm	st=NotStopd
+[20:34:00 14/01/2014]	ch	id=637	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=All rails up	st=NotStopd
+[20:34:00 14/01/2014]	ch	id=644	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Intact	st=NotStopd
+[20:34:00 14/01/2014]	ch	id=663	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Friend	st=NotStopd
+[20:34:00 14/01/2014]	ch	id=77	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Anxious	st=NotStopd
+[20:34:00 14/01/2014]	ch	id=82	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Bedfast	st=NotStopd
+[20:34:00 14/01/2014]	ch	id=83	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=No Apparent Prob	st=NotStopd
+[20:34:00 14/01/2014]	ch	id=84	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Sl. Limited	st=NotStopd
+[20:34:00 14/01/2014]	ch	id=85	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Rarely Moist	st=NotStopd
+[20:34:00 14/01/2014]	ch	id=86	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Adequate	st=NotStopd
+[20:34:00 14/01/2014]	ch	id=87	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=17	n1=17	u1=number	st=NotStopd
+[20:34:00 14/01/2014]	ch	id=88	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Sl. Limited	st=NotStopd
+[20:34:00 14/01/2014]	io	id=137	t0=[20:00:00 14/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=12.5	vu=ml
+[20:34:00 14/01/2014]	io	id=151	t0=[20:00:00 14/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=10	vu=ml
+[20:35:00 14/01/2014]	ch	id=210	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=15 degrees	st=NotStopd
+[20:35:00 14/01/2014]	ch	id=229	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=IABP	v2=Left Femoral	st=NotStopd
+[20:35:00 14/01/2014]	ch	id=230	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[20:35:00 14/01/2014]	ch	id=231	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=11	n1=11	v2=14	n2=14	st=NotStopd
+[20:35:00 14/01/2014]	ch	id=232	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=WNL	st=NotStopd
+[20:35:00 14/01/2014]	ch	id=235	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=PA line	v2=Left Femoral	st=NotStopd
+[20:35:00 14/01/2014]	ch	id=237	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=11	n1=11	v2=14	n2=14	st=NotStopd
+[20:35:00 14/01/2014]	ch	id=238	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=WNL	st=NotStopd
+[20:35:00 14/01/2014]	ch	id=292	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=11	n1=11	v2=13	n2=13	st=NotStopd
+[20:35:00 14/01/2014]	ch	id=294	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Right Antecub	v2=20 gauge	st=NotStopd
+[20:35:00 14/01/2014]	ch	id=296	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=11	n1=11	v2=13	n2=13	st=NotStopd
+[20:35:00 14/01/2014]	ch	id=297	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Left Antecub	v2=18 gauge	st=NotStopd
+[20:35:00 14/01/2014]	ch	id=31	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Bedrest	st=NotStopd
+[20:35:00 14/01/2014]	ch	id=324	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=WNL	st=NotStopd
+[20:35:00 14/01/2014]	ch	id=325	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=WNL	st=NotStopd
+[20:35:00 14/01/2014]	ch	id=419	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=On	v2=Left Knee	st=NotStopd
+[20:35:00 14/01/2014]	ch	id=680	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=AtmosAir Mattres	st=NotStopd
+[20:35:00 14/01/2014]	ch	id=704	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Side to Side	st=NotStopd
+[20:46:00 14/01/2014]	ch	id=814	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=13.1	n1=13.1	u1=gm/dl	rs=Manual	st=NotStopd
+[20:47:00 14/01/2014]	ch	id=116	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=2.07792	n1=2.07792	u1=...	st=NotStopd
+[20:47:00 14/01/2014]	ch	id=823	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=62	n1=62	rs=Manual	st=NotStopd
+[20:47:00 14/01/2014]	ch	id=834	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=96	n1=96	u1=%	rs=Manual	st=NotStopd
+[20:47:00 14/01/2014]	ch	id=89	t0=[20:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=4.83801	n1=4.83801	u1=L/min	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=1125	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=CCU	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=128	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Full Code	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=1484	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=153	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=3	n1=3	u1=%	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=159	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=161	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=211	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=115	n1=115	u1=BPM	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=212	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Atrial Fib	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=224	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=68	n1=68	u1=mmHg	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=225	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=1:1	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=455	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=85	n1=85	u1=mmHg	v2=61	n2=61	u2=mmHg	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=456	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=66	n1=66	u1=mmHg	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=491	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=29	n1=29	u1=mmHg	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=492	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=41	n1=41	u1=mmHg	v2=19	n2=19	u2=mmHg	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=51	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=84	n1=84	u1=mmHg	v2=64	n2=64	u2=mmHg	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=52	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=70	n1=70	u1=mmHg	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=550	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Universal	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=55	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=74	n1=74	u1=mmHg	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=5813	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=150	n2=150	u2=mmHg	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=5815	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=50	n1=50	u1=BPM	v2=140	n2=140	u2=BPM	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=5817	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=5819	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=581	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=5820	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=59	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=79	n1=79	u1=mmHg	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=618	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=13	n1=13	u1=BPM	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=62	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=61	n1=61	u1=mmHg	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=646	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=98	n1=98	u1=%	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=666	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=10	n1=10	u1=%	st=NotStopd
+[21:10:00 14/01/2014]	ch	id=742	t0=[21:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[21:10:00 14/01/2014]	me	id=25	t0=[21:00:00 14/01/2014]	el=1	cg=1865	cu=1	vo=0	do=1250	du=Uhr	so=13	sv=250	su=ml	rt=IV Drip
+[21:58:00 14/01/2014]	io	id=102	t0=[22:00:00 14/01/2014]	el=1	ai=103	cg=1865	cu=1	vo=120	vu=ml
+[21:58:00 14/01/2014]	io	id=137	t0=[21:00:00 14/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=12.5	vu=ml
+[21:58:00 14/01/2014]	io	id=137	t0=[22:00:00 14/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=12.5	vu=ml
+[21:58:00 14/01/2014]	io	id=151	t0=[21:00:00 14/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=10	vu=ml
+[21:58:00 14/01/2014]	io	id=151	t0=[22:00:00 14/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=10	vu=ml
+[21:58:00 14/01/2014]	to	id=20	t0=[23:00:00 14/01/2014]	el=2	cg=1865	cu=1	cv=600	ac=24	ap=none	re=0
+[22:03:00 14/01/2014]	ch	id=1420	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Normal activity	st=NotStopd
+[22:03:00 14/01/2014]	ch	id=1421	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Mildly anxious	st=NotStopd
+[22:03:00 14/01/2014]	ch	id=1423	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Not present	st=NotStopd
+[22:03:00 14/01/2014]	ch	id=1424	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=2	n1=2	u1=sum	st=NotStopd
+[22:03:00 14/01/2014]	ch	id=1426	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[22:03:00 14/01/2014]	ch	id=1428	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Not present	st=NotStopd
+[22:03:00 14/01/2014]	ch	id=1429	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[22:03:00 14/01/2014]	ch	id=1430	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=No N/V	st=NotStopd
+[22:03:00 14/01/2014]	ch	id=1431	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=No addit/ ? date	st=NotStopd
+[22:03:00 14/01/2014]	ch	id=1432	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=No sweat visible	st=NotStopd
+[22:03:00 14/01/2014]	ch	id=1433	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[22:03:00 14/01/2014]	ch	id=1434	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[22:03:00 14/01/2014]	ch	id=1435	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[22:03:00 14/01/2014]	ch	id=1436	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[22:03:00 14/01/2014]	ch	id=1437	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=No Tremor	st=NotStopd
+[22:03:00 14/01/2014]	ch	id=1439	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=1125	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=CCU	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=128	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Full Code	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=1484	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=153	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=1	n1=1	u1=%	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=159	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=161	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=211	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=114	n1=114	u1=BPM	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=212	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Atrial Fib	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=224	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=70	n1=70	u1=mmHg	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=225	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=1:1	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=455	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=83	n1=83	u1=mmHg	v2=65	n2=65	u2=mmHg	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=456	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=69	n1=69	u1=mmHg	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=491	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=29	n1=29	u1=mmHg	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=492	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=39	n1=39	u1=mmHg	v2=21	n2=21	u2=mmHg	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=51	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=76	n1=76	u1=mmHg	v2=59	n2=59	u2=mmHg	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=52	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=64	n1=64	u1=mmHg	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=550	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Universal	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=55	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=74	n1=74	u1=mmHg	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=5813	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=150	n2=150	u2=mmHg	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=5815	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=50	n1=50	u1=BPM	v2=140	n2=140	u2=BPM	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=5817	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=5819	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=581	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=5820	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=59	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=79	n1=79	u1=mmHg	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=618	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=15	n1=15	u1=BPM	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=62	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=58	n1=58	u1=mmHg	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=646	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=98	n1=98	u1=%	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=666	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=2	n1=2	u1=%	st=NotStopd
+[22:15:00 14/01/2014]	ch	id=742	t0=[22:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[22:15:00 14/01/2014]	me	id=25	t0=[22:00:00 14/01/2014]	el=1	cg=1865	cu=1	vo=0	do=1250	du=Uhr	so=13	sv=250	su=ml	rt=IV Drip
+[22:45:00 14/01/2014]	ch	id=807	t0=[22:00:00 14/01/2014]	el=0	cg=2735	cu=1	v1=116	n1=116	rs=Manual	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=1125	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=CCU	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=128	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Full Code	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=1484	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=153	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=1	n1=1	u1=%	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=159	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=161	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=211	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=118	n1=118	u1=BPM	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=212	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Atrial Fib	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=224	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=73	n1=73	u1=mmHg	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=225	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=1:1	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=455	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=88	n1=88	u1=mmHg	v2=64	n2=64	u2=mmHg	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=456	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=70	n1=70	u1=mmHg	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=491	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=28	n1=28	u1=mmHg	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=492	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=35	n1=35	u1=mmHg	v2=23	n2=23	u2=mmHg	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=51	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=74	n1=74	u1=mmHg	v2=62	n2=62	u2=mmHg	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=52	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=69	n1=69	u1=mmHg	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=550	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Universal	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=55	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=75	n1=75	u1=mmHg	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=5813	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=150	n2=150	u2=mmHg	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=5815	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=50	n1=50	u1=BPM	v2=140	n2=140	u2=BPM	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=5817	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=5819	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=581	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=5820	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=59	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=86	n1=86	u1=mmHg	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=618	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=16	n1=16	u1=BPM	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=62	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=61	n1=61	u1=mmHg	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=646	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=98	n1=98	u1=%	st=NotStopd
+[23:10:00 14/01/2014]	ch	id=742	t0=[23:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[23:10:00 14/01/2014]	io	id=137	t0=[23:00:00 14/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=12.5	vu=ml
+[23:10:00 14/01/2014]	io	id=151	t0=[23:00:00 14/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=10	vu=ml
+[23:10:00 14/01/2014]	me	id=25	t0=[23:00:00 14/01/2014]	el=1	cg=1865	cu=1	vo=0	do=1250	du=Uhr	so=13	sv=250	su=ml	rt=IV Drip
+[23:10:00 14/01/2014]	to	id=18	t0=[23:00:00 14/01/2014]	el=2	cg=1865	cu=1	pv=22.5	cv=1908.2	ac=24	ap=none	re=0
+[23:10:00 14/01/2014]	to	id=1	t0=[23:00:00 14/01/2014]	el=2	cg=1865	cu=1	pv=22.5	cv=2568.2	ac=24	ap=none	re=0
+[00:03:00 15/01/2014]	ch	id=1125	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=CCU	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=128	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Full Code	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=1484	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=159	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=161	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=1622	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=ON	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=1623	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=211	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=121	n1=121	u1=BPM	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=212	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Atrial Fib	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=224	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=77	n1=77	u1=mmHg	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=225	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=1:1	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=455	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=96	n1=96	u1=mmHg	v2=68	n2=68	u2=mmHg	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=456	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=75	n1=75	u1=mmHg	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=491	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=28	n1=28	u1=mmHg	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=492	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=38	n1=38	u1=mmHg	v2=23	n2=23	u2=mmHg	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=51	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=82	n1=82	u1=mmHg	v2=64	n2=64	u2=mmHg	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=52	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=72	n1=72	u1=mmHg	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=550	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Universal	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=55	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=81	n1=81	u1=mmHg	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=5813	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=150	n2=150	u2=mmHg	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=5815	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=50	n1=50	u1=BPM	v2=140	n2=140	u2=BPM	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=5817	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=5819	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=581	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=5820	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=59	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=88	n1=88	u1=mmHg	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=618	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=16	n1=16	u1=BPM	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=62	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=67	n1=67	u1=mmHg	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=646	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=99	n1=99	u1=%	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=666	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=1	n1=1	u1=%	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=674	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Oral	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=677	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=36.9444	n1=36.9444	u1=Deg. C	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=678	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=98.5	n1=98.5	u1=Deg. F	st=NotStopd
+[00:03:00 15/01/2014]	ch	id=742	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[00:03:00 15/01/2014]	me	id=25	t0=[00:00:00 15/01/2014]	el=1	cg=1865	cu=1	vo=0	do=1250	du=Uhr	so=13	sv=250	su=ml	rt=IV Drip
+[00:05:00 15/01/2014]	io	id=137	t0=[00:00:00 15/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=12.5	vu=ml
+[00:05:00 15/01/2014]	io	id=151	t0=[00:00:00 15/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=10	vu=ml
+[00:50:00 15/01/2014]	ch	id=1046	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=1087	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Pt Verbalized	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=1337	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Calm/Cooperative	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=1420	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Normal activity	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=1421	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Mildly anxious	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=1423	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Not present	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=1424	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=2	n1=2	u1=sum	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=1426	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=1428	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Not present	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=1429	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=1430	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No N/V	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=1431	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No addit/ ? date	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=1432	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No sweat visible	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=1433	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=1434	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=1435	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=1436	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=1437	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No Tremor	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=1439	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=467	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Nasal Cannula	st=NotStopd
+[00:50:00 15/01/2014]	ch	id=470	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=5	n1=5	u1=lpm	st=NotStopd
+[00:50:00 15/01/2014]	io	id=137	t0=[01:00:00 15/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=12.5	vu=ml
+[00:50:00 15/01/2014]	io	id=151	t0=[01:00:00 15/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=10	vu=ml
+[00:51:00 15/01/2014]	ch	id=154	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=NAS/Low Cholest	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=156	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Weak Palpable	v2=Weak Palpable	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=156	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Weak Palpable	v2=Weak Palpable	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=184	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=4 Spontaneously	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=198	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=15	n1=15	u1=points	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=27	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Soft Distended	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=424	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=425	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Crackles	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=427	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=428	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Clear	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=432	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Dozing Intermit	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=43	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Clean and Dry	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=44	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Clean and Dry	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=454	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=6 Obeys Commands	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=45	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Dry Sterile Dsg	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=46	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Dry Sterile Dsg	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=478	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Teeth/Tissue WNL	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=479	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Oriented x 2	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=47	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=R Femoral	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=48	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=L Femoral	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=549	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Weak Palpable	v2=Weak Palpable	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=549	t0=[19:00:00 14/01/2014]	el=0	cg=1865	cu=1	v1=Weak Palpable	v2=Weak Palpable	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=591	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=593	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Crackles	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=599	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Clear	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=617	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Regular	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=723	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=5 Oriented	st=NotStopd
+[00:51:00 15/01/2014]	ch	id=80	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Present	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=210	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=15 degrees	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=229	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=IABP	v2=Left Femoral	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=231	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=11	n1=11	v2=14	n2=14	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=232	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=WNL	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=235	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=PA line	v2=Left Femoral	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=237	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=11	n1=11	v2=14	n2=14	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=238	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=WNL	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=292	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=11	n1=11	v2=13	n2=13	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=294	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Right Antecub	v2=20 gauge	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=296	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=11	n1=11	v2=13	n2=13	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=297	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Left Antecub	v2=18 gauge	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=31	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Bedrest	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=324	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=WNL	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=325	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=WNL	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=419	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=On	v2=Left Knee	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=637	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=All rails up	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=644	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Intact	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=663	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Friend	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=680	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=AtmosAir Mattres	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=77	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Anxious	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=82	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Bedfast	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=83	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No Apparent Prob	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=84	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Sl. Limited	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=85	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Rarely Moist	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=86	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Adequate	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=87	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=17	n1=17	u1=number	st=NotStopd
+[00:52:00 15/01/2014]	ch	id=88	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Sl. Limited	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=1125	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=CCU	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=128	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Full Code	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=1484	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=159	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=161	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=211	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=109	n1=109	u1=BPM	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=212	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Atrial Fib	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=224	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=73	n1=73	u1=mmHg	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=225	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=1:1	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=455	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=91	n1=91	u1=mmHg	v2=70	n2=70	u2=mmHg	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=456	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=74	n1=74	u1=mmHg	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=491	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=27	n1=27	u1=mmHg	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=492	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=35	n1=35	u1=mmHg	v2=21	n2=21	u2=mmHg	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=51	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=85	n1=85	u1=mmHg	v2=64	n2=64	u2=mmHg	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=52	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=75	n1=75	u1=mmHg	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=550	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Universal	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=55	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=82	n1=82	u1=mmHg	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=5813	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=150	n2=150	u2=mmHg	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=5815	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=50	n1=50	u1=BPM	v2=140	n2=140	u2=BPM	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=5817	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=5819	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=581	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=5820	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=59	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=88	n1=88	u1=mmHg	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=618	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=15	n1=15	u1=BPM	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=62	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=64	n1=64	u1=mmHg	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=646	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=98	n1=98	u1=%	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=666	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=3	n1=3	u1=%	st=NotStopd
+[01:19:00 15/01/2014]	ch	id=742	t0=[01:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[01:19:00 15/01/2014]	me	id=25	t0=[01:00:00 15/01/2014]	el=1	cg=1865	cu=1	vo=0	do=1250	du=Uhr	so=13	sv=250	su=ml	rt=IV Drip
+[01:21:00 15/01/2014]	ch	id=785	t0=[00:08:00 15/01/2014]	el=0	cg=1663	cu=1	v1=31	n1=31	rs=Final	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=1125	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=CCU	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=128	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Full Code	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=1484	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=153	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=2	n1=2	u1=%	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=159	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=161	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=211	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=105	n1=105	u1=BPM	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=212	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Atrial Fib	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=224	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=74	n1=74	u1=mmHg	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=225	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=1:1	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=455	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=93	n1=93	u1=mmHg	v2=54	n2=54	u2=mmHg	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=456	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=64	n1=64	u1=mmHg	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=491	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=27	n1=27	u1=mmHg	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=492	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=35	n1=35	u1=mmHg	v2=22	n2=22	u2=mmHg	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=51	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=83	n1=83	u1=mmHg	v2=64	n2=64	u2=mmHg	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=52	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=78	n1=78	u1=mmHg	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=550	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Universal	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=55	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=80	n1=80	u1=mmHg	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=5813	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=150	n2=150	u2=mmHg	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=5815	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=50	n1=50	u1=BPM	v2=140	n2=140	u2=BPM	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=5817	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=5819	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=581	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=5820	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=59	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=93	n1=93	u1=mmHg	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=618	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=21	n1=21	u1=BPM	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=62	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=62	n1=62	u1=mmHg	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=646	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=100	n1=100	u1=%	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=666	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=3	n1=3	u1=%	st=NotStopd
+[02:27:00 15/01/2014]	ch	id=742	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[02:27:00 15/01/2014]	io	id=137	t0=[02:00:00 15/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=12.5	vu=ml
+[02:27:00 15/01/2014]	io	id=151	t0=[02:00:00 15/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=10	vu=ml
+[02:27:00 15/01/2014]	me	id=25	t0=[02:00:00 15/01/2014]	el=1	cg=1865	cu=1	vo=0	do=1250	du=Uhr	so=13	sv=250	su=ml	rt=IV Drip
+[03:11:00 15/01/2014]	io	id=137	t0=[03:00:00 15/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=12.5	vu=ml
+[03:11:00 15/01/2014]	io	id=151	t0=[03:00:00 15/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=10	vu=ml
+[03:11:00 15/01/2014]	io	id=94	t0=[03:00:00 15/01/2014]	el=1	cg=1865	cu=1	vo=250	vu=ml
+[03:11:00 15/01/2014]	io	id=94	t0=[23:00:00 14/01/2014]	el=1	cg=1865	cu=1	vo=300	vu=ml
+[03:11:00 15/01/2014]	to	id=23	t0=[23:00:00 14/01/2014]	el=2	cg=1865	cu=1	pv=300	cv=300	ac=1	ap=none	re=0
+[03:11:00 15/01/2014]	to	id=26	t0=[23:00:00 14/01/2014]	el=2	cg=1865	cu=1	pv=300	cv=2790	ac=24	ap=none	re=0
+[03:11:00 15/01/2014]	to	id=27	t0=[23:00:00 14/01/2014]	el=2	cg=1865	cu=1	pv=-277.5	cv=-221.8	ac=24	ap=carryForward	re=0
+[03:11:00 15/01/2014]	to	id=28	t0=[23:00:00 14/01/2014]	el=2	cg=1865	cu=1	pv=-277.5	cv=-705.8	ac=multiple days	ap=carryForward	re=0
+[03:11:00 15/01/2014]	to	id=29	t0=[23:00:00 14/01/2014]	el=2	cg=1865	cu=1	pv=-277.5	cv=-277.5	ac=1	ap=none	re=0
+[03:11:00 15/01/2014]	to	id=2	t0=[23:00:00 14/01/2014]	el=2	cg=1865	cu=1	pv=300	cv=2790	ac=24	ap=carryForward	re=0
+[03:13:00 15/01/2014]	ch	id=1125	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=CCU	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=128	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Full Code	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=1484	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=153	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=3	n1=3	u1=%	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=159	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=161	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=211	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=105	n1=105	u1=BPM	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=212	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Atrial Fib	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=224	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=74	n1=74	u1=mmHg	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=225	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=1:1	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=455	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=101	n1=101	u1=mmHg	v2=74	n2=74	u2=mmHg	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=456	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=79	n1=79	u1=mmHg	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=491	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=30	n1=30	u1=mmHg	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=492	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=39	n1=39	u1=mmHg	v2=24	n2=24	u2=mmHg	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=51	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=81	n1=81	u1=mmHg	v2=63	n2=63	u2=mmHg	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=52	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=70	n1=70	u1=mmHg	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=550	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Universal	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=55	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=76	n1=76	u1=mmHg	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=5813	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=150	n2=150	u2=mmHg	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=5815	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=50	n1=50	u1=BPM	v2=140	n2=140	u2=BPM	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=5817	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=5819	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=581	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=5820	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=59	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=618	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=16	n1=16	u1=BPM	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=62	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=60	n1=60	u1=mmHg	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=646	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=99	n1=99	u1=%	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=666	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=5	n1=5	u1=%	st=NotStopd
+[03:13:00 15/01/2014]	ch	id=742	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[03:13:00 15/01/2014]	me	id=25	t0=[03:00:00 15/01/2014]	el=1	cg=1865	cu=1	vo=0	do=1250	du=Uhr	so=13	sv=250	su=ml	rt=IV Drip
+[03:15:00 15/01/2014]	ch	id=1044	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=4-Mild to Mod	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1045	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=2-Mild	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1046	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1089	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1420	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Normal activity	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1421	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Mildly anxious	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1423	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Not present	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1424	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=2	n1=2	u1=sum	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1426	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1428	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Not present	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1429	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1430	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No N/V	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1431	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No addit/ ? date	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1432	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No sweat visible	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1433	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1434	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1435	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1436	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1437	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No Tremor	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=1439	t0=[02:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=522	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Situational	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=524	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=4-Mild to Mod	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=525	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Back	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=526	t0=[03:00:00 15/01/2014]	el=1	cg=1865	cu=1	v1=IV Push	v2=Repositioned	st=NotStopd
+[03:15:00 15/01/2014]	ch	id=527	t0=[03:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Aching	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=1125	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=CCU	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=128	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Full Code	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=1484	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=159	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=161	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=1622	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=ON	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=1623	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=210	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=15 degrees	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=211	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=108	n1=108	u1=BPM	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=212	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Atrial Fib	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=224	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=80	n1=80	u1=mmHg	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=225	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=1:1	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=31	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Bedrest	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=419	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=On	v2=Left Knee	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=455	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=92	n1=92	u1=mmHg	v2=64	n2=64	u2=mmHg	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=456	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=70	n1=70	u1=mmHg	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=491	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=30	n1=30	u1=mmHg	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=492	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=40	n1=40	u1=mmHg	v2=23	n2=23	u2=mmHg	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=51	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=88	n1=88	u1=mmHg	v2=69	n2=69	u2=mmHg	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=52	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=76	n1=76	u1=mmHg	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=550	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Universal	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=55	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=87	n1=87	u1=mmHg	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=5813	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=150	n2=150	u2=mmHg	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=5815	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=50	n1=50	u1=BPM	v2=130	n2=130	u2=BPM	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=5817	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=5819	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=581	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=103	n1=103	u1=kg	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=5820	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=59	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=96	n1=96	u1=mmHg	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=618	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=16	n1=16	u1=BPM	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=62	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=71	n1=71	u1=mmHg	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=646	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=99	n1=99	u1=%	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=666	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=1	n1=1	u1=%	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=674	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Oral	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=677	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=37.3333	n1=37.3333	u1=Deg. C	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=678	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=99.2	n1=99.2	u1=Deg. F	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=680	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=AtmosAir Mattres	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=704	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Back	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=704	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Left Side	st=NotStopd
+[04:21:00 15/01/2014]	ch	id=742	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[04:21:00 15/01/2014]	io	id=137	t0=[04:00:00 15/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=12.5	vu=ml
+[04:21:00 15/01/2014]	io	id=151	t0=[04:00:00 15/01/2014]	el=1	ai=189	cg=1865	cu=1	vo=10	vu=ml
+[04:21:00 15/01/2014]	me	id=25	t0=[04:00:00 15/01/2014]	el=1	cg=1865	cu=1	vo=0	do=1250	du=Uhr	so=13	sv=250	su=ml	rt=IV Drip
+[04:34:00 15/01/2014]	ch	id=229	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=IABP	v2=Left Femoral	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=230	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=231	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=11	n1=11	v2=14	n2=14	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=232	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=WNL	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=235	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=PA line	v2=Left Femoral	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=237	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=11	n1=11	v2=14	n2=14	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=238	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=WNL	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=292	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=11	n1=11	v2=13	n2=13	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=294	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Right Antecub	v2=20 gauge	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=296	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=11	n1=11	v2=13	n2=13	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=297	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Left Antecub	v2=18 gauge	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=324	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=WNL	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=325	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=WNL	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=637	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=All rails up	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=644	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Intact	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=663	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Friend	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=77	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Anxious	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=82	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Bedfast	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=83	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No Apparent Prob	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=84	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Sl. Limited	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=85	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Rarely Moist	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=86	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Adequate	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=87	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=17	n1=17	u1=number	st=NotStopd
+[04:34:00 15/01/2014]	ch	id=88	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Sl. Limited	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=156	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Weak Palpable	v2=Weak Palpable	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=184	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=4 Spontaneously	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=198	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=15	n1=15	u1=points	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=27	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Soft Distended	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=424	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=425	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Crackles	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=427	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=428	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Clear	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=432	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Dozing Intermit	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=43	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Clean and Dry	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=44	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Clean and Dry	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=454	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=6 Obeys Commands	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=45	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Dry Sterile Dsg	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=467	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Nasal Cannula	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=46	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Dry Sterile Dsg	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=470	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=5	n1=5	u1=lpm	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=478	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Teeth/Tissue WNL	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=479	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Oriented x 2	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=549	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Weak Palpable	v2=Weak Palpable	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=591	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Warm	v2=Normal	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=593	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Crackles	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=599	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Clear	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=706	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Amber	v2=Clear	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=706	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Amber	v2=Clear	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=707	t0=[00:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Condom Catheter	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=707	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Condom Catheter	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=723	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=5 Oriented	st=NotStopd
+[04:35:00 15/01/2014]	ch	id=80	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Present	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1046	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1087	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Pt Verbalized	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1337	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Calm/Cooperative	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1420	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Normal activity	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1421	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Mildly anxious	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1423	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Not present	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1424	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=2	n1=2	u1=sum	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1426	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Yes	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1428	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=Not present	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1429	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1430	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No N/V	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1431	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No addit/ ? date	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1432	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No sweat visible	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1433	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1434	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1435	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1436	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1437	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=No Tremor	st=NotStopd
+[04:36:00 15/01/2014]	ch	id=1439	t0=[04:00:00 15/01/2014]	el=0	cg=1865	cu=1	v1=None	st=NotStopd

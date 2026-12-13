@@ -1,0 +1,24 @@
+207bn 23 1 36000 11:30:00 11/04/2015
+207bn.dat 16 204.794/bpm 16 0 18227 8020 0 HR
+207bn.dat 16 0.519996/bpm 16 0 46 11128 0 PULSE
+207bn.dat 16 86.2289(1810)/mmHg 16 0 -32768 -23542 0 ABP
+207bn.dat 16 99.8994(-899)/mmHg 16 0 10589 32390 0 ABP Sys
+207bn.dat 16 89.5273(3043)/mmHg 16 0 8325 -21552 0 ABP Dias
+207bn.dat 16 91.0194(5643)/mmHg 16 0 12560 5185 0 ABP Mean
+207bn.dat 16 762.023(-49531)/mmHg 16 0 -32768 0 0 NBP
+207bn.dat 16 564.948(-72878)/mmHg 16 0 -32768 0 0 NBP Sys
+207bn.dat 16 1927.47(-131068)/mmHg 16 0 -32768 0 0 NBP Dias
+207bn.dat 16 1310.68(-107475)/mmHg 16 0 -32768 0 0 NBP Mean
+207bn.dat 16 425.545/pm 16 0 9788 -31390 0 RESP
+207bn.dat 16 10/unknown 16 0 -32768 0 0 RESP_1/3
+207bn.dat 16 10/unknown 16 0 -32768 0 0 RESP_2/3
+207bn.dat 16 10/unknown 16 0 -32768 0 0 RESP_3/3
+207bn.dat 16 327.67/% 16 0 32767 17494 0 SpO2
+207bn.dat 16 10(597853)/unknown 16 0 -32768 0 0 SpO2_1/2
+207bn.dat 16 300.615/? 16 0 0 20698 0 PVC Rate per Minute
+207bn.dat 16 10/unknown 16 0 -32768 0 0 PVC Rate per Minute_1/3
+207bn.dat 16 10/unknown 16 0 -32768 0 0 PVC Rate per Minute_2/3
+207bn.dat 16 10/unknown 16 0 -32768 0 0 PVC Rate per Minute_3/3
+207bn.dat 16 1724.58(-108651922)/? 16 0 20696 -4812 0 Rhythm Status
+207bn.dat 16 2978.82(-187817465)/unknown 16 0 32767 -26437 0 Ectopic Status_1/2
+207bn.dat 16 910.194/unknown 16 0 -32768 2029 0 Ectopic Status_2/2

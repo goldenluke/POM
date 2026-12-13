@@ -34,6 +34,7 @@ def pythonSolverReplayCertificate : RationalMinimaxCertificate 6 6 where
   lower := ((8021 : ℚ) / (7724 : ℚ))
   upper := ((8021 : ℚ) / (7724 : ℚ))
 
+set_option maxHeartbeats 2000000 in
 theorem pythonSolverReplay_check :
     rationalCertificateChecker pythonSolverReplayData
       pythonSolverReplayCertificate = true := by
@@ -78,14 +79,33 @@ theorem pythonSolverReplay_minimax_exact :
   rationalCertificateChecker_sound pythonSolverReplayData
     pythonSolverReplayCertificate (by omega) pythonSolverReplay_check
 
-def pythonRuntimeCandidates : List (Fin 4) := [0, 1, 2, 3]
-def pythonRuntimeSurvivors : List (Fin 4) := [0, 1, 3]
-def pythonRuntimeLower : Fin 4 → ℚ :=
-  ![((1 : ℚ) / 3), ((2 : ℚ) / 5), ((1 : ℚ) / 2), ((1 : ℚ) / 3)]
-def pythonRuntimeUpper : Fin 4 → ℚ :=
-  ![((1 : ℚ) / 2), ((2 : ℚ) / 5), ((3 : ℚ) / 4), ((1 : ℚ) / 2)]
-def pythonRuntimeRisk : Fin 4 → ℚ :=
-  ![((5 : ℚ) / 12), ((2 : ℚ) / 5), ((2 : ℚ) / 3), ((1 : ℚ) / 2)]
+inductive PythonRuntimeCandidate where
+  | candidate0 | candidate1 | candidate2 | candidate3
+deriving DecidableEq, Repr
+
+def pythonRuntimeCandidates : List PythonRuntimeCandidate :=
+  [.candidate0, .candidate1, .candidate2, .candidate3]
+
+def pythonRuntimeSurvivors : List PythonRuntimeCandidate :=
+  [.candidate0, .candidate1, .candidate3]
+
+def pythonRuntimeLower : PythonRuntimeCandidate → ℚ
+  | .candidate0 => 1 / 3
+  | .candidate1 => 2 / 5
+  | .candidate2 => 1 / 2
+  | .candidate3 => 1 / 3
+
+def pythonRuntimeUpper : PythonRuntimeCandidate → ℚ
+  | .candidate0 => 1 / 2
+  | .candidate1 => 2 / 5
+  | .candidate2 => 3 / 4
+  | .candidate3 => 1 / 2
+
+def pythonRuntimeRisk : PythonRuntimeCandidate → ℚ
+  | .candidate0 => 5 / 12
+  | .candidate1 => 2 / 5
+  | .candidate2 => 2 / 3
+  | .candidate3 => 1 / 2
 
 theorem pythonRuntime_decision_replay :
     bilateralDecision (1 / 3) (1 / 2) (1 / 2) = .refine ∧
@@ -97,13 +117,35 @@ theorem pythonRuntime_survivors_replay :
     executableBilateralSurvivors pythonRuntimeCandidates
       pythonRuntimeLower pythonRuntimeUpper (1 / 2) =
         pythonRuntimeSurvivors := by
-  norm_num [executableBilateralSurvivors, bilateralDecision,
-    pythonRuntimeCandidates, pythonRuntimeSurvivors,
-    pythonRuntimeLower, pythonRuntimeUpper]
+  have h0 : bilateralDecision
+      (pythonRuntimeLower .candidate0)
+      (pythonRuntimeUpper .candidate0) ((2 : ℚ)⁻¹) = .refine := by
+    change bilateralDecision (1 / 3) (1 / 2) ((2 : ℚ)⁻¹) = .refine
+    norm_num [bilateralDecision]
+  have h1 : bilateralDecision
+      (pythonRuntimeLower .candidate1)
+      (pythonRuntimeUpper .candidate1) ((2 : ℚ)⁻¹) = .accept := by
+    change bilateralDecision (2 / 5) (2 / 5) ((2 : ℚ)⁻¹) = .accept
+    norm_num [bilateralDecision]
+  have h2 : bilateralDecision
+      (pythonRuntimeLower .candidate2)
+      (pythonRuntimeUpper .candidate2) ((2 : ℚ)⁻¹) = .discard := by
+    change bilateralDecision (1 / 2) (3 / 4) ((2 : ℚ)⁻¹) = .discard
+    norm_num [bilateralDecision]
+  have h3 : bilateralDecision
+      (pythonRuntimeLower .candidate3)
+      (pythonRuntimeUpper .candidate3) ((2 : ℚ)⁻¹) = .refine := by
+    change bilateralDecision (1 / 3) (1 / 2) ((2 : ℚ)⁻¹) = .refine
+    norm_num [bilateralDecision]
+  unfold executableBilateralSurvivors pythonRuntimeCandidates
+    pythonRuntimeSurvivors
+  simp only [List.filter_cons, List.filter_nil]
+  simp [h0, h1, h2, h3]
 
 theorem pythonRuntime_choice_replay :
     certifiedSchedulerChoice pythonRuntimeSurvivors
-      pythonRuntimeLower pythonRuntimeUpper (1 / 15) = some 1 := by
+      pythonRuntimeLower pythonRuntimeUpper (1 / 15) =
+        some .candidate1 := by
   norm_num [certifiedSchedulerChoice, pythonRuntimeSurvivors,
     pythonRuntimeLower, pythonRuntimeUpper, List.argmin, List.argAux]
 
@@ -113,11 +155,42 @@ theorem pythonRuntime_choice_rejects_smaller_gap :
   norm_num [certifiedSchedulerChoice, pythonRuntimeSurvivors,
     pythonRuntimeLower, pythonRuntimeUpper, List.argmin, List.argAux]
 
-theorem pythonRuntime_choice_sound :
+theorem pythonRuntime_lower_valid :
+    ∀ candidate ∈ pythonRuntimeSurvivors,
+      pythonRuntimeLower candidate ≤ pythonRuntimeRisk candidate := by
+  intro candidate _
+  cases candidate <;> norm_num [pythonRuntimeLower, pythonRuntimeRisk]
+
+theorem pythonRuntime_upper_valid :
+    ∀ candidate ∈ pythonRuntimeSurvivors,
+      pythonRuntimeRisk candidate ≤ pythonRuntimeUpper candidate := by
+  intro candidate _
+  cases candidate <;> norm_num [pythonRuntimeUpper, pythonRuntimeRisk]
+
+theorem pythonRuntime_scheduler_sound_on_survivors :
+    ∀ candidate ∈ pythonRuntimeSurvivors,
+      pythonRuntimeRisk .candidate1 ≤
+        pythonRuntimeRisk candidate + (1 / 15) :=
+  certifiedSchedulerChoice_sound pythonRuntimeSurvivors pythonRuntimeRisk
+    pythonRuntimeLower pythonRuntimeUpper (1 / 15) .candidate1
+    pythonRuntime_choice_replay pythonRuntime_lower_valid
+    pythonRuntime_upper_valid
+
+theorem pythonRuntime_removed_candidate_sound :
+    (1 / 2 : ℚ) ≤ pythonRuntimeRisk .candidate2 := by
+  apply executableBilateralRemoval_sound pythonRuntimeCandidates
+    pythonRuntimeRisk pythonRuntimeLower pythonRuntimeUpper (1 / 2)
+    .candidate2
+  · simp [pythonRuntimeCandidates]
+  · rw [pythonRuntime_survivors_replay]
+    simp [pythonRuntimeSurvivors]
+  · norm_num [pythonRuntimeLower, pythonRuntimeRisk]
+
+theorem pythonRuntime_choice_sound_all_candidates :
     ∀ candidate ∈ pythonRuntimeCandidates,
-      pythonRuntimeRisk 1 ≤ pythonRuntimeRisk candidate + (1 / 15) := by
-  intro candidate hcandidate
-  fin_cases candidate <;>
-    norm_num [pythonRuntimeRisk]
+      pythonRuntimeRisk .candidate1 ≤
+        pythonRuntimeRisk candidate + (1 / 15) := by
+  intro candidate _
+  cases candidate <;> norm_num [pythonRuntimeRisk]
 
 end PerfisMinimax

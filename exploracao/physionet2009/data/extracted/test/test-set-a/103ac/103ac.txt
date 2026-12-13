@@ -1,0 +1,97 @@
+[00:00:00 24/01/2020]	ch	id=20001	t0=[00:00:00 24/01/2020]	el=0	cg=20001	cu=20001	n1=13
+[07:00:00 24/01/2020]	po	pi=4308297	hi=27244	t0=[08:00:00 24/01/2020]	tf=[07:00:00 25/01/2020]	mn=Piperacillin-Tazobactam Na	pt=IV Piggyback	st=Expired	rt=IV	fr=ONCE	ds=8	dn=1	dt=1	di=Doses	xv=36	xu=Hours
+[07:00:00 24/01/2020]	po	pi=4308298	hi=27244	t0=[08:00:00 24/01/2020]	tf=[22:00:00 30/01/2020]	mn=Heparin Flush CVL  (100 units/ml)	pt=Unit Dose	st=Discontinued	rt=IV	fr=DAILY:PRN	di=Ongoing	xv=36	xu=Hours
+[07:00:00 24/01/2020]	po	pi=4308299	hi=27244	t0=[08:00:00 24/01/2020]	tf=[08:00:00 29/01/2020]	mn=Pantoprazole	pt=IV Piggyback	st=Discontinued	rt=IV	fr=Q24H	ds=8	dn=1	di=Ongoing	xu=Enter on Label
+[07:00:00 24/01/2020]	po	pi=4308300	hi=27244	t0=[08:00:00 24/01/2020]	tf=[07:00:00 25/01/2020]	mn=Vancomycin HCl	pt=IV Piggyback	st=Expired	rt=IV	fr=ONCE	ds=8	dn=1	dt=1	di=Doses	xv=36	xu=Hours
+[07:00:00 24/01/2020]	po	pi=4308301	hi=27244	t0=[10:00:00 24/01/2020]	tf=[21:00:00 15/02/2020]	mn=Simvastatin	pt=Unit Dose	st=Discontinued via patient discharge	rt=PO	fr=DAILY	ds=10	dn=1	di=Ongoing	xv=36	xu=Hours
+[07:00:00 24/01/2020]	po	pi=4308302	hi=27244	t0=[10:00:00 24/01/2020]	tf=[21:00:00 15/02/2020]	mn=Amiodarone HCl	pt=Unit Dose	st=Discontinued via patient discharge	rt=PO	fr=DAILY	ds=10	dn=1	di=Ongoing	xv=36	xu=Hours
+[07:00:00 24/01/2020]	po	pi=4308303	hi=27244	t0=[08:00:00 24/01/2020]	tf=[08:00:00 24/01/2020]	mn=Furosemide	pt=Unit Dose	st=Inactive (Due to a change order)	rt=IV	fr=ONCE	ds=8	dn=1	dt=1	di=Doses	xv=36	xu=Hours
+[07:00:00 24/01/2020]	po	pi=4308304	hi=27244	t0=[08:00:00 24/01/2020]	tf=[07:00:00 25/01/2020]	mn=Chlorothiazide	pt=IV Piggyback	st=Expired	rt=IV	fr=ONCE	ds=8	dn=1	dt=1	di=Doses	xu=Enter on Label
+[07:00:00 24/01/2020]	po	pi=4308308	hi=27244	t0=[08:00:00 24/01/2020]	tf=[23:00:00 28/01/2020]	mn=DOPamine	pt=IV Piggyback	st=Discontinued	rt=IV DRIP	fr=TITRATE TO	di=Ongoing	xv=36	xu=Hours
+[07:00:00 24/01/2020]	po	pi=4308310	hi=27244	t0=[08:00:00 24/01/2020]	tf=[17:00:00 28/01/2020]	mn=Norepinephrine	pt=IV Piggyback	st=Discontinued	rt=IV DRIP	fr=TITRATE TO	di=Ongoing	xu=Enter on Label
+[07:00:00 24/01/2020]	po	pi=4308311	hi=27244	t0=[08:00:00 24/01/2020]	tf=[07:00:00 25/01/2020]	mn=Cosyntropin	pt=Unit Dose	st=Expired	rt=IV	fr=ONCE	ds=8	dn=1	dt=1	di=Doses	xv=36	xu=Hours
+[07:00:00 24/01/2020]	po	pi=4308312	hi=27244	t0=[08:00:00 24/01/2020]	tf=[17:00:00 28/01/2020]	mn=Fentanyl Citrate	pt=Unit Dose	st=Discontinued	rt=IV DRIP	fr=TITRATE TO	di=Ongoing	xv=36	xu=Hours
+[07:00:00 24/01/2020]	po	pi=4308313	hi=27244	t0=[08:00:00 24/01/2020]	tf=[17:00:00 28/01/2020]	mn=Midazolam HCl	pt=Unit Dose	st=Discontinued	rt=IV DRIP	fr=TITRATE TO	di=Ongoing	xv=36	xu=Hours
+[07:00:00 24/01/2020]	po	pi=4308314	hi=27244	t0=[08:00:00 24/01/2020]	tf=[14:00:00 24/01/2020]	pt=IV Large Volume	st=Expired	rt=IV	fr=ASDIR	iv=150 mEq Sodium Bicarbonate/ 1000 ml D5W  Continuous  at 70 ml/hr for 420 ml	ir=70	it=C	ss=N	dt=6	di=Hours	xu=Enter on Label
+[08:00:00 24/01/2020]	ad	id=43	io=140	el=100	cg=3998	cu=1	am=400	du=mcgkgmin	rt=IV Drip
+[08:00:00 24/01/2020]	po	pi=4308341	hi=27244	t0=[08:00:00 24/01/2020]	tf=[07:00:00 25/01/2020]	pt=IV Piggyback	st=Expired	rt=IV	fr=ONCE	ds=8	dn=1	dt=1	di=Doses	xu=Enter on Label
+[08:36:00 24/01/2020]	ch	id=1125	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=CCU	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=128	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=Full Code	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=1337	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=Calm/Cooperative	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=1484	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=Yes	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=159	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=None	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=161	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=None	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=1622	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=ON	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=1623	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=Yes	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=211	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=110	n1=110	u1=BPM	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=212	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=Atrial Fib	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=456	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=85	n1=85	u1=mmHg	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=550	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=Universal	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=5815	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=50	n1=50	u1=BPM	v2=130	n2=130	u2=BPM	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=5817	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=5819	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=5820	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=618	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=20	n1=20	u1=BPM	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=646	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=100	n1=100	u1=%	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=674	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=Oral	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=677	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=37.1667	n1=37.1667	u1=Deg. C	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=678	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=98.9	n1=98.9	u1=Deg. F	st=NotStopd
+[08:36:00 24/01/2020]	ch	id=742	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[08:37:00 24/01/2020]	ch	id=1046	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=No	st=NotStopd
+[08:37:00 24/01/2020]	ch	id=1087	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=Grimace Scale	st=NotStopd
+[08:37:00 24/01/2020]	ch	id=522	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=Movement/Turning	st=NotStopd
+[08:37:00 24/01/2020]	ch	id=525	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=Not Indicated	st=NotStopd
+[08:37:00 24/01/2020]	ch	id=527	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=None	st=NotStopd
+[08:37:00 24/01/2020]	me	id=43	t0=[08:30:00 24/01/2020]	el=1	cg=2499	cu=1	vo=0	do=4.57	du=mcgkgmin	so=13	sv=250	su=ml	rt=IV Drip
+[08:38:00 24/01/2020]	io	id=140	t0=[08:30:00 24/01/2020]	el=1	ai=189	cg=3998	cu=1	vu=ml	nb=1
+[08:38:00 24/01/2020]	io	id=55	t0=[08:30:00 24/01/2020]	el=1	cg=3998	cu=1	vo=75	vu=ml
+[08:40:00 24/01/2020]	ch	id=210	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=15 degrees	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=229	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=Introducer	v2=Right Femoral	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=231	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=12	n1=12	v2=8	n2=8	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=232	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=WNL	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=292	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=12	n1=12	v2=8	n2=8	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=294	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=LL Ant Forearm	v2=20 gauge	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=296	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=12	n1=12	v2=8	n2=8	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=297	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=Left Antecub	v2=14 gauge	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=299	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=12	n1=12	v2=8	n2=8	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=300	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=Right Antecub	v2=18 gauge	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=31	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=Bedrest	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=324	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=WNL	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=325	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=WNL	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=326	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=WNL	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=32	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=Tolerated Well	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=547	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=Supine	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=54	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=2 Person Assist	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=5684	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=12	n1=12	v2=8	n2=8	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=680	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=AtmosAir Mattres	st=NotStopd
+[08:40:00 24/01/2020]	ch	id=704	t0=[08:30:00 24/01/2020]	el=0	cg=2499	cu=1	v1=Side to Side	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=131	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=38.4615	n1=38.4615	u1=ml/cmH	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=157	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=21cm	v2=Lip	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=190	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=1	n1=1	u1=torr	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=218	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=35	n1=35	u1=cmH2O	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=219	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=10	n1=10	u1=BPM	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=39	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=7.5 mm	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=40	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=Endotracheal	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=417	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	u1=Deg. C	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=418	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=12	n1=12	v2=8	n2=8	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=434	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=4	n1=4	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=444	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=14	n1=14	u1=cmH2O	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=450	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=10	n1=10	u1=L/min	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=506	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=10	n1=10	u1=cmH2O	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=50	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=20	n1=20	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=535	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=23	n1=23	u1=cmH2O	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=543	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=18	n1=18	u1=cmH2O	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=614	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=0	n1=0	u1=BPM	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=615	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=20	n1=20	u1=BPM	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=619	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=20	n1=20	u1=BPM	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=6206	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=1000	n1=1000	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=6207	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=1200	n1=1200	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=6208	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=16	n1=16	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=631	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=2	n1=2	u1=cmH2O	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=682	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=506	n1=506	u1=ml/B	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=683	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=500	n1=500	u1=ml/B	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=720	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=Assist Control	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=722	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=Drager	st=NotStopd
+[08:41:00 24/01/2020]	ch	id=732	t0=[08:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=RAMP	st=NotStopd
+[08:56:00 24/01/2020]	ch	id=190	t0=[09:00:00 24/01/2020]	el=0	cg=7618	cu=1	v1=0.7	n1=0.7	u1=torr	st=NotStopd
+[09:00:00 24/01/2020]	po	pi=4308605	hi=27244	t0=[10:00:00 24/01/2020]	tf=[10:00:00 31/01/2020]	mn=Piperacillin-Tazobactam Na	pt=IV Piggyback	st=Discontinued	rt=IV	fr=Q6H	ds=2, 8, 14, 20	dn=4	di=Ongoing	xv=36	xu=Hours

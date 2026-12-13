@@ -1,0 +1,650 @@
+[07:37:00 03/03/2020]	ch	id=157	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=22cm	v2=Teeth	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=190	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=0.9	n1=0.9	u1=torr	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=218	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=45	n1=45	u1=cmH2O	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=219	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=20	n1=20	u1=BPM	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=221	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=1:2.4	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=39	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=8.0 mm	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=40	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=Endotracheal	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=417	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	u1=Deg. C	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=418	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=1	n1=1	v2=1	n2=1	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=434	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=5	n1=5	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=444	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=16	n1=16	u1=cmH2O	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=450	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=11	n1=11	u1=L/min	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=503	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=26	n1=26	u1=.	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=506	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=10	n1=10	u1=cmH2O	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=50	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=20	n1=20	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=614	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=8	n1=8	u1=BPM	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=615	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=30	n1=30	u1=BPM	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=619	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=22	n1=22	u1=BPM	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=6206	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=1600	n1=1600	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=6207	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=2400	n1=2400	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=6208	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=18	n1=18	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=631	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=2	n1=2	u1=cmH2O	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=671	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=0.8	n1=0.8	u1=sec	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=682	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=700	n1=700	u1=ml/B	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=720	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=Pressure Control	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=722	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=Drager	st=NotStopd
+[07:37:00 03/03/2020]	ch	id=732	t0=[07:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=RAMP	st=NotStopd
+[07:53:00 03/03/2020]	ch	id=1126	t0=[07:52:00 03/03/2020]	el=0	cg=1663	cu=1	v1=7.29	n1=7.29	rs=Final	st=NotStopd
+[07:53:00 03/03/2020]	ch	id=776	t0=[07:52:00 03/03/2020]	el=0	cg=1663	cu=1	v1=-4	n1=-4	rs=Final	st=NotStopd
+[07:53:00 03/03/2020]	ch	id=777	t0=[07:52:00 03/03/2020]	el=0	cg=1663	cu=1	v1=22	n1=22	rs=Final	st=NotStopd
+[07:53:00 03/03/2020]	ch	id=778	t0=[07:52:00 03/03/2020]	el=0	cg=1663	cu=1	v1=44	n1=44	u1=mmHg	rs=Final	st=NotStopd
+[07:53:00 03/03/2020]	ch	id=779	t0=[07:52:00 03/03/2020]	el=0	cg=1663	cu=1	v1=159	n1=159	u1=mmHg	rs=Final	st=NotStopd
+[07:53:00 03/03/2020]	ch	id=780	t0=[07:52:00 03/03/2020]	el=0	cg=1663	cu=1	v1=7.29	n1=7.29	rs=Final	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=1043	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Medicated	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=1046	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=No	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=1087	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Change in Vitals	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=1125	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=MICU	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=1125	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=MICU	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=127	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Circulation Adeq	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=128	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Full Code	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=128	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Full Code	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=1337	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Sedated	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=1425	t0=[08:00:00 03/03/2020]	el=1	cg=7594	cu=1	v1=Unstbl Vent Stat	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=1484	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=1484	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=154	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=NPO	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=156	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Doppler	v2=Doppler	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=159	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=161	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=161	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=1622	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=ON	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=1622	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=ON	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=1623	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=1623	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=163	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Both Legs	v2=4 mm	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=183	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Done	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=184	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1 No Response	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=198	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=3	n1=3	u1=points	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=210	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=30 degrees	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=211	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=68	n1=68	u1=BPM	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=211	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=66	n1=66	u1=BPM	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=212	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Normal Sinus	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=212	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Normal Sinus	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=229	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=A-Line	v2=Left Radial	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=230	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=231	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1	n1=1	v2=1	n2=1	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=27	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Soft	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=283	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Sharp	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=292	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=12	n1=12	v2=31	n2=31	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=294	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v2=22 gauge	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=296	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=12	n1=12	v2=31	n2=31	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=297	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=LL Ant Forearm	v2=20 gauge	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=31	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Bedrest	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=324	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=WNL	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=325	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=WNL	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=32	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Tolerated Well	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=425	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Coarse	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=428	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Coarse	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=432	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Sedated	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=454	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1 No Response	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=477	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Done	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=478	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Teeth/Tissue WNL	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=479	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Unable to Assess	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=51	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=107	n1=107	u1=mmHg	v2=62	n2=62	u2=mmHg	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=51	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=100	n1=100	u1=mmHg	v2=58	n2=58	u2=mmHg	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=525	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Not Indicated	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=527	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=52	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=79	n1=79	u1=mmHg	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=52	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=74	n1=74	u1=mmHg	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=547	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Supine	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=548	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Done	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=549	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Doppler	v2=Doppler	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=54	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=2 Person Assist	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=550	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Universal	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=550	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Universal	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=5813	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=5813	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=5815	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=5815	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=5817	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=5817	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=5819	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=5819	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=5820	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=5820	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=593	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Coarse	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=599	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Coarse	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=605	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Ext/TXInterfere	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=617	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Regular	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=618	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=17	n1=17	u1=BPM	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=618	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=16	n1=16	u1=BPM	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=621	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Both Arms	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=622	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Soft Limb	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=623	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Behavior Conts	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=637	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=All rails up	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=644	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Intact	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=646	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=98	n1=98	u1=%	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=646	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=98	n1=98	u1=%	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=674	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Oral	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=677	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=35.5556	n1=35.5556	u1=Deg. C	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=678	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=96	n1=96	u1=Deg. F	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=680	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=AtmosAir Mattres	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=704	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Side to Side	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=706	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yellow	v2=Cloudy	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=707	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Indwelling Cath	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=723	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1.0 ET/Trach	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=742	t0=[07:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=742	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=7915	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=80	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Present	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=82	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Bedfast	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=83	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Potential Prob	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=84	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Comp. Immobile	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=85	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Occ. Moist	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=86	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Very Poor	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=87	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=9	n1=9	u1=number	st=NotStopd
+[08:18:00 03/03/2020]	ch	id=88	t0=[08:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Comp. Limited	st=NotStopd
+[08:18:00 03/03/2020]	io	id=417	t0=[08:00:00 03/03/2020]	el=1	ai=112	cg=7595	cu=1	vo=0	vu=ml
+[08:18:00 03/03/2020]	io	id=55	t0=[08:00:00 03/03/2020]	el=1	cg=7595	cu=1	vo=400	vu=ml
+[08:18:00 03/03/2020]	io	id=602	t0=[08:00:00 03/03/2020]	el=1	ai=338	cg=7595	cu=1	vo=21	vu=ml
+[08:18:00 03/03/2020]	me	id=118	t0=[07:00:00 03/03/2020]	el=1	cg=7594	cu=1	vo=0	do=0	du=mcghr	so=18	sv=250	su=ml	rt=IV Drip
+[08:18:00 03/03/2020]	me	id=118	t0=[08:00:00 03/03/2020]	el=1	cg=7594	cu=1	vo=0	do=0	du=mcghr	so=18	sv=250	su=ml	rt=IV Drip
+[08:18:00 03/03/2020]	me	id=124	t0=[07:00:00 03/03/2020]	el=1	cg=7594	cu=1	vo=0	do=7	du=mghr	so=18	sv=50	su=ml	rt=IV Drip
+[08:18:00 03/03/2020]	me	id=124	t0=[08:00:00 03/03/2020]	el=1	cg=7594	cu=1	vo=0	do=7	du=mghr	so=18	sv=50	su=ml	rt=IV Drip
+[09:00:00 03/03/2020]	ch	id=503	t0=[09:00:00 03/03/2020]	el=0	cg=-1	cu=1	st=D/C'd
+[09:00:00 03/03/2020]	ch	id=671	t0=[09:00:00 03/03/2020]	el=0	cg=-1	cu=1	st=D/C'd
+[09:00:00 03/03/2020]	io	id=69	t0=[09:00:00 03/03/2020]	el=1	cg=-1	cu=54	vo=0	st=D/C'd
+[09:00:00 03/03/2020]	io	id=94	t0=[09:00:00 03/03/2020]	el=1	cg=-1	cu=1	vo=0	st=D/C'd
+[09:00:00 03/03/2020]	po	pi=4380929	hi=10078	t0=[12:00:00 03/03/2020]	tf=[10:00:00 04/03/2020]	mn=Calcium Acetate	pt=Unit Dose	st=Discontinued	rt=PO	fr=TID W/MEALS	ds=08, 12, 17	dn=3	di=Ongoing	xv=36	xu=Hours
+[09:00:00 03/03/2020]	po	pi=4380930	hi=10078	t0=[10:00:00 03/03/2020]	tf=[07:00:00 12/03/2020]	mn=Levofloxacin	pt=IV Piggyback	st=Discontinued	rt=IV	fr=Q48H	dn=0	di=Ongoing	xv=36	xu=Hours
+[09:00:00 03/03/2020]	po	pi=4380931	hi=10078	t0=[10:00:00 03/03/2020]	tf=[09:00:00 04/03/2020]	pt=IV Large Volume	st=Expired	rt=IV	fr=ASDIR	iv=1000 ml LR Bolus 1000 ml Over 60 mins	it=B	dt=1	di=Doses	xu=Enter on Label
+[09:12:00 03/03/2020]	ch	id=1125	t0=[09:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=MICU	st=NotStopd
+[09:12:00 03/03/2020]	ch	id=128	t0=[09:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Full Code	st=NotStopd
+[09:12:00 03/03/2020]	ch	id=1484	t0=[09:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[09:12:00 03/03/2020]	ch	id=159	t0=[09:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[09:12:00 03/03/2020]	ch	id=161	t0=[09:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[09:12:00 03/03/2020]	ch	id=211	t0=[09:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=65	n1=65	u1=BPM	st=NotStopd
+[09:12:00 03/03/2020]	ch	id=212	t0=[09:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Normal Sinus	st=NotStopd
+[09:12:00 03/03/2020]	ch	id=51	t0=[09:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=95	n1=95	u1=mmHg	v2=55	n2=55	u2=mmHg	st=NotStopd
+[09:12:00 03/03/2020]	ch	id=52	t0=[09:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=70	n1=70	u1=mmHg	st=NotStopd
+[09:12:00 03/03/2020]	ch	id=550	t0=[09:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Universal	st=NotStopd
+[09:12:00 03/03/2020]	ch	id=5813	t0=[09:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[09:12:00 03/03/2020]	ch	id=5815	t0=[09:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[09:12:00 03/03/2020]	ch	id=5817	t0=[09:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[09:12:00 03/03/2020]	ch	id=5819	t0=[09:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[09:12:00 03/03/2020]	ch	id=5820	t0=[09:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[09:12:00 03/03/2020]	ch	id=618	t0=[09:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=15	n1=15	u1=BPM	st=NotStopd
+[09:12:00 03/03/2020]	ch	id=646	t0=[09:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=99	n1=99	u1=%	st=NotStopd
+[09:12:00 03/03/2020]	ch	id=742	t0=[09:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[09:12:00 03/03/2020]	io	id=417	t0=[09:00:00 03/03/2020]	el=1	ai=112	cg=7595	cu=1	vo=0	vu=ml
+[09:12:00 03/03/2020]	io	id=55	t0=[09:00:00 03/03/2020]	el=1	cg=7595	cu=1	vo=45	vu=ml
+[09:12:00 03/03/2020]	io	id=602	t0=[09:00:00 03/03/2020]	el=1	ai=338	cg=7595	cu=1	vo=7	vu=ml
+[09:12:00 03/03/2020]	me	id=118	t0=[09:00:00 03/03/2020]	el=1	cg=7594	cu=1	vo=0	do=0	du=mcghr	so=18	sv=250	su=ml	rt=IV Drip
+[09:12:00 03/03/2020]	me	id=124	t0=[09:00:00 03/03/2020]	el=1	cg=7594	cu=1	vo=0	do=7	du=mghr	so=18	sv=50	su=ml	rt=IV Drip
+[09:59:00 03/03/2020]	ch	id=157	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=22cm	v2=Teeth	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=190	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=0.9	n1=0.9	u1=torr	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=218	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=45	n1=45	u1=cmH2O	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=219	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=20	n1=20	u1=BPM	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=221	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=1:2.4	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=39	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=8.0 mm	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=40	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=Endotracheal	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=418	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=1	n1=1	v2=1	n2=1	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=434	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=5	n1=5	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=444	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=16	n1=16	u1=cmH2O	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=450	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=9	n1=9	u1=L/min	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=506	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=10	n1=10	u1=cmH2O	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=50	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=20	n1=20	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=535	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=29	n1=29	u1=cmH2O	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=543	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=27	n1=27	u1=cmH2O	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=614	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=8	n1=8	u1=BPM	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=615	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=30	n1=30	u1=BPM	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=619	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=22	n1=22	u1=BPM	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=6206	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=1600	n1=1600	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=6207	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=2400	n1=2400	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=6208	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=18	n1=18	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=631	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=2	n1=2	u1=cmH2O	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=682	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=430	n1=430	u1=ml/B	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=722	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=Drager	st=NotStopd
+[09:59:00 03/03/2020]	ch	id=732	t0=[09:50:00 03/03/2020]	el=0	cg=7624	cu=1	v1=RAMP	st=NotStopd
+[10:23:00 03/03/2020]	ch	id=1125	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=MICU	st=NotStopd
+[10:23:00 03/03/2020]	ch	id=128	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Full Code	st=NotStopd
+[10:23:00 03/03/2020]	ch	id=1484	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[10:23:00 03/03/2020]	ch	id=159	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[10:23:00 03/03/2020]	ch	id=161	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[10:23:00 03/03/2020]	ch	id=211	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=66	n1=66	u1=BPM	st=NotStopd
+[10:23:00 03/03/2020]	ch	id=212	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Normal Sinus	st=NotStopd
+[10:23:00 03/03/2020]	ch	id=51	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=100	n1=100	u1=mmHg	v2=58	n2=58	u2=mmHg	st=NotStopd
+[10:23:00 03/03/2020]	ch	id=52	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=73	n1=73	u1=mmHg	st=NotStopd
+[10:23:00 03/03/2020]	ch	id=550	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Universal	st=NotStopd
+[10:23:00 03/03/2020]	ch	id=5813	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[10:23:00 03/03/2020]	ch	id=5815	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[10:23:00 03/03/2020]	ch	id=5817	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[10:23:00 03/03/2020]	ch	id=5819	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[10:23:00 03/03/2020]	ch	id=5820	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[10:23:00 03/03/2020]	ch	id=618	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=15	n1=15	u1=BPM	st=NotStopd
+[10:23:00 03/03/2020]	ch	id=646	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=99	n1=99	u1=%	st=NotStopd
+[10:23:00 03/03/2020]	ch	id=742	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[10:23:00 03/03/2020]	io	id=104	t0=[10:00:00 03/03/2020]	el=1	ai=105	cg=7595	cu=54	vo=200	vu=ml
+[10:23:00 03/03/2020]	io	id=417	t0=[10:00:00 03/03/2020]	el=1	ai=112	cg=7595	cu=1	vo=2.5	vu=ml	nb=1
+[10:23:00 03/03/2020]	io	id=55	t0=[10:00:00 03/03/2020]	el=1	cg=7595	cu=1	vo=35	vu=ml
+[10:23:00 03/03/2020]	io	id=602	t0=[10:00:00 03/03/2020]	el=1	ai=338	cg=7595	cu=1	vo=7	vu=ml
+[10:23:00 03/03/2020]	me	id=118	t0=[10:00:00 03/03/2020]	el=1	cg=7594	cu=1	vo=0	do=2.5	du=mcghr	so=18	sv=250	su=ml	rt=IV Drip
+[10:23:00 03/03/2020]	me	id=124	t0=[10:00:00 03/03/2020]	el=1	cg=7594	cu=1	vo=0	do=7	du=mghr	so=18	sv=50	su=ml	rt=IV Drip
+[10:33:00 03/03/2020]	ch	id=506	t0=[10:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=12	n1=12	u1=cmH2O	st=NotStopd
+[10:33:00 03/03/2020]	ch	id=614	t0=[10:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=8	n1=8	u1=BPM	st=NotStopd
+[10:33:00 03/03/2020]	ch	id=615	t0=[10:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=33	n1=33	u1=BPM	st=NotStopd
+[10:33:00 03/03/2020]	ch	id=619	t0=[10:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=25	n1=25	u1=BPM	st=NotStopd
+[11:13:00 03/03/2020]	ch	id=1126	t0=[11:12:00 03/03/2020]	el=0	cg=1663	cu=1	v1=7.28	n1=7.28	rs=Final	st=NotStopd
+[11:13:00 03/03/2020]	ch	id=114	t0=[11:12:00 03/03/2020]	el=0	cg=1663	cu=1	v1=11.5145	n1=11.5145	u1=ml/dl	st=NotStopd
+[11:13:00 03/03/2020]	ch	id=776	t0=[11:12:00 03/03/2020]	el=0	cg=1663	cu=1	v1=-6	n1=-6	rs=Final	st=NotStopd
+[11:13:00 03/03/2020]	ch	id=777	t0=[11:12:00 03/03/2020]	el=0	cg=1663	cu=1	v1=21	n1=21	rs=Final	st=NotStopd
+[11:13:00 03/03/2020]	ch	id=778	t0=[11:12:00 03/03/2020]	el=0	cg=1663	cu=1	v1=43	n1=43	u1=mmHg	rs=Final	st=NotStopd
+[11:13:00 03/03/2020]	ch	id=779	t0=[11:12:00 03/03/2020]	el=0	cg=1663	cu=1	v1=156	n1=156	u1=mmHg	rs=Final	st=NotStopd
+[11:13:00 03/03/2020]	ch	id=780	t0=[11:12:00 03/03/2020]	el=0	cg=1663	cu=1	v1=7.28	n1=7.28	rs=Final	st=NotStopd
+[11:13:00 03/03/2020]	ch	id=834	t0=[11:12:00 03/03/2020]	el=0	cg=1663	cu=1	v1=98	n1=98	u1=%	rs=Final	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=131	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=25	n1=25	u1=ml/cmH	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=157	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=22cm	v2=Teeth	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=190	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=0.9	n1=0.9	u1=torr	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=218	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=45	n1=45	u1=cmH2O	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=219	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=20	n1=20	u1=BPM	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=221	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=1:2.0	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=39	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=8.0 mm	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=40	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=Endotracheal	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=418	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=1	n1=1	v2=1	n2=1	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=434	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=5	n1=5	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=444	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=17	n1=17	u1=cmH2O	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=450	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=14	n1=14	u1=L/min	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=506	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=12	n1=12	u1=cmH2O	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=50	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=20	n1=20	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=535	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=30	n1=30	u1=cmH2O	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=543	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=25	n1=25	u1=cmH2O	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=614	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=3	n1=3	u1=BPM	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=615	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=28	n1=28	u1=BPM	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=619	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=25	n1=25	u1=BPM	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=6206	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=1600	n1=1600	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=6207	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=2400	n1=2400	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=6208	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=18	n1=18	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=631	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=2	n1=2	u1=cmH2O	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=646	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=100	n1=100	u1=%	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=682	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=450	n1=450	u1=ml/B	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=683	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=450	n1=450	u1=ml/B	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=720	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=Assist Control	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=722	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=Drager	st=NotStopd
+[11:14:00 03/03/2020]	ch	id=732	t0=[11:15:00 03/03/2020]	el=0	cg=7624	cu=1	v1=RAMP	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=1043	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Medicated	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=1043	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Medicated	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=1046	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=No	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=1087	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Change in Vitals	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=1125	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=MICU	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=1125	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=MICU	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=127	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Circulation Adeq	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=127	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Circulation Adeq	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=128	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Full Code	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=128	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Full Code	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=1337	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Sedated	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=1425	t0=[12:00:00 03/03/2020]	el=1	cg=7594	cu=1	v1=Unstbl Vent Stat	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=1484	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=1484	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=154	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=NPO	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=156	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Doppler	v2=Doppler	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=159	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=161	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=163	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Both Legs	v2=4 mm	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=163	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Both Legs	v2=4 mm	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=183	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Done	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=184	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1 No Response	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=198	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=3	n1=3	u1=points	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=210	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=30 degrees	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=210	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=30 degrees	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=211	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=64	n1=64	u1=BPM	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=212	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Normal Sinus	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=229	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=A-Line	v2=Left Radial	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=230	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=231	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1	n1=1	v2=1	n2=1	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=27	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Soft	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=283	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Sharp	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=292	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=12	n1=12	v2=31	n2=31	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=294	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v2=22 gauge	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=296	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=12	n1=12	v2=31	n2=31	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=297	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=LL Ant Forearm	v2=20 gauge	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=31	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Bedrest	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=31	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Bedrest	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=324	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=WNL	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=325	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=WNL	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=32	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Tolerated Well	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=32	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Good	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=425	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Coarse	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=428	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Coarse	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=432	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Sedated	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=454	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1 No Response	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=477	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Done	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=478	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Teeth/Tissue WNL	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=479	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Unable to Assess	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=51	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=101	n1=101	u1=mmHg	v2=59	n2=59	u2=mmHg	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=525	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Not Indicated	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=527	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=52	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=74	n1=74	u1=mmHg	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=547	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Left Side	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=547	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Left Side	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=548	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Done	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=548	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Done	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=549	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Doppler	v2=Doppler	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=54	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=2 Person Assist	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=54	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=2 Person Assist	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=550	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Universal	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=550	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Universal	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=5813	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=5813	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=5815	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=5815	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=5817	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=5817	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=5819	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=5819	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=5820	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=5820	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=593	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Coarse	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=599	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Coarse	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=605	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Ext/TXInterfere	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=605	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Ext/TXInterfere	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=617	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Regular	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=618	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=14	n1=14	u1=BPM	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=621	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Both Arms	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=621	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Both Arms	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=622	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Soft Limb	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=622	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Soft Limb	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=623	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Behavior Conts	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=623	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Behavior Conts	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=637	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=All rails up	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=637	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=All rails up	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=642	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Done	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=644	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Intact	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=646	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=99	n1=99	u1=%	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=680	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=AtmosAir Mattres	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=680	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=AtmosAir Mattres	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=704	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Side to Side	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=704	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Side to Side	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=706	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yellow	v2=Clear	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=707	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Indwelling Cath	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=723	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1.0 ET/Trach	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=72	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Done	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=742	t0=[11:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=7915	t0=[10:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=7915	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=80	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Present	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=82	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Bedfast	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=83	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Potential Prob	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=84	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Comp. Immobile	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=85	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Rarely Moist	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=86	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Very Poor	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=87	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=10	n1=10	u1=number	st=NotStopd
+[12:04:00 03/03/2020]	ch	id=88	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Comp. Limited	st=NotStopd
+[12:04:00 03/03/2020]	io	id=417	t0=[11:00:00 03/03/2020]	el=1	ai=112	cg=7595	cu=1	vo=0.25	vu=ml
+[12:04:00 03/03/2020]	io	id=55	t0=[11:00:00 03/03/2020]	el=1	cg=7595	cu=1	vo=25	vu=ml
+[12:04:00 03/03/2020]	io	id=602	t0=[11:00:00 03/03/2020]	el=1	ai=338	cg=7595	cu=1	vo=7	vu=ml
+[12:04:00 03/03/2020]	me	id=118	t0=[11:00:00 03/03/2020]	el=1	cg=7594	cu=1	vo=0	do=2.5	du=mcghr	so=18	sv=250	su=ml	rt=IV Drip
+[12:04:00 03/03/2020]	me	id=118	t0=[12:00:00 03/03/2020]	el=1	cg=7594	cu=1	vo=0	do=2.5	du=mcghr	so=18	sv=250	su=ml	rt=IV Drip
+[12:04:00 03/03/2020]	me	id=124	t0=[11:00:00 03/03/2020]	el=1	cg=7594	cu=1	vo=0	do=7	du=mghr	so=18	sv=50	su=ml	rt=IV Drip
+[12:04:00 03/03/2020]	me	id=124	t0=[12:00:00 03/03/2020]	el=1	cg=7594	cu=1	vo=0	do=7	du=mghr	so=18	sv=50	su=ml	rt=IV Drip
+[12:10:00 03/03/2020]	io	id=106	t0=[11:00:00 03/03/2020]	el=1	ai=106	cg=7595	cu=1	vo=500	vu=ml	nb=1
+[12:10:00 03/03/2020]	io	id=106	t0=[12:00:00 03/03/2020]	el=1	ai=106	cg=7595	cu=1	vo=500	vu=ml
+[12:12:00 03/03/2020]	ch	id=159	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[12:12:00 03/03/2020]	ch	id=161	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[12:12:00 03/03/2020]	ch	id=1622	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=ON	st=NotStopd
+[12:12:00 03/03/2020]	ch	id=1623	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[12:12:00 03/03/2020]	ch	id=211	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=66	n1=66	u1=BPM	st=NotStopd
+[12:12:00 03/03/2020]	ch	id=212	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Normal Sinus	st=NotStopd
+[12:12:00 03/03/2020]	ch	id=51	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=111	n1=111	u1=mmHg	v2=65	n2=65	u2=mmHg	st=NotStopd
+[12:12:00 03/03/2020]	ch	id=52	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=83	n1=83	u1=mmHg	st=NotStopd
+[12:12:00 03/03/2020]	ch	id=582	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Cardiac Echo	st=NotStopd
+[12:12:00 03/03/2020]	ch	id=618	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=14	n1=14	u1=BPM	st=NotStopd
+[12:12:00 03/03/2020]	ch	id=646	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=100	n1=100	u1=%	st=NotStopd
+[12:12:00 03/03/2020]	ch	id=742	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[12:53:00 03/03/2020]	ch	id=1125	t0=[13:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=MICU	st=NotStopd
+[12:53:00 03/03/2020]	ch	id=128	t0=[13:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Full Code	st=NotStopd
+[12:53:00 03/03/2020]	ch	id=1484	t0=[13:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[12:53:00 03/03/2020]	ch	id=159	t0=[13:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[12:53:00 03/03/2020]	ch	id=161	t0=[13:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[12:53:00 03/03/2020]	ch	id=211	t0=[13:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=64	n1=64	u1=BPM	st=NotStopd
+[12:53:00 03/03/2020]	ch	id=212	t0=[13:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Normal Sinus	st=NotStopd
+[12:53:00 03/03/2020]	ch	id=51	t0=[13:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=102	n1=102	u1=mmHg	v2=59	n2=59	u2=mmHg	st=NotStopd
+[12:53:00 03/03/2020]	ch	id=52	t0=[13:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=76	n1=76	u1=mmHg	st=NotStopd
+[12:53:00 03/03/2020]	ch	id=550	t0=[13:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Universal	st=NotStopd
+[12:53:00 03/03/2020]	ch	id=5813	t0=[13:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[12:53:00 03/03/2020]	ch	id=5815	t0=[13:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[12:53:00 03/03/2020]	ch	id=5817	t0=[13:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[12:53:00 03/03/2020]	ch	id=5819	t0=[13:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[12:53:00 03/03/2020]	ch	id=5820	t0=[13:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[12:53:00 03/03/2020]	ch	id=618	t0=[13:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=12	n1=12	u1=BPM	st=NotStopd
+[12:53:00 03/03/2020]	ch	id=646	t0=[13:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=98	n1=98	u1=%	st=NotStopd
+[12:53:00 03/03/2020]	ch	id=742	t0=[13:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[12:53:00 03/03/2020]	io	id=417	t0=[13:00:00 03/03/2020]	el=1	ai=112	cg=7595	cu=1	vo=0.5	vu=ml
+[12:53:00 03/03/2020]	io	id=55	t0=[12:00:00 03/03/2020]	el=1	cg=7595	cu=1	vo=30	vu=ml
+[12:53:00 03/03/2020]	io	id=55	t0=[13:00:00 03/03/2020]	el=1	cg=7595	cu=1	vo=20	vu=ml
+[12:53:00 03/03/2020]	io	id=602	t0=[13:00:00 03/03/2020]	el=1	ai=338	cg=7595	cu=1	vo=14	vu=ml
+[12:53:00 03/03/2020]	me	id=118	t0=[13:00:00 03/03/2020]	el=1	cg=7594	cu=1	vo=0	do=2.5	du=mcghr	so=18	sv=250	su=ml	rt=IV Drip
+[12:53:00 03/03/2020]	me	id=124	t0=[13:00:00 03/03/2020]	el=1	cg=7594	cu=1	vo=0	do=7	du=mghr	so=18	sv=50	su=ml	rt=IV Drip
+[12:53:00 03/03/2020]	to	id=18	t0=[23:00:00 03/03/2020]	el=2	cg=1722	cu=1	pv=8.75	cv=1902.25	ac=24	ap=none	re=0
+[12:53:00 03/03/2020]	to	id=1	t0=[23:00:00 03/03/2020]	el=2	cg=1722	cu=1	pv=18.75	cv=1952.25	ac=24	ap=none	re=0
+[12:53:00 03/03/2020]	to	id=23	t0=[23:00:00 03/03/2020]	el=2	cg=1722	cu=1	pv=25	cv=25	ac=1	ap=none	re=0
+[12:53:00 03/03/2020]	to	id=26	t0=[23:00:00 03/03/2020]	el=2	cg=1722	cu=1	pv=25	cv=757	ac=24	ap=none	re=0
+[12:53:00 03/03/2020]	to	id=27	t0=[23:00:00 03/03/2020]	el=2	cg=1722	cu=1	pv=-6.25	cv=1195.25	ac=24	ap=none	re=0
+[12:53:00 03/03/2020]	to	id=28	t0=[23:00:00 03/03/2020]	el=2	cg=1722	cu=1	pv=-6.25	cv=120.874	ac=multiple days	ap=none	re=0
+[12:53:00 03/03/2020]	to	id=29	t0=[23:00:00 03/03/2020]	el=2	cg=1722	cu=1	pv=-6.25	cv=-6.25	ac=1	ap=none	re=0
+[12:53:00 03/03/2020]	to	id=2	t0=[23:00:00 03/03/2020]	el=2	cg=1722	cu=1	pv=25	cv=757	ac=24	ap=none	re=0
+[14:00:00 03/03/2020]	po	pi=4382252	hi=10078	t0=[15:00:00 03/03/2020]	tf=[22:00:00 06/03/2020]	mn=Insulin	pt=IV Piggyback	st=Inactive (Due to a change order)	rt=IV DRIP	fr=TITRATE TO	di=Ongoing	xu=Enter on Label
+[15:28:00 03/03/2020]	ch	id=131	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=28.125	n1=28.125	u1=ml/cmH	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=157	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=22cm	v2=Teeth	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=190	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=0.9	n1=0.9	u1=torr	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=218	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=45	n1=45	u1=cmH2O	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=219	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=20	n1=20	u1=BPM	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=221	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=1:2.0	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=39	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=8.0 mm	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=40	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=Endotracheal	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=417	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=36.7	n1=36.7	u1=Deg. C	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=418	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=1	n1=1	v2=1	n2=1	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=434	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=5	n1=5	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=444	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=17	n1=17	u1=cmH2O	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=450	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=12.5	n1=12.5	u1=L/min	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=506	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=12	n1=12	u1=cmH2O	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=50	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=20	n1=20	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=535	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=28	n1=28	u1=cmH2O	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=543	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=25	n1=25	u1=cmH2O	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=614	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=4	n1=4	u1=BPM	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=615	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=29	n1=29	u1=BPM	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=619	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=25	n1=25	u1=BPM	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=6206	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=1600	n1=1600	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=6207	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=2400	n1=2400	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=6208	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=18	n1=18	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=631	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=2	n1=2	u1=cmH2O	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=646	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=100	n1=100	u1=%	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=657	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=Suctioned	v2=None	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=682	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=385	n1=385	u1=ml/B	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=683	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=450	n1=450	u1=ml/B	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=720	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=Assist Control	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=722	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=Drager	st=NotStopd
+[15:28:00 03/03/2020]	ch	id=732	t0=[15:30:00 03/03/2020]	el=0	cg=7624	cu=1	v1=RAMP	st=NotStopd
+[15:46:00 03/03/2020]	ch	id=1126	t0=[15:46:00 03/03/2020]	el=0	cg=1663	cu=1	v1=7.27	n1=7.27	rs=Final	st=NotStopd
+[15:46:00 03/03/2020]	ch	id=776	t0=[15:46:00 03/03/2020]	el=0	cg=1663	cu=1	v1=-5	n1=-5	rs=Final	st=NotStopd
+[15:46:00 03/03/2020]	ch	id=777	t0=[15:46:00 03/03/2020]	el=0	cg=1663	cu=1	v1=22	n1=22	rs=Final	st=NotStopd
+[15:46:00 03/03/2020]	ch	id=778	t0=[15:46:00 03/03/2020]	el=0	cg=1663	cu=1	v1=46	n1=46	u1=mmHg	rs=Final	st=NotStopd
+[15:46:00 03/03/2020]	ch	id=779	t0=[15:46:00 03/03/2020]	el=0	cg=1663	cu=1	v1=158	n1=158	u1=mmHg	rs=Final	st=NotStopd
+[15:46:00 03/03/2020]	ch	id=780	t0=[15:46:00 03/03/2020]	el=0	cg=1663	cu=1	v1=7.27	n1=7.27	rs=Final	st=NotStopd
+[15:47:00 03/03/2020]	ch	id=114	t0=[15:46:00 03/03/2020]	el=0	cg=1663	cu=1	v1=11.6332	n1=11.6332	u1=ml/dl	st=NotStopd
+[15:47:00 03/03/2020]	ch	id=834	t0=[15:46:00 03/03/2020]	el=0	cg=1663	cu=1	v1=99	n1=99	u1=%	rs=Final	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=1043	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Medicated	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=1043	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Medicated	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=127	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Circulation Adeq	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=127	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Circulation Adeq	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=163	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Both Legs	v2=4 mm	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=163	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Both Legs	v2=4 mm	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=548	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Done	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=548	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Done	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=605	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Ext/TXInterfere	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=605	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Ext/TXInterfere	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=621	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Both Arms	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=621	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Both Arms	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=622	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Soft Limb	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=622	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Soft Limb	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=623	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Behavior Conts	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=623	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Behavior Conts	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=637	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=All rails up	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=637	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=All rails up	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=7915	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[16:11:00 03/03/2020]	ch	id=7915	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[16:14:00 03/03/2020]	ch	id=1162	t0=[15:37:00 03/03/2020]	el=0	cg=1663	cu=1	v1=109	n1=109	rs=Final	st=NotStopd
+[16:14:00 03/03/2020]	ch	id=1523	t0=[15:37:00 03/03/2020]	el=0	cg=1663	cu=1	v1=106	n1=106	rs=Final	st=NotStopd
+[16:14:00 03/03/2020]	ch	id=1525	t0=[15:37:00 03/03/2020]	el=0	cg=1663	cu=1	v1=5	n1=5	rs=Final	st=NotStopd
+[16:14:00 03/03/2020]	ch	id=1529	t0=[15:37:00 03/03/2020]	el=0	cg=1663	cu=1	v1=139	n1=139	rs=Final	st=NotStopd
+[16:14:00 03/03/2020]	ch	id=1535	t0=[15:37:00 03/03/2020]	el=0	cg=1663	cu=1	v1=5	n1=5	rs=Final	st=NotStopd
+[16:14:00 03/03/2020]	ch	id=1536	t0=[15:37:00 03/03/2020]	el=0	cg=1663	cu=1	v1=139	n1=139	rs=Final	st=NotStopd
+[16:14:00 03/03/2020]	ch	id=781	t0=[15:37:00 03/03/2020]	el=0	cg=1663	cu=1	v1=109	n1=109	rs=Final	st=NotStopd
+[16:14:00 03/03/2020]	ch	id=787	t0=[15:37:00 03/03/2020]	el=0	cg=1663	cu=1	v1=19	n1=19	rs=Final	st=NotStopd
+[16:14:00 03/03/2020]	ch	id=788	t0=[15:37:00 03/03/2020]	el=0	cg=1663	cu=1	v1=106	n1=106	rs=Final	st=NotStopd
+[16:14:00 03/03/2020]	ch	id=791	t0=[15:37:00 03/03/2020]	el=0	cg=1663	cu=1	v1=5	n1=5	rs=Final	st=NotStopd
+[16:14:00 03/03/2020]	ch	id=811	t0=[15:37:00 03/03/2020]	el=0	cg=1663	cu=1	v1=139	n1=139	rs=Final	st=NotStopd
+[16:14:00 03/03/2020]	ch	id=829	t0=[15:37:00 03/03/2020]	el=0	cg=1663	cu=1	v1=5	n1=5	rs=Final	st=NotStopd
+[16:14:00 03/03/2020]	ch	id=837	t0=[15:37:00 03/03/2020]	el=0	cg=1663	cu=1	v1=139	n1=139	rs=Final	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=1046	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=No	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=1087	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Change in Vitals	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=1125	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=MICU	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=1125	t0=[15:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=MICU	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=1125	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=MICU	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=128	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Full Code	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=128	t0=[15:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Full Code	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=128	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Full Code	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=1337	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Sedated	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=1425	t0=[16:00:00 03/03/2020]	el=1	cg=7594	cu=1	v1=Unstbl Vent Stat	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=1484	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=1484	t0=[15:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=1484	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=154	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=NPO	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=156	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Doppler	v2=Doppler	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=159	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=159	t0=[15:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=159	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=161	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=161	t0=[15:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=161	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=1622	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=ON	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=1623	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=184	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1 No Response	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=198	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=3	n1=3	u1=points	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=210	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=30 degrees	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=211	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=67	n1=67	u1=BPM	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=211	t0=[15:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=67	n1=67	u1=BPM	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=211	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=67	n1=67	u1=BPM	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=212	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Normal Sinus	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=212	t0=[15:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Normal Sinus	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=212	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Normal Sinus	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=229	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=A-Line	v2=Left Radial	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=230	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=231	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1	n1=1	v2=1	n2=1	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=235	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Multi-lumen	v2=Right IJ	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=237	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1	n1=1	v2=2	n2=2	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=238	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=WNL	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=27	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Soft	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=283	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Sharp	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=284	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Sharp	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=292	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=12	n1=12	v2=31	n2=31	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=294	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v2=22 gauge	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=296	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=12	n1=12	v2=31	n2=31	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=297	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=LL Ant Forearm	v2=20 gauge	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=31	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Bedrest	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=324	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=WNL	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=325	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=WNL	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=32	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Tolerated Well	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=425	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Coarse	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=428	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Coarse	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=432	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Sedated	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=454	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1 No Response	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=478	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Teeth/Tissue WNL	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=479	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Unable to Assess	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=51	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=106	n1=106	u1=mmHg	v2=61	n2=61	u2=mmHg	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=51	t0=[15:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=99	n1=99	u1=mmHg	v2=59	n2=59	u2=mmHg	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=51	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=100	n1=100	u1=mmHg	v2=60	n2=60	u2=mmHg	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=525	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Not Indicated	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=527	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=52	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=77	n1=77	u1=mmHg	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=52	t0=[15:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=73	n1=73	u1=mmHg	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=52	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=75	n1=75	u1=mmHg	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=547	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Right Side	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=549	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Doppler	v2=Doppler	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=54	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=2 Person Assist	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=550	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Universal	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=550	t0=[15:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Universal	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=550	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Universal	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=5685	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1	n1=1	v2=2	n2=2	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=5813	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=5813	t0=[15:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=5813	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=5815	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=5815	t0=[15:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=5815	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=5817	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=5817	t0=[15:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=5817	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=5819	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=5819	t0=[15:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=5819	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=5820	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=5820	t0=[15:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=5820	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=593	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Coarse	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=599	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Coarse	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=617	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Regular	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=618	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=20	n1=20	u1=BPM	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=618	t0=[15:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=16	n1=16	u1=BPM	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=618	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=10	n1=10	u1=BPM	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=646	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=99	n1=99	u1=%	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=646	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=99	n1=99	u1=%	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=6705	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1	n1=1	v2=2	n2=2	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=6706	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1	n1=1	v2=2	n2=2	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=680	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=AtmosAir Mattres	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=704	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Right Side	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=706	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yellow	v2=Clear	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=707	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Indwelling Cath	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=723	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1.0 ET/Trach	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=742	t0=[14:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=742	t0=[15:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=742	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=80	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Present	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=82	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Bedfast	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=83	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Potential Prob	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=84	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Very Limited	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=85	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Occ. Moist	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=86	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Prob. Inadequate	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=87	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=12	n1=12	u1=number	st=NotStopd
+[16:24:00 03/03/2020]	ch	id=88	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Very Limited	st=NotStopd
+[16:24:00 03/03/2020]	io	id=417	t0=[15:00:00 03/03/2020]	el=1	ai=112	cg=7595	cu=1	vo=0.5	vu=ml
+[16:24:00 03/03/2020]	io	id=417	t0=[16:00:00 03/03/2020]	el=1	ai=112	cg=7595	cu=1	vo=0.25	vu=ml
+[16:24:00 03/03/2020]	io	id=602	t0=[15:00:00 03/03/2020]	el=1	ai=338	cg=7595	cu=1	vo=14	vu=ml
+[16:24:00 03/03/2020]	io	id=602	t0=[16:00:00 03/03/2020]	el=1	ai=338	cg=7595	cu=1	vo=7	vu=ml
+[16:24:00 03/03/2020]	me	id=118	t0=[14:00:00 03/03/2020]	el=1	cg=7595	cu=54	vo=0	do=2.5	du=mcghr	so=18	sv=250	su=ml	rt=IV Drip
+[16:24:00 03/03/2020]	me	id=118	t0=[15:00:00 03/03/2020]	el=1	cg=7595	cu=54	vo=0	do=2.5	du=mcghr	so=18	sv=250	su=ml	rt=IV Drip
+[16:24:00 03/03/2020]	me	id=118	t0=[16:00:00 03/03/2020]	el=1	cg=7595	cu=54	vo=0	do=2.5	du=mcghr	so=18	sv=250	su=ml	rt=IV Drip
+[16:24:00 03/03/2020]	me	id=124	t0=[14:00:00 03/03/2020]	el=1	cg=7595	cu=54	vo=0	do=7	du=mghr	so=18	sv=50	su=ml	rt=IV Drip
+[16:24:00 03/03/2020]	me	id=124	t0=[15:00:00 03/03/2020]	el=1	cg=7595	cu=54	vo=0	do=7	du=mghr	so=18	sv=50	su=ml	rt=IV Drip
+[16:24:00 03/03/2020]	me	id=124	t0=[16:00:00 03/03/2020]	el=1	cg=7595	cu=54	vo=0	do=7	du=mghr	so=18	sv=50	su=ml	rt=IV Drip
+[16:30:00 03/03/2020]	ch	id=674	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Oral	st=NotStopd
+[16:30:00 03/03/2020]	ch	id=674	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Oral	st=NotStopd
+[16:30:00 03/03/2020]	ch	id=677	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=35.6667	n1=35.6667	u1=Deg. C	st=NotStopd
+[16:30:00 03/03/2020]	ch	id=677	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=35.2778	n1=35.2778	u1=Deg. C	st=NotStopd
+[16:30:00 03/03/2020]	ch	id=678	t0=[12:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=96.2	n1=96.2	u1=Deg. F	st=NotStopd
+[16:30:00 03/03/2020]	ch	id=678	t0=[16:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=95.5	n1=95.5	u1=Deg. F	st=NotStopd
+[16:30:00 03/03/2020]	io	id=55	t0=[14:00:00 03/03/2020]	el=1	cg=7595	cu=1	vo=20	vu=ml
+[16:30:00 03/03/2020]	io	id=55	t0=[16:00:00 03/03/2020]	el=1	cg=7595	cu=1	vo=25	vu=ml
+[17:03:00 03/03/2020]	ch	id=1125	t0=[17:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=MICU	st=NotStopd
+[17:03:00 03/03/2020]	ch	id=128	t0=[17:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Full Code	st=NotStopd
+[17:03:00 03/03/2020]	ch	id=1484	t0=[17:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Yes	st=NotStopd
+[17:03:00 03/03/2020]	ch	id=159	t0=[17:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[17:03:00 03/03/2020]	ch	id=161	t0=[17:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=None	st=NotStopd
+[17:03:00 03/03/2020]	ch	id=211	t0=[17:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=70	n1=70	u1=BPM	st=NotStopd
+[17:03:00 03/03/2020]	ch	id=212	t0=[17:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Normal Sinus	st=NotStopd
+[17:03:00 03/03/2020]	ch	id=51	t0=[17:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=106	n1=106	u1=mmHg	v2=63	n2=63	u2=mmHg	st=NotStopd
+[17:03:00 03/03/2020]	ch	id=52	t0=[17:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=79	n1=79	u1=mmHg	st=NotStopd
+[17:03:00 03/03/2020]	ch	id=550	t0=[17:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=Universal	st=NotStopd
+[17:03:00 03/03/2020]	ch	id=5813	t0=[17:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[17:03:00 03/03/2020]	ch	id=5815	t0=[17:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=50	n1=50	u1=BPM	v2=120	n2=120	u2=BPM	st=NotStopd
+[17:03:00 03/03/2020]	ch	id=5817	t0=[17:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=mmHg	v2=160	n2=160	u2=mmHg	st=NotStopd
+[17:03:00 03/03/2020]	ch	id=5819	t0=[17:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=8	n1=8	u1=BPM	v2=30	n2=30	u2=BPM	st=NotStopd
+[17:03:00 03/03/2020]	ch	id=5820	t0=[17:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=90	n1=90	u1=%	v2=100	n2=100	u2=%	st=NotStopd
+[17:03:00 03/03/2020]	ch	id=618	t0=[17:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=13	n1=13	u1=BPM	st=NotStopd
+[17:03:00 03/03/2020]	ch	id=646	t0=[17:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=99	n1=99	u1=%	st=NotStopd
+[17:03:00 03/03/2020]	ch	id=742	t0=[17:00:00 03/03/2020]	el=0	cg=7594	cu=1	v1=1	n1=1	u1=kg	st=NotStopd
+[17:03:00 03/03/2020]	io	id=417	t0=[17:00:00 03/03/2020]	el=1	ai=112	cg=7595	cu=1	vo=0.25	vu=ml
+[17:03:00 03/03/2020]	io	id=55	t0=[17:00:00 03/03/2020]	el=1	cg=7595	cu=1	vo=42	vu=ml
+[17:03:00 03/03/2020]	io	id=602	t0=[17:00:00 03/03/2020]	el=1	ai=338	cg=7595	cu=1	vo=7	vu=ml
+[17:03:00 03/03/2020]	me	id=118	t0=[17:00:00 03/03/2020]	el=1	cg=7595	cu=54	vo=0	do=2.5	du=mcghr	so=18	sv=250	su=ml	rt=IV Drip
+[17:03:00 03/03/2020]	me	id=124	t0=[17:00:00 03/03/2020]	el=1	cg=7595	cu=54	vo=0	do=7	du=mghr	so=18	sv=50	su=ml	rt=IV Drip

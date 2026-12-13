@@ -1,4 +1,4 @@
-import Mathlib.Computability.Encoding
+import Mathlib.Computability.TMComputable
 import PerfisMinimax.OtimizacaoAdaptativa
 
 namespace PerfisMinimax
@@ -6,10 +6,11 @@ namespace PerfisMinimax
 /-!
 Infraestrutura formal de complexidade para os problemas decisórios do artigo.
 
-As definições abaixo registram uma codificação binária concreta, o tamanho da
-entrada, verificadores com limites polinomiais explícitos e reduções que
-controlam simultaneamente tempo e crescimento da saída. A camada é deliberada:
-nenhuma classificação de complexidade é introduzida como axioma.
+As definições abaixo registram uma codificação finita concreta, o tamanho da
+entrada e verificadores e reduções executados por máquinas de Turing `TM2` da
+Mathlib. O custo não é um contador escolhido independentemente: ele é o número
+de aplicações da função de transição na semântica `TM2OutputsInTime`.
+Nenhuma classificação de complexidade é introduzida como axioma.
 -/
 
 open Computability
@@ -39,20 +40,24 @@ def size (problem : BinaryDecisionProblem) (input : problem.Instance) : ℕ :=
 
 end BinaryDecisionProblem
 
-/-- Verificador não determinístico com checker booleano executável, contador
-de passos certificado e testemunhas de tamanho polinomial. -/
+/-- Verificador não determinístico executado por uma máquina de Turing com
+tempo polinomial. A codificação conjunta é explicitamente relacionada às
+codificações separadas da instância e da testemunha, impedindo que trabalho
+exponencial seja ocultado numa codificação conjunta artificialmente longa. -/
 structure PolynomialVerifier (problem : BinaryDecisionProblem) where
   Witness : Type
   witnessEncoding : FinEncoding Witness
+  jointEncoding : FinEncoding (problem.Instance × Witness)
   verify : problem.Instance → Witness → Bool
-  steps : problem.Instance → Witness → ℕ
-  correct : ∀ input,
-    problem.accepts input ↔ ∃ witness, verify input witness = true
-  runtimePolynomial : ∃ constant degree : ℕ, ∀ input witness,
-    steps input witness ≤
+  machine : Turing.TM2ComputableInPolyTime jointEncoding
+    finEncodingBoolBool (fun pair => verify pair.1 pair.2)
+  jointEncodingPolynomial : ∃ constant degree : ℕ, ∀ input witness,
+    (jointEncoding.encode (input, witness)).length ≤
       constant *
         (problem.size input +
           (witnessEncoding.encode witness).length + 1) ^ degree
+  correct : ∀ input,
+    problem.accepts input ↔ ∃ witness, verify input witness = true
   certificatePolynomial : ∃ constant degree : ℕ, ∀ input,
     problem.accepts input → ∃ witness,
       verify input witness = true ∧
@@ -62,16 +67,14 @@ structure PolynomialVerifier (problem : BinaryDecisionProblem) where
 def IsInNP (problem : BinaryDecisionProblem) : Prop :=
   Nonempty (PolynomialVerifier problem)
 
-/-- Redução muitos-para-um com custo e crescimento de saída polinomiais nas
-codificações binárias declaradas. -/
+/-- Redução muitos-para-um calculada por uma máquina de Turing em tempo
+polinomial, com crescimento polinomial explícito da saída. -/
 structure PolynomialReduction
     (source target : BinaryDecisionProblem) where
   map : source.Instance → target.Instance
-  steps : source.Instance → ℕ
+  machine : Turing.TM2ComputableInPolyTime source.encoding target.encoding map
   correct : ∀ input,
     source.accepts input ↔ target.accepts (map input)
-  runtimePolynomial : ∃ constant degree : ℕ, ∀ input,
-    steps input ≤ constant * (source.size input + 1) ^ degree
   outputPolynomial : ∃ constant degree : ℕ, ∀ input,
     target.size (map input) ≤
       constant * (source.size input + 1) ^ degree
@@ -85,14 +88,14 @@ def IsNPHard (problem : BinaryDecisionProblem) : Prop :=
 def IsNPComplete (problem : BinaryDecisionProblem) : Prop :=
   IsInNP problem ∧ IsNPHard problem
 
-/-- A formulação forte acrescenta que os coeficientes numéricos relevantes
-são polinomialmente limitados no tamanho binário. Em problemas combinatórios
-sem pesos, a magnitude pode ser a constante um. -/
-def IsStronglyNPComplete (problem : BinaryDecisionProblem) : Prop :=
+/-- Propriedade auxiliar realmente demonstrada pelas instâncias não
+ponderadas: todos os coeficientes numéricos têm magnitude uniformemente
+limitada. Ela não é usada como definição genérica de NP-completude forte;
+essa classificação convencional requer ainda uma fonte fortemente NP-difícil
+e uma medida numérica adequada. -/
+def IsConstantMagnitudeNPComplete (problem : BinaryDecisionProblem) : Prop :=
   IsNPComplete problem ∧
-    ∃ constant degree : ℕ, ∀ input,
-      problem.numericMagnitude input ≤
-        constant * (problem.size input + 1) ^ degree
+    ∃ bound : ℕ, ∀ input, problem.numericMagnitude input ≤ bound
 
 /-- Problema parametrizado sobre um problema binário. -/
 structure ParameterizedProblem where

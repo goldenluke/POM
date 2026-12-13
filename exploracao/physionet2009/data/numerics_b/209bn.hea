@@ -1,0 +1,67 @@
+209bn 66 1 36000 23:30:00 20/01/2014
+209bn.dat 16 287.43(-4886)/bpm 16 0 13222 2973 0 HR
+209bn.dat 16 10/unknown 16 0 -32768 0 0 HR_1/3
+209bn.dat 16 10/unknown 16 0 -32768 0 0 HR_2/3
+209bn.dat 16 10/unknown 16 0 -32768 0 0 HR_3/3
+209bn.dat 16 0.519996(-1)/bpm 16 0 32 -18792 0 PULSE
+209bn.dat 16 10(597853)/unknown 16 0 -32768 0 0 PULSE_1/2
+209bn.dat 16 528.5(-47565)/unknown 16 0 -32768 0 0 PULSE_1/3
+209bn.dat 16 1213.59(-64320)/unknown 16 0 -32768 0 0 PULSE_2/3
+209bn.dat 16 1310.68(-93058)/unknown 16 0 -32768 0 0 PULSE_3/3
+209bn.dat 16 98.994(2474)/mmHg 16 0 -32768 6997 0 ABP
+209bn.dat 16 10(597853)/unknown 16 0 -32768 0 0 ABP_1/2
+209bn.dat 16 94.158(753)/mmHg 16 0 9980 21136 0 ABP Sys
+209bn.dat 16 99.8994(2197)/mmHg 16 0 5993 8610 0 ABP Dias
+209bn.dat 16 101.761(1221)/mmHg 16 0 7937 27071 0 ABP Mean
+209bn.dat 16 0.519674(20)/mmHg 16 0 -32768 0 0 CVP
+209bn.dat 16 10(597803)/unknown 16 0 -32768 0 0 CVP_1/2
+209bn.dat 16 10/unknown 16 0 -32768 0 0 CVP_2/2
+209bn.dat 16 1000(75233)/unknown 16 0 -32768 0 0 CVP_1/3
+209bn.dat 16 1000(-32767)/unknown 16 0 -32768 0 0 CVP_2/3
+209bn.dat 16 1000(34233)/unknown 16 0 -32768 0 0 CVP_3/3
+209bn.dat 16 0.519765(14)/mmHg 16 0 -32768 -28871 0 PAP
+209bn.dat 16 86.0026(1892)/mmHg 16 0 5332 -3430 0 PAP Sys
+209bn.dat 16 88.7995(3640)/mmHg 16 0 4972 26555 0 PAP Dias
+209bn.dat 16 87.8472(2986)/mmHg 16 0 5182 -12679 0 PAP Mean
+209bn.dat 16 83.5893(3092)/mmHg 16 0 -32768 16623 0 ART
+209bn.dat 16 114.171(-799)/mmHg 16 0 8677 -14428 0 ART Sys
+209bn.dat 16 106.733(3842)/mmHg 16 0 7364 -30436 0 ART Dias
+209bn.dat 16 131.068(1179)/mmHg 16 0 8519 13539 0 ART Mean
+209bn.dat 16 332.221/mmHg 16 0 -32768 0 0 NBP
+209bn.dat 16 511.984(-46590)/mmHg 16 0 -32768 0 0 NBP Sys
+209bn.dat 16 910.194(-34587)/mmHg 16 0 -32768 0 0 NBP Dias
+209bn.dat 16 963.735(-49150)/mmHg 16 0 -32768 0 0 NBP Mean
+209bn.dat 16 10/mmHg 16 0 -32768 0 0 AOBP Sys
+209bn.dat 16 10/mmHg 16 0 -32768 0 0 AOBP Dias
+209bn.dat 16 10/mmHg 16 0 -32768 0 0 AOBP Mean
+209bn.dat 16 442.797/pm 16 0 5314 29119 0 RESP
+209bn.dat 16 1000(63026233)/unknown 16 0 -32768 0 0 RESP_1/2
+209bn.dat 16 10/unknown 16 0 -32768 0 0 RESP_2/2
+209bn.dat 16 0.520714(-45)/Lpm 16 0 -32768 0 0 CO
+209bn.dat 16 10(597753)/unknown 16 0 -32768 0 0 CO_1/2
+209bn.dat 16 10/unknown 16 0 -32768 0 0 CO_2/2
+209bn.dat 16 368.169/? 16 0 -32768 18084 0 PAWP
+209bn.dat 16 10/unknown 16 0 -32768 0 0 PAWP_1/3
+209bn.dat 16 10/unknown 16 0 -32768 0 0 PAWP_2/3
+209bn.dat 16 10/unknown 16 0 -32768 0 0 PAWP_3/3
+209bn.dat 16 356.939(-3212)/? 16 0 -32768 0 0 BLOODT
+209bn.dat 16 0.519971/% 16 0 52 -28456 0 SpO2
+209bn.dat 16 10(597853)/unknown 16 0 -32768 0 0 SpO2_1/2
+209bn.dat 16 1000(72233)/unknown 16 0 -32768 0 0 SpO2_1/3
+209bn.dat 16 1000(-32767)/unknown 16 0 -32768 0 0 SpO2_2/3
+209bn.dat 16 1000(38233)/unknown 16 0 -32768 0 0 SpO2_3/3
+209bn.dat 16 511.984(-18431)/unknown 16 0 -32768 29368 0 [62199]
+209bn.dat 16 10/unknown 16 0 -32768 0 0 [62199]_1/3
+209bn.dat 16 10/unknown 16 0 -32768 0 0 [62199]_2/3
+209bn.dat 16 10/unknown 16 0 -32768 0 0 [62199]_3/3
+209bn.dat 16 409.587/? 16 0 0 2614 0 PVC Rate per Minute
+209bn.dat 16 100/unknown 16 0 -32768 0 0 PVC Rate per Minute_1/3
+209bn.dat 16 100/unknown 16 0 -32768 0 0 PVC Rate per Minute_2/3
+209bn.dat 16 100/unknown 16 0 -32768 0 0 PVC Rate per Minute_3/3
+209bn.dat 16 0.520359(-26)/? 16 0 32765 -11827 0 Rhythm Status
+209bn.dat 16 10/unknown 16 0 -32768 0 0 Rhythm Status_1/3
+209bn.dat 16 10/unknown 16 0 -32768 0 0 Rhythm Status_2/3
+209bn.dat 16 10/unknown 16 0 -32768 0 0 Rhythm Status_3/3
+209bn.dat 16 390.083(-5461)/? 16 0 -32768 0 0 Ectopic Status
+209bn.dat 16 2978.82(-187817465)/unknown 16 0 23831 18771 0 Ectopic Status_1/2
+209bn.dat 16 3276.7/unknown 16 0 3277 6772 0 Ectopic Status_2/2
