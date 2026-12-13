@@ -1,7 +1,0 @@
-{
-  "scipy": "1.17.0",
-  "instances": 100,
-  "tolerance": 1e-07,
-  "max_abs_difference": 8.881784197001252e-16,
-  "passed": 100
-}

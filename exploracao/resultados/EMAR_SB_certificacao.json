@@ -1,7 +1,0 @@
-{
-  "tests": 26,
-  "failures": 0,
-  "errors": 0,
-  "robust_instances": 200,
-  "scope": "synthetic, finite, replay-bound; no external capture"
-}

@@ -1,6 +1,0 @@
-{
-  "result": "results/core_certificates.json",
-  "result_sha256": "b6909975d85ae7f41596b0da05e65294e93b12f766a0e6fc7798a979e716bdac",
-  "script": "run_core_certificates.py",
-  "script_sha256": "dc2d570ea49762f9441c56d4c26ccfcb1ddf1390a6955bfa52711bbb6b2e6cbb"
-}
