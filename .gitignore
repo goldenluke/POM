@@ -39,3 +39,8 @@ referencia/
 uploads/
 .venv/
 venv/
+
+# Permitir projetos PhysioNet
+!/exploracao/physionet2015/
+!/exploracao/physionet2019/
+!/exploracao/physionet2009/
