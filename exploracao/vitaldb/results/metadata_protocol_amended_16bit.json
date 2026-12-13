@@ -1,0 +1,123 @@
+{
+  "protocol_status": "amended_after_development_track_download_before_targets",
+  "amendment": {
+    "date": "2026-12-11",
+    "original_protocol_manifest_sha256": "2d7cf17f253e5a6b68fd9f549c0e46c4417484b6c875f6f59cbb39c79031a236",
+    "development_download_manifest_sha256": "46804907b7bd7edeed57d0b461a7d64bd0dc797406612c95a53ae3c1b67596df",
+    "values_downloaded_before_amendment": "development_map_tracks_only",
+    "targets_kernels_and_risks_computed_before_amendment": false,
+    "validation_or_confirmation_values_accessed": false,
+    "reason": "the_64_bit_concatenated_design_was_structurally_too_identifying_and_likely_to_eliminate_collisions",
+    "change": "replace_64_bit_high_resolution_payload_with_16_bit_packet_selection_and_quantization_budget"
+  },
+  "source": {
+    "name": "VitalDB Open Dataset",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "cases_url": "https://api.vitaldb.net/cases",
+    "tracks_url": "https://api.vitaldb.net/trks",
+    "cases_sha256": "d74684b4794b5095c32ca607ab5d6b1f8d04f888a607f4fd48470c8ffe885a0b",
+    "tracks_sha256": "82b31333be20ca912ded93f46bf3ae42db281da40515a9945acc57749da9ffd0"
+  },
+  "identity_unit": "subjectid",
+  "case_rule": "first_eligible_case_per_subject_by_caseid",
+  "target_blind_eligibility": {
+    "minimum_age_years": 18,
+    "minimum_operation_duration_seconds": 14400,
+    "required_track_groups": {
+      "map": ["Solar8000/ART_MBP", "Solar8000/FEM_MBP"],
+      "heart_rate": ["Solar8000/HR"],
+      "oxygen_saturation": ["Solar8000/PLETH_SPO2"]
+    }
+  },
+  "split": {
+    "algorithm": "sha256_salted_subjectid_mod_100",
+    "salt": "vitaldb-pom-intervention-20261211",
+    "development_buckets": [0, 39],
+    "validation_buckets": [40, 59],
+    "confirmation_buckets": [60, 99],
+    "block_order_algorithm": "sha256_salted_subjectid_lexicographic",
+    "block_order_salt": "vitaldb-pom-block-order-20261211"
+  },
+  "planned_target": {
+    "name": "intraoperative_hypotension_burden",
+    "window": "first_four_hours_from_opstart",
+    "definition": "fraction_of_one_minute_bins_with_median_invasive_map_below_65_mmHg",
+    "minimum_covered_minute_fraction": 0.75,
+    "valid_map_range_mm_hg": [20, 160],
+    "hypotension_threshold_mm_hg": 65,
+    "normalized_absolute_loss_scale": "1/20",
+    "status": "not_computed_during_metadata_audit"
+  },
+  "representation_budget": {
+    "primary_cost": "fixed_length_payload_bits",
+    "packet_count": 8,
+    "packet_duration_minutes": 30,
+    "scalar_per_packet": "median_invasive_map_in_one_selected_minute",
+    "total_payload_bits": 16,
+    "allowed_bits_per_packet": [0, 2, 4],
+    "zero_bits_means_packet_omitted": true,
+    "missing_value_uses_one_reserved_code_per_retained_packet": true,
+    "numeric_range_mm_hg": [20, 160],
+    "quantization": "uniform_endpoint_grid_with_half_up_rounding_after_clipping",
+    "comparability_rule": "sum_of_fixed_packet_code_lengths_must_equal_16_bits"
+  },
+  "stochastic_kernel": {
+    "phase_offsets_minutes": [0, 29],
+    "phase_distribution": "uniform_over_30_integer_offsets",
+    "sampling_rule": "for_phase_r_use_minute_r_within_each_30_minute_packet",
+    "phase_is_hidden_from_decoder": true,
+    "row_probability": "exact_empirical_frequency_among_30_phase_outputs",
+    "interpretation": "audit_subsampling_protocol_not_a_model_of_clinical_acquisition"
+  },
+  "development_policy": {
+    "development": "candidate_generation_and_witness_analysis",
+    "validation": "candidate_selection_and_hyperparameter_freezing",
+    "confirmation": "single_frozen_evaluation_only",
+    "confirmation_tracks_must_not_be_downloaded_before_freeze": true
+  },
+  "primary_comparison": {
+    "selected_method": "certificate_guided_bit_reallocation_beam_search",
+    "candidate_rule": {
+      "initial_allocation": [2, 2, 2, 2, 2, 2, 2, 2],
+      "move": "transfer_two_bits_between_two_packets_while_allowed_values_and_total_cost_hold",
+      "maximum_exact_candidate_evaluations": 50,
+      "beam_width": 5,
+      "random_search_seed": 20261211,
+      "development_permutation_seed": 20261212,
+      "confirmation_bootstrap_seed": 20261213,
+      "tie_break": "risk_then_lexicographic_bit_allocation"
+    },
+    "baselines": [
+      "uniform_2_bits_per_packet",
+      "random_cost_matched_search_with_50_evaluations_and_frozen_seeds",
+      "target_blind_coverage_weighted_bit_allocation",
+      "exhaustive_catalog_minimum_only_if_catalog_size_at_most_250"
+    ],
+    "confirmation_block_size": 8,
+    "confirmation_block_construction": "sha256_order_then_disjoint_consecutive_blocks",
+    "expected_complete_confirmation_blocks_from_metadata": 40,
+    "primary_estimand": "mean_paired_difference_in_exact_minimax_risk_selected_minus_uniform_across_disjoint_confirmation_blocks",
+    "success_rule": "two_sided_95_percent_block_bootstrap_interval_is_strictly_below_zero"
+  },
+  "diagnostic_controls": [
+    "fixed_phase_zero_removes_protocol_randomness",
+    "phase_revealed_with_separate_cost_accounting",
+    "target_permutation_within_development_only",
+    "full_trajectory_target_recomputed_independently_of_phase"
+  ],
+  "downstream_models": {
+    "status": "secondary_not_implied_by_minimax_result",
+    "models": ["ridge", "histogram_gradient_boosting"],
+    "metrics": ["mae", "rmse", "calibration_slope_by_target_decile"],
+    "comparison": "same_frozen_representations_and_same_training_subjects"
+  },
+  "scope_limits": [
+    "metadata access does not preserve a fully blinded confirmation cohort",
+    "development map values were downloaded before the amendment but no targets kernels or risks were computed",
+    "validation and confirmation values remain unaccessed until their assigned stage",
+    "VitalDB is perioperative and does not validate ICU generalization",
+    "observed sampling gaps are not equivalent to clinical availability timestamps",
+    "predictive benefit requires a separate model evaluation"
+  ]
+}

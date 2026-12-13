@@ -1,0 +1,3667 @@
+{
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "command": "python3 witness_optimization/run_lean_verification.py",
+  "compiler_output_sha256": "a411f8c68a387dc81f42ef6ea59b5b30b9bbfc250665637120facccb40bb46ed",
+  "declaration_count": 402,
+  "declarations": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.fiber_lower"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.star_lower"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.nearestZero_abs"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.nearestZero_error"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.nearestZero_lower"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.star_feasible_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.ratio_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.average_ratio_bound"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.counterexample_ratio"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.counterexample_values"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.deficit_perturbation"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.tolerance_transfer"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.collective_excess_stability"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.collective_certificate_transfer"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.critical_order_margin_transfer"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.trimmed_bound"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.starRatio_nonneg"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.starProfile_le_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.star_feasible_ratio_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.starProfile_le_iff_feasible"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.uniformStarRatio_eq_card"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.uniformStarProfile_eq"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.starRatio_normal_form"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.starRatio_marginal"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.profileCoefficient_step"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.exists_weighted_ratio_ge"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.prior_compression_step"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.weightedAbs_scale"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.proportional_column_fusion"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.proportional_column_minimum"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.separable_sum_coefficient"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.metricPairValue_le_actionLoss"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.metricPair_randomized_identity"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.equilateral_uniform_actionLoss"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.equilateral_metricPair_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.metric_paired_constant_one_half_sharp"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.privateBenefit_not_submodular"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.intervention_cut_valid"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.clique_threshold_identity"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.deficiency_directional_transfer"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.perturbedStar_pair_lt_half"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.threeHistory_weights"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.subsetSum_privateRisk_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.subsetSum_privateRisk_budget_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.commonMinimizer_decomposition"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.sparse_balanced_combination_exists"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.sparse_normalized_balance_exists"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.sparse_balanced_peel_exists"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.balanced_weight_decomposition_exists"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.weightedObjective_list_decomposition"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.balanced_objective_decomposition_exists"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.card_containingSubsets"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.sum_if_subset_powersetCard"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.sum_subsetMass_powersetCard"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.sum_survivingComponents_powersetCard"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.pair_choose_cross_identity"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.support_choose_cross_identity"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.fixed_support_decomposition_order_law"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.bounded_support_decomposition_order_law"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.convexRepresentationRowLoss"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.nonnegative_eq_zero_of_not_mem_positiveSupport"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.retained_component_objective_le_restricted"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.universal_convex_dimension_order_law"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.paired_decomposition_order_law"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.inducedEdgeWeight_mono"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.inducedEdgeWeight_le_exactGraphWeight"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.exists_exactGraphWeight_set"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.sum_inducedEdgeWeight_powersetCard"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.exactGraphDensity_upper_order"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.exactGraphDensity_lower_order"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.exactGraphDensity_bilateral_order"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.le_of_adjacent_le"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.le_of_adjacent_ge"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.isExpandedProfile_iff_local"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.extremalBlockValue_self"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.extremalBlockValue_le_target"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.extremalEnvelope_eq_target"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.extremalEnvelope_saturates"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.extremalEnvelope_one"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.extremalBlockValue_mono_order"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.extremalBlockValue_normalized_succ"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.extremalEnvelope_isExpandedProfile"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.extremalBlockRealizable_iff_expandedProfile"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.canonical_extremal_inverse"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.canonical_extremal_total_histories"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.positiveLayer_pos"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.peelPositiveLayer_nonneg"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.peelPositiveLayer_support_ssubset"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphVertexFunctional_peel"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphPairFunctional_peel"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphPairFunctional_le_density"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.weightedVertexMass_pos"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.weightedInducedDensity_le_maximum"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.inducedEdgeWeight_le_maximum_mul_mass"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphVertexFunctional_priorHeight"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphPairFunctional_prior_le_maximum"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.weightedUniformPrior_isPrior"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.priorHeight_weightedUniformPrior"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphPairFunctional_weightedUniformPrior"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.maximumWeightedDensity_dual_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphEdgeMass_nonneg"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.twoPointAbsolute_lower"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.twoPointAbsolute_attained"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphKernel_isKernel"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.sum_two_eq_indicators"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphKernel_pair_columnLoss"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphKernel_private_columnLoss"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphKernel_pair_column_lower"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphBayesAction_pair_column"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphBayesAction_private_column"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphPairFunctional_eq_edgeSubtype_sum"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphKernel_bayes_lower"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphKernel_bayes_attained"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphKernel_bayes_minimum"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphKernel_dual_density_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.bayesLoss_le_worst_univ"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphKernel_minimax_eq_density"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphPairFunctional_le_density_on_support"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.weightedInducedDensity_le_maximumUpTo"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.inducedEdgeWeight_le_maximumUpTo_mul_mass"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.exists_maximumWeightedDensityUpTo_set"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.maximumWeightedDensityUpTo_sparseDual_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.graphKernel_sparseBayes_eq_densityUpTo"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.inf_sub_const"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.eq_zero_of_not_mem_positiveSupport"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hyperedgeMinimum_peel_of_subset"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hyperedgeMinimum_peel_of_not_subset"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphFunctional_peel"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.weightedInducedHypergraphDensity_le_maximum"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.inducedHyperedgeWeight_le_maximum_mul_mass"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphFunctional_le_density"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphFunctional_prior_le_maximum"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hyperedgeMinimum_weightedUniformPrior"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphFunctional_weightedUniformPrior"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.maximumWeightedHypergraphDensity_dual_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.weightedInducedHypergraphDensity_le_maximumOn"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.exists_maximumWeightedHypergraphDensityOn_set"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.maximumWeightedHypergraphDensityOn_nonneg"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphFunctional_le_density_on_support"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.weightedInducedHypergraphDensity_le_maximumUpTo"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.inducedHyperedgeWeight_le_maximumUpTo_mul_mass"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.exists_maximumWeightedHypergraphDensityUpTo_set"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.maximumWeightedHypergraphDensityUpTo_sparseDual_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.infWeight_nonneg"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.weightedL1_affine_lower"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.weightedL1_affine_attained"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.weightedL1_affine_minimum_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrange_moments_residual_relation"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrange_scaled_residual_sum"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeBasis_leadingCoeff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeBasis_coeff_top"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeNodalWeight_moment"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeNodalWeight_moment_zero"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeNodalWeight_moment_top"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.exists_lagrange_moment_coefficients"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeInterpolate_coeff_top"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangePolynomial_moment_zero"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangePolynomial_residual_relation"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeLocalObjective_lower"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeOmitOne_scaledResidual"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeLocalObjective_attained"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeLocalObjective_minimum_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeAllocationPolynomial_spec"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeHyperedgeBaseMass_nonneg"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeIncidentBaseMass_le_total"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeKernelNormalizer_pos"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeIncidentMass_div_normalizer_le_one"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeHypergraphKernel_isKernel"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeVector_sharedColumn_identity"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeVector_sharedColumn_lower"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeVector_sharedColumn_attained"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeVector_sharedColumn_minimum_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeVectorColumnLoss_nonneg"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeVector_privateColumn_attained_zero"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeVector_privateColumn_minimum_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeVectorBayesLoss_lower"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeVectorBayesLoss_attained"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeVectorBayesLoss_minimum_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphAllocationRowLoss_continuous"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphAllocationRowLoss_affine"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphAllocationDomain_convex"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphAllocationDomain_closed"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphAllocation_coordinate_mem_unitInterval"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphAllocationDomain_compact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphAllocationDomain_nonempty"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphAllocationRowLoss_convexOn"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphAllocationWorstLoss_continuous"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphAllocationMinimax_exists"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphAllocationBayesLoss_edgeSum"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphAllocationBayesLoss_lower"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphAllocationBayesLoss_attained"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphAllocationBayesLoss_minimum_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphAllocationMinimax_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeVectorBayesLoss_eq_rowSum"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeVectorBayesLoss_pointPrior"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.hypergraphAllocationBayesLoss_pointPrior"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangePolynomialActionOfAllocation_admissible"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangePolynomialActionOfAllocation_bayes_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangePolynomialActionOfAllocation_row_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeSubfamilyActionOfAllocation_admissible"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeSubfamilyAction_external_residual_zero"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeVector_sharedRowTerm_identity"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeVector_privateRowTerm_zero"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.inducedHyperedgeWeight_internal_eq_inter"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.weightedVertexMass_inter_le"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.inducedInternalHyperedgeWeight_le_maximumOn_mul_mass"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.maximumInternalHypergraphDensity_le_maximumOn"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeSubfamilyAction_row_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeVectorSubfamilyMinimax_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.maximumVectorSubfamilyValueUpTo_eq_densityUpTo"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.lagrangeVectorMinimax_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.inducedHyperedgeWeight_completeUniform"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.weightedVertexMass_one"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.choose_succ_div_card"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.weightedInducedHypergraphDensity_completeUniform"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.maximumWeightedHypergraphDensityUpTo_completeUniform"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.maximumVectorSubfamilyValueUpTo_completeUniform"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.isExpandedVectorProfile_iff_local"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "name": "PerfisMinimax.vectorBlockDenominator_pos"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.vectorExtremalBlockValue_self"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.vectorExtremalBlockValue_zero_of_order_le_dimension"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.vectorExtremalBlockValue_le_target"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.vectorExtremalEnvelope_eq_target"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.exists_vector_extremal_inverse"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.adjacent_choose_cross_identity"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.vectorAdjacentRatio_iff_cross"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.vectorRatioCondition_iff_dimensionBound"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.isExpandedVectorProfileLocal_iff_dimensionBound"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.top_dimension_admissible"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.minimumExpandedVectorDimension_mem"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.minimumExpandedVectorDimension_spec"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.vectorExtremalBlockValue_nonneg"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.vectorExtremalBlockValue_mono"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.vectorExtremalBlockValue_ratio_succ"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.vectorExtremalEnvelope_isExpandedVectorProfile"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.vectorExtremalBlockRealizable_iff_expandedVectorProfile"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.metricCounterexample_isMetric"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.metricCounterexample_pair_or_triple_radius"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.metricCounterexample_full_radius"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.scalar_profile_constant_fails_for_general_metrics"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.binaryFusionIdentity_of_cross"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.cross_of_binaryFusionIdentity_all"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.binaryFusionIdentity_all_iff_cross"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.preservesEveryBinaryFusion_iff_positiveProportional"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.binaryFusionIdentity_all_iff_cross_nonnegative"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.preservesEveryBinaryFusion_iff_positiveProportional_nonnegative"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.cross_relation_trans"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.targetSeparatedFusion_iff_proportional_or_sameTarget"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.postprocessKernel_isKernel"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.pullbackAction_abs_le"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.rowLoss_pullback_le_postprocess"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.worstLoss_pullback_le_postprocess"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.garbling_subfamily_minimax_monotone"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.kernelSubfamilyRisk_spec"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.kernelSubfamilyRisk_garbling_monotone"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.nonemptySubfamiliesUpTo_nonempty"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.kernelProfileUpTo_garbling_monotone"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.localCoefficient_refines_ambient"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.rigidity_of_sharp_weighted_bound"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.normalized_ratio_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.finiteEnvelope_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.fiveHistory_density_table"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.heterogeneous_screening_cost_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.transferred_prior_near_optimal"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.kernel_transferred_prior_near_optimal"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.transfer_margin_elimination"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.reference_margin_elimination"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.adaptive_overhead_bound"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.fractional_intervention_penalty"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.combined_budget_certificate"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.vertexCover_edge_residual_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.vertexCover_residual_family_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.residualFeasible_iff_vertexCover"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.residualInterventionCardinalities_eq_vertexCoverCardinalities"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.minimumResidualIntervention_eq_vertexCoverNumber"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.residualInterventionDecision_iff_vertexCoverDecision"
+    },
+    {
+      "axioms": [],
+      "name": "PerfisMinimax.residualReductionBudget_eq"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.dual_only_ordering_counterexample"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.bilateral_search_approximation"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.kernel_bilateral_certificate"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.kernel_bilateral_gap_approximation"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.bilateral_exact_of_zero_gap"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.bilateral_safe_discard"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.bilateral_safe_accept"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.proximity_bilateral_gap"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.proximity_search_approximation"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "name": "PerfisMinimax.bilateralDecision_discard_iff"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "name": "PerfisMinimax.bilateralDecision_accept_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.bilateralDecision_refine_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.bilateralDecision_discard_sound"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.bilateralDecision_accept_sound"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.chooseMinUpper_mem"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.chooseMinUpper_le"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.chooseMinLower_mem"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.chooseMinLower_le"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.chooseMinUpper_approximation"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.globalBilateralGap_approximation"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.chooseMinUpper_exact_optimal"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.binaryFinEncodingOfEncodable"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.BinaryDecisionProblem.size"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.IsInNP"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.IsNPHard"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.IsNPComplete"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.IsStronglyNPComplete"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.IsWOneHardVia"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.encodedVertexCoverVerifier_eq_true"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.encodedEdgeResidual_le_iff_covered"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.encodedResidualFeasible_iff_vertexCover"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.encodedResidualVerifier_eq_true"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.encodedResidualAccept_iff_vertexCoverAccept"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.vertexCoverToResidualPolynomialReduction"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.residual_inNP_of_vertexCover_inNP"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.residual_npHard_of_vertexCover_npHard"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.residual_npComplete_of_vertexCover_npComplete"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.residual_stronglyNPComplete_of_vertexCover_stronglyNPComplete"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.paddedEncodedGraphBinaryEncoding_length"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.encodedBitVertexCoverVerifier_eq_true"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.encodedBitVertexCover_inNP"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.encodedBitResidualAccept_iff_vertexCoverAccept"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.encodedBitResidual_inNP"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.encodedBitResidual_stronglyNPComplete_of_vertexCover_npHard"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.two_mul_choose_two_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.encodedDensityThreshold_forces_clique"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.encodedProfileThreshold_iff_rationalDensity"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.encodedCliqueAccept_iff_graphProfileAccept"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.encodedGraphProfile_inNP"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.encodedCliqueToGraphProfileReduction"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.encodedGraphProfile_wOneHardViaClique"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.encodedGraphProfile_stronglyNPComplete_of_clique_npHard"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.RationalCertificateValid"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.rationalCertificateChecker"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.rationalCertificateChecker_eq_true_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.IsRationalMinimaxValue"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.signed_term_le_weighted_absolute"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.rationalDualValue_le_bayesLoss"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.rationalDualValue_le_worstRowLoss"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.rationalCertificateChecker_sound"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "name": "PerfisMinimax.executableBilateralSurvivors"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "name": "PerfisMinimax.executableBilateralSurvivors_sublist"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.executableBilateralRemoval_sound"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.certifiedSchedulerChoice"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.certifiedSchedulerChoice_mem"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.certifiedSchedulerChoice_gap"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.certifiedSchedulerChoice_sound"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.publishedReplay_check"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.publishedReplay_minimax_exact"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.empiricalMass_sum_one"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.empiricalPushforwardKernel_row_sum"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.empiricalCountKernel_isStochastic"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "name": "PerfisMinimax.TimingObservation.started_add_elapsed"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.medianThree_mem"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.medianThree_between"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.publishedMaskCounts_total"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.publishedEmpiricalDistribution_normalized"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.publishedCollectiveExcess_positive"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.timingReplay0"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.timingReplay1"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "PerfisMinimax.timingReplay2"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.supportedOn_priorSupport"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.optimalSupport_isWitness"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.priorSupport_nonempty"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.witness_has_optimalPrior"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.witness_cardinality_iff_optimalSupport"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.boundedRisk_iff_sparseDualBound"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.necessary_iff_positive_in_every_optimal"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.rowLoss_nonneg"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.clipAction_error_le"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.rowLoss_clip_le"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.rowLoss_continuous"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.worstRowLoss_continuous"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.kernelMinimaxValue_exists"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.expectation_diff_le_totalVariation"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.rowLoss_kernel_diff_le_totalVariation"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.worstLoss_stability"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.minimaxValue_stability"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.kernelMinimaxValue_stability"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.bayesLoss_kernel_diff_le_uniform"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.minimumValue_stability"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.kernelBayesValue_stability"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.bayesLoss_decompose"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.bayesMinimizer_columnMinimizer"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.weightedAbs_mono_right"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.weightedAbs_mono_left"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.weightedMedian_minimizes"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.weightedAbs_shift_right"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.weightedAbs_shift_left"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.weightedMedian_of_minimizes"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.weightedMedian_iff_minimizes"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.weightedMedians_formColumnCertificate"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.certifiedDual_le_feasible"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.rowLoss_convex"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.feasibleSet_convex"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.exists_small_empty_subfamily"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.exists_small_infeasible_family"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.continuousLinearMap_apply_eq_sum_basisFun"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.strictLowerOrthant_convex"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.strictLowerOrthant_open"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.upperLossImage_convex"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.finiteConvexMinimax_certificate"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.kernelFiniteMinimax_certificate"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.kernelFiniteMinimax_columnCertificate"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "name": "POM.kernelFiniteMinimax_exists_certificate"
+    }
+  ],
+  "foreign_project_artifacts_in_dependency_paths": [],
+  "generated_certificate_replay": {
+    "bytes": 2657,
+    "path": "teoria/lean/PerfisMinimax/CertificateReplay.lean",
+    "sha256": "a139962843e5f01914785d29ab36b16ccba02aa93cbc6bbfecb165c263fa1181"
+  },
+  "generated_empirical_replay": {
+    "bytes": 2778,
+    "path": "teoria/lean/PerfisMinimax/EmpiricalReplay.lean",
+    "sha256": "8fab503caecbef3d7eaa4fc67c879042df5d8eae3a305eb75561818fb94ae99e"
+  },
+  "lean_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "persistent_project_artifacts_ignored": [],
+  "project_build_in_lean_path": false,
+  "scope": "finite minimax, finite stochastic kernels, weighted medians, Helly, profiles, stability, heterogeneous stars, sparse balanced decompositions, binomial order laws, weighted graph restrictions, metric counterexamples, inverse realizability by extremal blocks, the exact weighted graph-density dual identity, and the complete paired graph-to-stochastic-kernel minimax bridge including its cardinality-truncated sparse-prior profile, and the exact weighted hypergraph-density dual functional identity including its cardinality-truncated sparse-prior profile, and the local weighted affine L1 interpolation minimum with the corresponding moment-to-residual identity, including the explicit Lagrange nodal coefficients and their exact moment laws; the polynomial residual hyperplane and its exact local optimum; the explicitly normalized vector-hypergraph stochastic kernel; the exact shared and private column minima of that kernel; the exact fixed-prior vector Bayes minimum as the hypergraph functional; the compact simplex normal form for vector columns, its exact minimax value as weighted hypergraph density, the constructive Lagrange transport back to admissible polynomial actions, the exact minimax value of every nonempty subfamily, and the resulting cardinal profile as truncated weighted hypergraph density, including the closed binomial profile of the complete uniform hypergraph; the vector expanded-profile local/global equivalence, the canonical inverse envelope by extremal blocks, the equivalent linear dimension inequalities, and the exact least admissible expanded dimension; the rational primal--dual certificate checker and a concrete certificate replay; the executable certified scheduler; exact empirical count normalization, pushforward-kernel stochasticity, timing arithmetic, and frozen arithmetic replays. It excludes the external optimizer, data extraction and the physical clock observations themselves",
+  "sorry_ax_present": false,
+  "source_manifest_complete": true,
+  "source_snapshot": "temporary_source_only_copy",
+  "source_snapshot_hashes_match": true,
+  "sources": [
+    {
+      "bytes": 38747,
+      "path": "teoria/lean/POM/KernelAnalitico.lean",
+      "sha256": "b13b19ff82470faf94e7b8675d676bf0ab498c449a1e2bea1b761eb64030f504"
+    },
+    {
+      "bytes": 7482,
+      "path": "teoria/lean/POM/KernelFinito.lean",
+      "sha256": "302d66db9ad686343746905e4eaceac75d770352bda794f016b3daf5d52f1f38"
+    },
+    {
+      "bytes": 15142,
+      "path": "teoria/lean/POM/MinimaxFinito.lean",
+      "sha256": "ae8ad89862e2d9ec8c025faab698ac15e9eb9ee2548776c999ef9fc3bee0624a"
+    },
+    {
+      "bytes": 7968,
+      "path": "teoria/lean/PerfisMinimax/AlgoritmosCertificados.lean",
+      "sha256": "f5c56d9cbcf58c3b23c17a4a6a758442d0e2eb086b630a45ebc81ea823181d24"
+    },
+    {
+      "bytes": 565,
+      "path": "teoria/lean/PerfisMinimax/Basico.lean",
+      "sha256": "49f27109fabadad8b7cef7cece64e50ad817bc1d08091cd68795d78b0dd43b62"
+    },
+    {
+      "bytes": 9400,
+      "path": "teoria/lean/PerfisMinimax/BayesVetorial.lean",
+      "sha256": "654b8dcc297a9437e708d1271bf1871618905888326c37d3942e907d135e8434"
+    },
+    {
+      "bytes": 2657,
+      "path": "teoria/lean/PerfisMinimax/CertificateReplay.lean",
+      "sha256": "a139962843e5f01914785d29ab36b16ccba02aa93cbc6bbfecb165c263fa1181"
+    },
+    {
+      "bytes": 7291,
+      "path": "teoria/lean/PerfisMinimax/CoeficientesLagrange.lean",
+      "sha256": "d833df738f66b686569ebe5d0ff8f9f6e636b48726cc8260708de4f2785406e1"
+    },
+    {
+      "bytes": 11817,
+      "path": "teoria/lean/PerfisMinimax/ColunasVetoriais.lean",
+      "sha256": "f2dee5a3c26b3059b84a21a5996d793f0c50b15e781d7447c6994c8a2f79ded9"
+    },
+    {
+      "bytes": 27592,
+      "path": "teoria/lean/PerfisMinimax/ComplexidadeCertificada.lean",
+      "sha256": "031734a7feddc5a8f25621c5de9c3b8f01b74778e17888202dba653f85590d25"
+    },
+    {
+      "bytes": 14219,
+      "path": "teoria/lean/PerfisMinimax/ComplexidadeFormal.lean",
+      "sha256": "aa3abdbd65b72b5eb681b65321e03db867db2b7cf67caa8bbfc1516a40958f22"
+    },
+    {
+      "bytes": 9826,
+      "path": "teoria/lean/PerfisMinimax/ConstrucaoVetorial.lean",
+      "sha256": "d76050f26b9a494795d5759c76ddeb4d67c4afc716a6ba92e57415e7c8e6bfb9"
+    },
+    {
+      "bytes": 6864,
+      "path": "teoria/lean/PerfisMinimax/ContraexemploMetrico.lean",
+      "sha256": "2bf13408dcdf796d73372896e42a79ba091250202901c81292afeb100f181d57"
+    },
+    {
+      "bytes": 2778,
+      "path": "teoria/lean/PerfisMinimax/EmpiricalReplay.lean",
+      "sha256": "8fab503caecbef3d7eaa4fc67c879042df5d8eae3a305eb75561818fb94ae99e"
+    },
+    {
+      "bytes": 6607,
+      "path": "teoria/lean/PerfisMinimax/EscalonadorCertificado.lean",
+      "sha256": "61562178cd036476436d20e6877ec7119e722ac2aa0b3794ff674b50a07307b4"
+    },
+    {
+      "bytes": 2175,
+      "path": "teoria/lean/PerfisMinimax/Estabilidade.lean",
+      "sha256": "1d328e3ce3ae37eb47f8b8b9e72894281c2deaced0a88b6ba04e97cf4dfdd6ae"
+    },
+    {
+      "bytes": 4556,
+      "path": "teoria/lean/PerfisMinimax/EstimacaoEmpirica.lean",
+      "sha256": "9fb9dfd73d535ff92f3269f5bd0f359a0669910c9903f02a8c8b91f7a52c3a64"
+    },
+    {
+      "bytes": 3335,
+      "path": "teoria/lean/PerfisMinimax/Estrelas.lean",
+      "sha256": "ea53c85466afba892c510068b06acf2b59badb05c3d0bfb811d2f040ddc57429"
+    },
+    {
+      "bytes": 27586,
+      "path": "teoria/lean/PerfisMinimax/EstruturaEsparsa.lean",
+      "sha256": "1c0cad2117b8fb0514400f0eb5fbae361fac757add2eddb0caf4fbb1566c6d14"
+    },
+    {
+      "bytes": 14952,
+      "path": "teoria/lean/PerfisMinimax/Extensoes.lean",
+      "sha256": "aabfab390718c5970bd1a7352dfcc20712c296dbd0aa3aebf4e576d8cfde2bff"
+    },
+    {
+      "bytes": 1759,
+      "path": "teoria/lean/PerfisMinimax/FormaNormal.lean",
+      "sha256": "2b3042cee9e347de5bdaf6e5ec9f1c1eee7acadf836279c14b888110ab80243d"
+    },
+    {
+      "bytes": 18038,
+      "path": "teoria/lean/PerfisMinimax/FusaoUniversal.lean",
+      "sha256": "4010970e551a10d6c335f9c424f6bd3752551abe863dd3fea7aa95668a45180d"
+    },
+    {
+      "bytes": 11572,
+      "path": "teoria/lean/PerfisMinimax/Garbling.lean",
+      "sha256": "dc6a092a07a133787d9285a00472f9ed6387ad0e236d415cc820557729648c6c"
+    },
+    {
+      "bytes": 16078,
+      "path": "teoria/lean/PerfisMinimax/GrafosPonderados.lean",
+      "sha256": "e502f1a0818b2dc6e569cef8711a0ac9ea84a8fa3cd33288dbece2d0c2e5e3d5"
+    },
+    {
+      "bytes": 33987,
+      "path": "teoria/lean/PerfisMinimax/HypergrafosPonderados.lean",
+      "sha256": "65840c0285cfaac48284a7b0138c7bfc2864d9cf17261dfd2c9566238562aafd"
+    },
+    {
+      "bytes": 5730,
+      "path": "teoria/lean/PerfisMinimax/InterpolacaoVetorial.lean",
+      "sha256": "fcac02c178250ed03c6c15a27725eed438476251a9482b665e743ec67da08d17"
+    },
+    {
+      "bytes": 25654,
+      "path": "teoria/lean/PerfisMinimax/KernelGrafico.lean",
+      "sha256": "660ed9e3ba129f2e2f0fd55ed127ab305954f6e777c8f0f42ed096d18d22cfb8"
+    },
+    {
+      "bytes": 8807,
+      "path": "teoria/lean/PerfisMinimax/KernelVetorial.lean",
+      "sha256": "0e6814385e3dcb2640c391e0743c86d1f9af2e93f86bb410eeed3b8c5a4cb7c3"
+    },
+    {
+      "bytes": 18203,
+      "path": "teoria/lean/PerfisMinimax/LeisBinomiais.lean",
+      "sha256": "63f21fe4cfa5edbb0b65c491209e9db81592464da945aead6a56db27700a729c"
+    },
+    {
+      "bytes": 69749,
+      "path": "teoria/lean/PerfisMinimax/MinimaxVetorial.lean",
+      "sha256": "a6d26d942547030ead84e6364d0b3854641d6b3e4df26777d348275d3b635ce8"
+    },
+    {
+      "bytes": 14325,
+      "path": "teoria/lean/PerfisMinimax/NecessidadeGeometrica.lean",
+      "sha256": "d34df95f686a47330f6d67dd23d41e263b253e065ac604f6570555edf475e413"
+    },
+    {
+      "bytes": 20362,
+      "path": "teoria/lean/PerfisMinimax/OtimizacaoAdaptativa.lean",
+      "sha256": "539bbb45f9131c56da0db7b574d098e7384f874f5281a8281fb04054152165f8"
+    },
+    {
+      "bytes": 7117,
+      "path": "teoria/lean/PerfisMinimax/Perfil.lean",
+      "sha256": "5151ac1fa3b785362d63a382e7ad933b1840e650221a70ce6d5ec534b7bb0dd1"
+    },
+    {
+      "bytes": 9389,
+      "path": "teoria/lean/PerfisMinimax/PerfilGrafico.lean",
+      "sha256": "58b28cb0c5518e05a53febc5934d41cce13d4d4c0a0c1872e189ecb370996ef3"
+    },
+    {
+      "bytes": 7076,
+      "path": "teoria/lean/PerfisMinimax/PerfilVetorialCompleto.lean",
+      "sha256": "ba423188776003f5c83fc3835472c14bbfda0d9004feb11dd0010418939ac84b"
+    },
+    {
+      "bytes": 18200,
+      "path": "teoria/lean/PerfisMinimax/Realizabilidade.lean",
+      "sha256": "c00acc4249d3792329e7c6c5b7d8c9155710a244f7b0cb19b9d0c6b1e67ecb9c"
+    },
+    {
+      "bytes": 22271,
+      "path": "teoria/lean/PerfisMinimax/RealizabilidadeVetorial.lean",
+      "sha256": "245ae616f2ffd9134f5256aee21f1d678ffdecba1c1835c9cfd0290cb74b5fca"
+    },
+    {
+      "bytes": 20904,
+      "path": "teoria/lean/PerfisMinimax/RepresentacaoGrafica.lean",
+      "sha256": "a6d305b68bd0b7b4ff99687c241143a1227932eb2ed55f23e6b9efeca42672d0"
+    },
+    {
+      "bytes": 2116,
+      "path": "teoria/lean/PerfisMinimax/ResultadosAdicionais.lean",
+      "sha256": "f5889458964a997767a5dd2ce99a7330356370eab16190ab84b71cd63490c106"
+    },
+    {
+      "bytes": 8557,
+      "path": "teoria/lean/PerfisMinimax/SolverCertificado.lean",
+      "sha256": "e332a0a87dd3df729b0e69fcf6d2097c31fc4a9403d310a09140cc75b169a314"
+    },
+    {
+      "bytes": 1484,
+      "path": "teoria/lean/PerfisMinimax.lean",
+      "sha256": "c3d527217e42d83c4417a7228baf81bcd13e2298c5f68be53c7a1e367d213dad"
+    },
+    {
+      "bytes": 23593,
+      "path": "teoria/lean/Verificacao.lean",
+      "sha256": "0cb84adcd28c680e25d04525d6d6a7560179a550fa3ffb2fcb98ffb8e27d8a1d"
+    },
+    {
+      "bytes": 192,
+      "path": "teoria/lean/lakefile.toml",
+      "sha256": "d787cfe9c9e2812a3a67b5d26327c46c2234b69e2a38be929ae611c73f21fc44"
+    },
+    {
+      "bytes": 3122,
+      "path": "teoria/lean/lake-manifest.json",
+      "sha256": "475f13aa5ee08f04df6df1e831ef731a7979eb0a23fc8555834e5a8b32b9f2f0"
+    },
+    {
+      "bytes": 25,
+      "path": "teoria/lean/lean-toolchain",
+      "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+    }
+  ],
+  "status": "lean_verification_passed",
+  "temporary_compiled_artifact_count": 42,
+  "temporary_compiled_artifacts": [
+    {
+      "module": "POM/KernelFinito.lean",
+      "olean_sha256": "4aef678093b6c95d571583085aec999127e14fe49dc7aad61481652c70847549",
+      "source_sha256": "302d66db9ad686343746905e4eaceac75d770352bda794f016b3daf5d52f1f38"
+    },
+    {
+      "module": "POM/KernelAnalitico.lean",
+      "olean_sha256": "87f56a39049443e8665a6547d54634c9cac1fc3432f2af62357b8a09ea114cde",
+      "source_sha256": "b13b19ff82470faf94e7b8675d676bf0ab498c449a1e2bea1b761eb64030f504"
+    },
+    {
+      "module": "POM/MinimaxFinito.lean",
+      "olean_sha256": "65f0abc119e34ee39262b822a3ecd4d587d0acecc35cdd13582b9e2992cfc5e1",
+      "source_sha256": "ae8ad89862e2d9ec8c025faab698ac15e9eb9ee2548776c999ef9fc3bee0624a"
+    },
+    {
+      "module": "PerfisMinimax/Basico.lean",
+      "olean_sha256": "96094d003ea9adb7c5bafb7e07761557d7e8c13af864d727b305846cc1430a6b",
+      "source_sha256": "49f27109fabadad8b7cef7cece64e50ad817bc1d08091cd68795d78b0dd43b62"
+    },
+    {
+      "module": "PerfisMinimax/Estrelas.lean",
+      "olean_sha256": "3866b3c249e48c482194893355d9718dd975ce544611e45889d6b978f9734990",
+      "source_sha256": "ea53c85466afba892c510068b06acf2b59badb05c3d0bfb811d2f040ddc57429"
+    },
+    {
+      "module": "PerfisMinimax/Estabilidade.lean",
+      "olean_sha256": "7d06cde7f27f0feff10f1c3e87d57f96c736c57409adefb0aa981d11c3758852",
+      "source_sha256": "1d328e3ce3ae37eb47f8b8b9e72894281c2deaced0a88b6ba04e97cf4dfdd6ae"
+    },
+    {
+      "module": "PerfisMinimax/Perfil.lean",
+      "olean_sha256": "3cc45bd9e2e0872919d192951c96611f66517c96af7851088405bd9bccbceb27",
+      "source_sha256": "5151ac1fa3b785362d63a382e7ad933b1840e650221a70ce6d5ec534b7bb0dd1"
+    },
+    {
+      "module": "PerfisMinimax/FormaNormal.lean",
+      "olean_sha256": "c46af4578776416110d3b52c5475e28249a8675d8ccca677c8328aed033df330",
+      "source_sha256": "2b3042cee9e347de5bdaf6e5ec9f1c1eee7acadf836279c14b888110ab80243d"
+    },
+    {
+      "module": "PerfisMinimax/Extensoes.lean",
+      "olean_sha256": "ba4ad09f054919ff5af69508fe82e9c30e481c7404b3b3d30dc5069a1fb6fc64",
+      "source_sha256": "aabfab390718c5970bd1a7352dfcc20712c296dbd0aa3aebf4e576d8cfde2bff"
+    },
+    {
+      "module": "PerfisMinimax/ResultadosAdicionais.lean",
+      "olean_sha256": "92ad6645622d8139a8f14e9910bdc28f9577fb05937d6c9069505cc8374fd40a",
+      "source_sha256": "f5889458964a997767a5dd2ce99a7330356370eab16190ab84b71cd63490c106"
+    },
+    {
+      "module": "PerfisMinimax/EstruturaEsparsa.lean",
+      "olean_sha256": "c53b8f896c18429557246ab97f4237264cd281ad0c30a68fe1fc772530149e95",
+      "source_sha256": "1c0cad2117b8fb0514400f0eb5fbae361fac757add2eddb0caf4fbb1566c6d14"
+    },
+    {
+      "module": "PerfisMinimax/LeisBinomiais.lean",
+      "olean_sha256": "02f4f34806b6aadc7a6d6cb17661d24019ead7737960b1f2d5da1fd867e7cff6",
+      "source_sha256": "63f21fe4cfa5edbb0b65c491209e9db81592464da945aead6a56db27700a729c"
+    },
+    {
+      "module": "PerfisMinimax/NecessidadeGeometrica.lean",
+      "olean_sha256": "9356e532e0cdd383ae1c9118751c4fddd9410fc3d25b4732e42688daaacd61cf",
+      "source_sha256": "d34df95f686a47330f6d67dd23d41e263b253e065ac604f6570555edf475e413"
+    },
+    {
+      "module": "PerfisMinimax/GrafosPonderados.lean",
+      "olean_sha256": "758c575412902896fef5c3eb800542be8542f50b4a561e454b68a020182dfe5d",
+      "source_sha256": "e502f1a0818b2dc6e569cef8711a0ac9ea84a8fa3cd33288dbece2d0c2e5e3d5"
+    },
+    {
+      "module": "PerfisMinimax/Realizabilidade.lean",
+      "olean_sha256": "72994f282bb7d3cb1d30c72504e66e3bdec82099ea80f1b73deae432ea4a2612",
+      "source_sha256": "c00acc4249d3792329e7c6c5b7d8c9155710a244f7b0cb19b9d0c6b1e67ecb9c"
+    },
+    {
+      "module": "PerfisMinimax/RepresentacaoGrafica.lean",
+      "olean_sha256": "a8e66f7c62a03a19268a123271b3219e1a4176f6905245a14ce4f8981b3faa31",
+      "source_sha256": "a6d305b68bd0b7b4ff99687c241143a1227932eb2ed55f23e6b9efeca42672d0"
+    },
+    {
+      "module": "PerfisMinimax/KernelGrafico.lean",
+      "olean_sha256": "2a21f5c2e2a94cbebfa5164a84122a816e48ea76d2a843bccd4ccb838302fb01",
+      "source_sha256": "660ed9e3ba129f2e2f0fd55ed127ab305954f6e777c8f0f42ed096d18d22cfb8"
+    },
+    {
+      "module": "PerfisMinimax/PerfilGrafico.lean",
+      "olean_sha256": "2ef386e8d204d49fa4cee52507ce93d8204da7d63a5705c69d3c3de84d84c194",
+      "source_sha256": "58b28cb0c5518e05a53febc5934d41cce13d4d4c0a0c1872e189ecb370996ef3"
+    },
+    {
+      "module": "PerfisMinimax/HypergrafosPonderados.lean",
+      "olean_sha256": "21f05d7362f455c6dbc51c463b516ec8ee49a63647c6b49d57ff2b4f4833f695",
+      "source_sha256": "65840c0285cfaac48284a7b0138c7bfc2864d9cf17261dfd2c9566238562aafd"
+    },
+    {
+      "module": "PerfisMinimax/InterpolacaoVetorial.lean",
+      "olean_sha256": "20af49ac8de12a1b9582244136e823fd753e87e99b739b1217513eab90b604e7",
+      "source_sha256": "fcac02c178250ed03c6c15a27725eed438476251a9482b665e743ec67da08d17"
+    },
+    {
+      "module": "PerfisMinimax/CoeficientesLagrange.lean",
+      "olean_sha256": "ea7827f5cc5636562efccae40ba06bcd61f2e5f5ee6e759cb91a7f9a5de10bcc",
+      "source_sha256": "d833df738f66b686569ebe5d0ff8f9f6e636b48726cc8260708de4f2785406e1"
+    },
+    {
+      "module": "PerfisMinimax/ConstrucaoVetorial.lean",
+      "olean_sha256": "84fad7c3ceafa2d4e536d59997b6c3ddf111b3b4d6acba8f2ffc8ce01f5e0666",
+      "source_sha256": "d76050f26b9a494795d5759c76ddeb4d67c4afc716a6ba92e57415e7c8e6bfb9"
+    },
+    {
+      "module": "PerfisMinimax/KernelVetorial.lean",
+      "olean_sha256": "541b5825ae2ddd38ea7a2d5c0c1208a5cf8848dcea072eed5c9b3c01bfbe11d3",
+      "source_sha256": "0e6814385e3dcb2640c391e0743c86d1f9af2e93f86bb410eeed3b8c5a4cb7c3"
+    },
+    {
+      "module": "PerfisMinimax/ColunasVetoriais.lean",
+      "olean_sha256": "e7e40347ce26cf1737ce4594a3277b34e2d9fd9f6aeadc669697daa947d622ec",
+      "source_sha256": "f2dee5a3c26b3059b84a21a5996d793f0c50b15e781d7447c6994c8a2f79ded9"
+    },
+    {
+      "module": "PerfisMinimax/BayesVetorial.lean",
+      "olean_sha256": "6a394fb3b3ef3dd154b5a79bcc0d9aaa85e5e4986c341de4bae82cf4849a56d7",
+      "source_sha256": "654b8dcc297a9437e708d1271bf1871618905888326c37d3942e907d135e8434"
+    },
+    {
+      "module": "PerfisMinimax/MinimaxVetorial.lean",
+      "olean_sha256": "67876fd5950833fc1d4b991daf251f0b33284f07a4faf7faa47b09955e395b9c",
+      "source_sha256": "a6d26d942547030ead84e6364d0b3854641d6b3e4df26777d348275d3b635ce8"
+    },
+    {
+      "module": "PerfisMinimax/PerfilVetorialCompleto.lean",
+      "olean_sha256": "c13e1c1c5c7d1279e5833e43b83f29cc10189ebf330611030ad12b5df2771208",
+      "source_sha256": "ba423188776003f5c83fc3835472c14bbfda0d9004feb11dd0010418939ac84b"
+    },
+    {
+      "module": "PerfisMinimax/RealizabilidadeVetorial.lean",
+      "olean_sha256": "9883fcd29b5cdeb509c86d97c094aebf6684f06b9d4a1cbd70d037f152217d43",
+      "source_sha256": "245ae616f2ffd9134f5256aee21f1d678ffdecba1c1835c9cfd0290cb74b5fca"
+    },
+    {
+      "module": "PerfisMinimax/ContraexemploMetrico.lean",
+      "olean_sha256": "f4ae07376b9cefcf84be65cd0de8119581bcebec19557f30d89534908b8f7dbb",
+      "source_sha256": "2bf13408dcdf796d73372896e42a79ba091250202901c81292afeb100f181d57"
+    },
+    {
+      "module": "PerfisMinimax/FusaoUniversal.lean",
+      "olean_sha256": "702e699d84aac85b54e9fc52f13f3d34a3ca61cf0588ca21cc962ea27da17fbf",
+      "source_sha256": "4010970e551a10d6c335f9c424f6bd3752551abe863dd3fea7aa95668a45180d"
+    },
+    {
+      "module": "PerfisMinimax/Garbling.lean",
+      "olean_sha256": "d16844cdcb53b9a85524c6a49a5b92175b6be672e0cf2ad8bc5cd464ed5c6314",
+      "source_sha256": "dc6a092a07a133787d9285a00472f9ed6387ad0e236d415cc820557729648c6c"
+    },
+    {
+      "module": "PerfisMinimax/OtimizacaoAdaptativa.lean",
+      "olean_sha256": "adfdaa5a626a28dab7546de8367e9d61409af3f9c4ee0a6af49f3d6bd946acfd",
+      "source_sha256": "539bbb45f9131c56da0db7b574d098e7384f874f5281a8281fb04054152165f8"
+    },
+    {
+      "module": "PerfisMinimax/ComplexidadeFormal.lean",
+      "olean_sha256": "766dab623e580620a3c8073397deeb2707e06183e0ce0fe6c9662aa924484650",
+      "source_sha256": "aa3abdbd65b72b5eb681b65321e03db867db2b7cf67caa8bbfc1516a40958f22"
+    },
+    {
+      "module": "PerfisMinimax/ComplexidadeCertificada.lean",
+      "olean_sha256": "d64ac70e6dba95666dc8da4d990305c7d7c89cab17621c0b64ea36911b9a9a3b",
+      "source_sha256": "031734a7feddc5a8f25621c5de9c3b8f01b74778e17888202dba653f85590d25"
+    },
+    {
+      "module": "PerfisMinimax/AlgoritmosCertificados.lean",
+      "olean_sha256": "5b1185449e9183301b5ab8a876b1e7c8a080075cae2c17264b34315f171e41f6",
+      "source_sha256": "f5c56d9cbcf58c3b23c17a4a6a758442d0e2eb086b630a45ebc81ea823181d24"
+    },
+    {
+      "module": "PerfisMinimax/SolverCertificado.lean",
+      "olean_sha256": "a3fde2078a709b11e30289c2807ea044b9f2b765d2e8dfc498831f6a95aa99a2",
+      "source_sha256": "e332a0a87dd3df729b0e69fcf6d2097c31fc4a9403d310a09140cc75b169a314"
+    },
+    {
+      "module": "PerfisMinimax/EscalonadorCertificado.lean",
+      "olean_sha256": "57f9e993a4b6c924d7fceadd133965bc5a38ea84bba0714b20e40f954226e352",
+      "source_sha256": "61562178cd036476436d20e6877ec7119e722ac2aa0b3794ff674b50a07307b4"
+    },
+    {
+      "module": "PerfisMinimax/CertificateReplay.lean",
+      "olean_sha256": "1d221a485d88a6bccf522d328ffd7b74abe0f2aa6782baec62f1602c6055d0ef",
+      "source_sha256": "a139962843e5f01914785d29ab36b16ccba02aa93cbc6bbfecb165c263fa1181"
+    },
+    {
+      "module": "PerfisMinimax/EstimacaoEmpirica.lean",
+      "olean_sha256": "843c3cf069afd3d751e9f59a1f418d5d050cf332553d8fba9434a0a9444e4f9d",
+      "source_sha256": "9fb9dfd73d535ff92f3269f5bd0f359a0669910c9903f02a8c8b91f7a52c3a64"
+    },
+    {
+      "module": "PerfisMinimax/EmpiricalReplay.lean",
+      "olean_sha256": "61e719cf92546f2e0989d5bc9d735ff1c7b1d1166192611233169c2bb4a67b73",
+      "source_sha256": "8fab503caecbef3d7eaa4fc67c879042df5d8eae3a305eb75561818fb94ae99e"
+    },
+    {
+      "module": "PerfisMinimax.lean",
+      "olean_sha256": "999b41dced9605be5bfdbeee5d1985014beb35de37586642a72e50f8bbed05e3",
+      "source_sha256": "c3d527217e42d83c4417a7228baf81bcd13e2298c5f68be53c7a1e367d213dad"
+    },
+    {
+      "module": "Verificacao.lean",
+      "olean_sha256": "ab6376165e54e3b8af33ccf95bc4284f2103988c65c7400acd506ccfcb8205b6",
+      "source_sha256": "0cb84adcd28c680e25d04525d6d6a7560179a550fa3ffb2fcb98ffb8e27d8a1d"
+    }
+  ],
+  "temporary_project_olean_only": true,
+  "toolchain": "leanprover/lean4:v4.19.0",
+  "used_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

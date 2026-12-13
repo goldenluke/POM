@@ -1,0 +1,69 @@
+{
+  "status": "locked_analysis_contract_waiting_for_independent_source",
+  "confirmatory_execution_completed": false,
+  "codec": {
+    "identifier": "h6:q10:mean:count-omit:ordered",
+    "interval_hours": 6,
+    "quantization_mm_hg": 10,
+    "statistics": ["mean"],
+    "count_mode": "omit",
+    "packet_order": "ordered",
+    "mask_observed": true
+  },
+  "availability_rule": {
+    "primary_grace_minutes": 60,
+    "packet_ready": "all_valid_events_in_packet_available_by_packet_end_plus_grace",
+    "primary_channel": "joint_mask_distribution_frozen_from_target_blind_calibration",
+    "comparators": [
+      "deterministic_full_mask",
+      "product_of_packet_marginals",
+      "joint_channel_conditioned_on_nonempty"
+    ],
+    "sensitivity_grace_minutes": [0, 15, 30, 120, 240]
+  },
+  "unit": "patient_first_eligible_stay",
+  "block_size": 8,
+  "minimum_confirmatory_blocks": 100,
+  "minimum_confirmatory_patients": 800,
+  "sample_size_basis": "worst_case_95_percent_binomial_half_width_at_most_0.10_for_certificate_frequency",
+  "primary_estimand": "fraction_of_blocks_with_exact_collective_excess",
+  "primary_frequency_threshold": 0.25,
+  "primary_decision_rule": "lower_bound_of_two_sided_95_percent_exact_binomial_interval_exceeds_0.25",
+  "secondary_estimands": [
+    "mean_exact_collective_excess_across_patient_disjoint_blocks",
+    "first_strictly_collective_order",
+    "global_critical_order",
+    "risk_and_collective_excess_stability_radii"
+  ],
+  "target_specificity_test": "block_aggregated_target_permutation_with_9999_repetitions",
+  "multiplicity": "one_primary_endpoint; all_other_endpoints_secondary_or_diagnostic",
+  "required_controls": [
+    "deterministic_channel_has_no_collective_excess",
+    "empty_mask_only_channel_has_no_collective_excess",
+    "conditioned_nonempty_channel_preserves_the_primary_signal",
+    "target_permutation_assesses_alignment_specificity"
+  ],
+  "star_bridge": {
+    "projection": "constructive_injective_leaf_assignment_on_positive_center_support",
+    "distance": "maximum_row_total_variation",
+    "required_report": [
+      "projection_residual",
+      "risk_stability_radius",
+      "collective_excess_stability_radius",
+      "formula_vs_general_solver_check"
+    ],
+    "interpretation": "star_formula_is_empirically_informative_only_if_the_stability_radius_is_nonvacuous"
+  },
+  "exclusion_policy": "sources_or_periods_used_in_codec_selection_channel_calibration_or_prior_evaluation_are_ineligible",
+  "forbidden_sources": [
+    "physionet_challenge_2012_set_a",
+    "physionet_challenge_2012_set_b",
+    "physionet_challenge_2012_set_c",
+    "mimic_iv_demo",
+    "eicu_crd_demo",
+    "physionet_challenge_2009",
+    "physionet_challenge_2015",
+    "physionet_challenge_2019"
+  ],
+  "failure_policy": "stop_without_analysis_if_source_independence_availability_clock_patient_identity_or_sample_size_contract_fails"
+}

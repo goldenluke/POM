@@ -1,0 +1,185 @@
+{
+  "articles": {
+    "english_sha256": "6a0521a586b317a39ba0ed2c978435af644e9cdd00d021e3233f27fef784fd47",
+    "english_words": 12119,
+    "portuguese_sha256": "3786f4e0c3ac31613a7a9586309675f2edaa6398eac5f1bc755f51d94d8990cf",
+    "portuguese_words": 22414
+  },
+  "core": {
+    "h3_coarse_bound": "1/6",
+    "h3_refined_bound": "1/4",
+    "profile_a": [
+      "0",
+      "1/3",
+      "1/3"
+    ],
+    "profile_b": [
+      "0",
+      "1/4",
+      "1/3"
+    ],
+    "uniform_star_critical_order_n8": 8,
+    "uniform_star_n8_profile": [
+      "0",
+      "1/8",
+      "2/9",
+      "3/10",
+      "4/11",
+      "5/12",
+      "6/13",
+      "1/2"
+    ]
+  },
+  "external_benchmark": {
+    "diabetes": {
+      "baseline_seconds": 3.894767901,
+      "catalog_gap": "35845999610292220537836197606248864/316287330348440545517022871449525733296939127437",
+      "eliminated": 0,
+      "histories": 192,
+      "screening_seconds": 10.80024598,
+      "time_change_percent": 177.30140163748877
+    },
+    "digits": {
+      "baseline_seconds": 4.573534001,
+      "catalog_gap": "0",
+      "eliminated": 0,
+      "histories": 256,
+      "screening_seconds": 12.900082633,
+      "time_change_percent": 182.05940155204718
+    },
+    "synthetic": {
+      "baseline_seconds": 2.510157181,
+      "catalog_gap": "1/17471970384960",
+      "eliminated": 2,
+      "histories": 128,
+      "screening_seconds": 6.865298355,
+      "time_change_percent": 173.5007356099108
+    }
+  },
+  "lean": {
+    "declarations": 337,
+    "toolchain": "leanprover/lean4:v4.19.0",
+    "used_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "provenance": {
+    "hashed_artifacts_checked": 32,
+    "manifests": 6
+  },
+  "rational_solver": {
+    "audited_cases": 1660,
+    "exact_certificates": 1660,
+    "frozen_baseline": {
+      "audited_cases": 160,
+      "exact_certificates": 150,
+      "largest_gap": "22999389741640546249899990291049522475272594197014473112395853297643405625326947629/22446759122187516983458989157298064263570778426932120871004981378795877923522972917151843210507608",
+      "largest_gap_float": 1.0246196173106692e-15,
+      "positive_gaps": 10
+    },
+    "joint_vertex_reconstructions": 142,
+    "method_totals": {
+      "active_exact_primal_dual_vertex": 142,
+      "active_exact_repair": 1057,
+      "analytical_zero": 34,
+      "common_atom_private_support_formula": 2,
+      "exact_pair": 137,
+      "pair_bound": 22,
+      "sparse_normalized": 266
+    },
+    "positive_gaps": 0
+  },
+  "split_articles": {
+    "optimization_sha256": "7816d5d8c672dd0e8074d476af64f72f646b960a337d6920df77dbab77f1f8fa",
+    "optimization_words": 4937,
+    "theory_sha256": "997a29b3533cdc3dfffe4271a526737a37f79ef77c2b56de29b8ff29da5fbe65",
+    "theory_words": 12352
+  },
+  "status": "publication_audit_passed",
+  "structural": {
+    "clique_milp_decisions": 192,
+    "five_history_profile": [
+      "0",
+      "1",
+      "2",
+      "2",
+      "8/3"
+    ],
+    "local_rank_adaptive_bound": "1536/5005",
+    "minimum_enlarged_dimensions": [
+      1,
+      2,
+      2,
+      3,
+      1
+    ],
+    "n8_extremal_profile": [
+      "0",
+      "1/14",
+      "1/7",
+      "3/14",
+      "2/7",
+      "5/14",
+      "3/7",
+      "1/2"
+    ],
+    "power_subfamily_certificates": 1503,
+    "scalar_envelope_graphs": 3,
+    "subfamily_certificates": 501,
+    "transfer_epsilon": "1/6"
+  },
+  "synthetic": {
+    "better": 126,
+    "candidates": 1820,
+    "eliminations": {
+      "closed_form_specialized": 1694,
+      "combined_12_priors": 1291,
+      "no_screening": 0,
+      "one_global_prior": 395,
+      "six_global_priors": 1245,
+      "six_sparse_priors": 983,
+      "threshold_order_2": 834,
+      "threshold_order_3": 1595
+    }
+  },
+  "vitaldb": {
+    "allocations": 1107,
+    "best_allocation": [
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2
+    ],
+    "certified_problems": 43173,
+    "constructive_evaluations": 19,
+    "joint_repairs": 11,
+    "screening": {
+      "combined_bank": [
+        910,
+        197
+      ],
+      "global_bank": [
+        899,
+        208
+      ],
+      "one_global": [
+        62,
+        1045
+      ],
+      "order_three_witness_bank": [
+        908,
+        199
+      ],
+      "pair_witness_bank": [
+        901,
+        206
+      ]
+    }
+  }
+}

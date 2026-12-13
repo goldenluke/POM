@@ -1,0 +1,2366 @@
+{
+  "all_blocks_exactly_certified": true,
+  "entries": [
+    {
+      "allocation": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "certificate_bundle_sha256": "fb11fdf8e79ee063981d1380c2b9906c6e79897d2a8f4e4fcb5ec9adb2de571a",
+      "exact_blocks": 40,
+      "max_risk": "125/24",
+      "max_risk_float": 5.208333333333333,
+      "mean_risk": "82741919804923562607/33038263684053227600",
+      "mean_risk_float": 2.504427006097814,
+      "mean_states": "149/40",
+      "mean_states_float": 3.725,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        2,
+        2
+      ],
+      "certificate_bundle_sha256": "2eee84d3a2a2789b5c19f86721a5190daede41a6cacd312004e4d4bfc9c6a631",
+      "exact_blocks": 40,
+      "max_risk": "152113/19992",
+      "max_risk_float": 7.608693477390957,
+      "mean_risk": "29036450425854329/11049616255571712",
+      "mean_risk_float": 2.6278243293030967,
+      "mean_states": "79/20",
+      "mean_states_float": 3.95,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        2,
+        1,
+        2
+      ],
+      "certificate_bundle_sha256": "f90a4cf38108175d0a31b835dca83a28274d1f6bc37d62e56575592fb6a6c625",
+      "exact_blocks": 40,
+      "max_risk": "217/44",
+      "max_risk_float": 4.931818181818182,
+      "mean_risk": "199730306481813459213/81308913535212563200",
+      "mean_risk_float": 2.4564380188811152,
+      "mean_states": "39/10",
+      "mean_states_float": 3.9,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        2,
+        2,
+        1
+      ],
+      "certificate_bundle_sha256": "d4a2be2da1b3ac0a41edce21c8b7e8942a6d8d6244a69eb38c7995c73686abb2",
+      "exact_blocks": 40,
+      "max_risk": "125/24",
+      "max_risk_float": 5.208333333333333,
+      "mean_risk": "40511114774883646423/16167660951770728400",
+      "mean_risk_float": 2.505688045768102,
+      "mean_states": "29/8",
+      "mean_states_float": 3.625,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "certificate_bundle_sha256": "fcc74f20a4c158f904a5c7427fea268ad933462e84899128eaa3240961e67b0e",
+      "exact_blocks": 40,
+      "max_risk": "11701/1428",
+      "max_risk_float": 8.193977591036415,
+      "mean_risk": "12897079469163104288971/4450499217759319845120",
+      "mean_risk_float": 2.897895008653964,
+      "mean_states": "129/40",
+      "mean_states_float": 3.225,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "certificate_bundle_sha256": "94574ecd0be3b9d414b4f771d68f8c2bbb97224a6a60c730fa05f878c313fc1c",
+      "exact_blocks": 40,
+      "max_risk": "305773/39984",
+      "max_risk_float": 7.647383953581433,
+      "mean_risk": "117143888131326635269/41417887247447256000",
+      "mean_risk_float": 2.8283405049480566,
+      "mean_states": "59/20",
+      "mean_states_float": 2.95,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "0f21a66422d6e5385078ff29c3bf838bf044fdccf0d8525d6daa0d0f8b7ea3ff",
+      "exact_blocks": 40,
+      "max_risk": "238/29",
+      "max_risk_float": 8.206896551724139,
+      "mean_risk": "2169196901269093387/790211591664485760",
+      "mean_risk_float": 2.745083625893086,
+      "mean_states": "23/8",
+      "mean_states_float": 2.875,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "60d9f770174347367f4ca41531969574b5153084bacf21978df171139e242e0c",
+      "exact_blocks": 40,
+      "max_risk": "8",
+      "max_risk_float": 8.0,
+      "mean_risk": "4720853281752439177/1556195079110812800",
+      "mean_risk_float": 3.0335870773025873,
+      "mean_states": "121/40",
+      "mean_states_float": 3.025,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      "certificate_bundle_sha256": "8eb7306b382178e3d9109e01e3b18a56eb7241f7bda6c4d65d63af9588528a81",
+      "exact_blocks": 40,
+      "max_risk": "500/57",
+      "max_risk_float": 8.771929824561404,
+      "mean_risk": "576274705864431757498382569/215986942745817192386236800",
+      "mean_risk_float": 2.668099740374662,
+      "mean_states": "19/5",
+      "mean_states_float": 3.8,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        1,
+        2,
+        1
+      ],
+      "certificate_bundle_sha256": "51e500a8f7bd106395178c5ddcbab5905fecd544031c77f166b1ce3b19a62fd3",
+      "exact_blocks": 40,
+      "max_risk": "59/8",
+      "max_risk_float": 7.375,
+      "mean_risk": "435898343817307751714769439/166594380236047300576271232",
+      "mean_risk_float": 2.616524898377029,
+      "mean_states": "71/20",
+      "mean_states_float": 3.55,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        2,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "a61ce34678905fd6a88f65a6665c96e9551ff6e58de352a554d7480e959ebd89",
+      "exact_blocks": 40,
+      "max_risk": "85/11",
+      "max_risk_float": 7.7272727272727275,
+      "mean_risk": "1874184564370744623047/708819797723043726720",
+      "mean_risk_float": 2.6440917288021946,
+      "mean_states": "141/40",
+      "mean_states_float": 3.525,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        2
+      ],
+      "certificate_bundle_sha256": "bdbf155d7c5473365168313f3074090476456c375058f31209c739a5e78d2734",
+      "exact_blocks": 40,
+      "max_risk": "767/112",
+      "max_risk_float": 6.848214285714286,
+      "mean_risk": "2398459200409870350130468841/917021684388136386401596800",
+      "mean_risk_float": 2.6154879881713944,
+      "mean_states": "153/40",
+      "mean_states_float": 3.825,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "9529f7d6b13e4e98b87519d8d60dbd3e33ac7e258f259ea0b7fea57ba4ac2359",
+      "exact_blocks": 40,
+      "max_risk": "153/19",
+      "max_risk_float": 8.052631578947368,
+      "mean_risk": "272123573683682133247/87713486674757919360",
+      "mean_risk_float": 3.1024142808587443,
+      "mean_states": "14/5",
+      "mean_states_float": 2.8,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        2
+      ],
+      "certificate_bundle_sha256": "08dd1a3fb82eb7f5c3aa95847727c811b19f02c26ba291fa1dd26a16f47492d7",
+      "exact_blocks": 40,
+      "max_risk": "767/112",
+      "max_risk_float": 6.848214285714286,
+      "mean_risk": "15584858558671279931/6699624321808978560",
+      "mean_risk_float": 2.3262287271748368,
+      "mean_states": "39/8",
+      "mean_states_float": 4.875,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        1,
+        1,
+        2
+      ],
+      "certificate_bundle_sha256": "dd0f16f6c89af6fb834b7664e25d37a6ece9358119e29c93c46af8e57f726003",
+      "exact_blocks": 40,
+      "max_risk": "3000/361",
+      "max_risk_float": 8.310249307479225,
+      "mean_risk": "7655626173368075905853/2848553313978122150400",
+      "mean_risk_float": 2.6875488465675508,
+      "mean_states": "77/20",
+      "mean_states_float": 3.85,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "certificate_bundle_sha256": "da9145e20869b22f2b23c30661db0a9e33c8b35651c0997ed4711826210892c2",
+      "exact_blocks": 40,
+      "max_risk": "59/8",
+      "max_risk_float": 7.375,
+      "mean_risk": "757426644857571352268679121867/297238821670364739212069568000",
+      "mean_risk_float": 2.5482090145598506,
+      "mean_states": "29/8",
+      "mean_states_float": 3.625,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        2,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "25e60e63a4f611d9e9276aba2fe5ec0c529698d54136a1d9b2ab41950ab74718",
+      "exact_blocks": 40,
+      "max_risk": "7",
+      "max_risk_float": 7.0,
+      "mean_risk": "74347253634859688118599/28759330553314244083200",
+      "mean_risk_float": 2.5851524428579533,
+      "mean_states": "141/40",
+      "mean_states_float": 3.525,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "7a18bbe65c74660823dbea39de261f4ed792998507eab264957fd70fd6b08b4c",
+      "exact_blocks": 40,
+      "max_risk": "391/53",
+      "max_risk_float": 7.377358490566038,
+      "mean_risk": "417075705916201934884427/133514976532779595353600",
+      "mean_risk_float": 3.1238121501208864,
+      "mean_states": "57/20",
+      "mean_states_float": 2.85,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        2,
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "99e5fbce94f19bc38afb79584fa17d73a7b4009f2fc010f58387b89e2a0c2eaf",
+      "exact_blocks": 40,
+      "max_risk": "3000/361",
+      "max_risk_float": 8.310249307479225,
+      "mean_risk": "15406581319928572515569/5475637335448561881600",
+      "mean_risk_float": 2.8136599223232652,
+      "mean_states": "139/40",
+      "mean_states_float": 3.475,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        1,
+        2,
+        2,
+        1,
+        2,
+        0,
+        0
+      ],
+      "certificate_bundle_sha256": "a72ff9bf7681d0b7300f9ef1bf6b4cd6960fbcf79c2897104437731f77e69b3d",
+      "exact_blocks": 40,
+      "max_risk": "51/8",
+      "max_risk_float": 6.375,
+      "mean_risk": "19576958122199296001593/7993074314749216492800",
+      "mean_risk_float": 2.4492400985281626,
+      "mean_states": "179/40",
+      "mean_states_float": 4.475,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        2,
+        0,
+        2,
+        2,
+        1,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "71fbdc13f6219c9bc3e8b9269db629139b79494f79ce154758e31cfe7bb10680",
+      "exact_blocks": 40,
+      "max_risk": "8125/1673",
+      "max_risk_float": 4.856545128511656,
+      "mean_risk": "1026160734475501036916717/429229362134850754276800",
+      "mean_risk_float": 2.3907048888074733,
+      "mean_states": "19/4",
+      "mean_states_float": 4.75,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        2,
+        1,
+        1,
+        0,
+        1,
+        1,
+        2
+      ],
+      "certificate_bundle_sha256": "0a2e90ad40eccf45ff93b61533a15854dee358bd37f5cda05114dad5af823a3e",
+      "exact_blocks": 40,
+      "max_risk": "435/59",
+      "max_risk_float": 7.372881355932203,
+      "mean_risk": "103727895513427535863/38804101763614387200",
+      "mean_risk_float": 2.673116778873375,
+      "mean_states": "163/40",
+      "mean_states_float": 4.075,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        2,
+        1,
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "certificate_bundle_sha256": "542b97d5b00fa49b4b7f577e1aa753a4fefc1836e85f4be2130bd619926160ea",
+      "exact_blocks": 40,
+      "max_risk": "22820/4063",
+      "max_risk_float": 5.616539502830421,
+      "mean_risk": "59401015469335137754687/23324532626425041019008",
+      "mean_risk_float": 2.546718359622692,
+      "mean_states": "149/40",
+      "mean_states_float": 3.725,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        2,
+        1,
+        1,
+        0,
+        2,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "63aa8488bfdd8bba2ab3673e975f08d300a73180d1035e74284220cb239e6535",
+      "exact_blocks": 40,
+      "max_risk": "55420/11233",
+      "max_risk_float": 4.933677557197543,
+      "mean_risk": "7117735253881305097367/2937364650890330661000",
+      "mean_risk_float": 2.4231704605432225,
+      "mean_states": "15/4",
+      "mean_states_float": 3.75,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        2
+      ],
+      "certificate_bundle_sha256": "d990822b302b42782b308b7362f33df42a558fea1642ed2a899e6cedd94c45ef",
+      "exact_blocks": 40,
+      "max_risk": "435/59",
+      "max_risk_float": 7.372881355932203,
+      "mean_risk": "87225675957833353/33403817873986560",
+      "mean_risk_float": 2.611248698783049,
+      "mean_states": "41/10",
+      "mean_states_float": 4.1,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "43bd3684bcae1386e6a7895dbbeced1e94f00ef2b3e462514205b04bc038ebab",
+      "exact_blocks": 40,
+      "max_risk": "90/11",
+      "max_risk_float": 8.181818181818182,
+      "mean_risk": "7905548149319/2591532543600",
+      "mean_risk_float": 3.0505301462805834,
+      "mean_states": "61/20",
+      "mean_states_float": 3.05,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        2,
+        1,
+        1,
+        1,
+        2,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "03e61844acb935670899a2120102aa7e00676accf7876ab16615693595a09d69",
+      "exact_blocks": 40,
+      "max_risk": "55420/11233",
+      "max_risk_float": 4.933677557197543,
+      "mean_risk": "14223569420491595949859/5874729301780661322000",
+      "mean_risk_float": 2.421144650219093,
+      "mean_states": "151/40",
+      "mean_states_float": 3.775,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        2,
+        1,
+        1,
+        2,
+        0,
+        0,
+        2
+      ],
+      "certificate_bundle_sha256": "07f2425ed5e230b9d0742026109ecf9f43fbeccc65ec34cbd722f40cfb391f53",
+      "exact_blocks": 40,
+      "max_risk": "217/44",
+      "max_risk_float": 4.931818181818182,
+      "mean_risk": "2272498180014377346469/973569959560307450880",
+      "mean_risk_float": 2.3341909409784005,
+      "mean_states": "203/40",
+      "mean_states_float": 5.075,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        2,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "7f32816fd4c0ac4f05b440b483ef5dc4db574b7e1d7d076f31cacf81b9d2c3a4",
+      "exact_blocks": 40,
+      "max_risk": "36/5",
+      "max_risk_float": 7.2,
+      "mean_risk": "781902632186291643647/291269113385896245600",
+      "mean_risk_float": 2.6844680615014798,
+      "mean_states": "39/10",
+      "mean_states_float": 3.9,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        2,
+        1,
+        1,
+        2,
+        0,
+        2,
+        0
+      ],
+      "certificate_bundle_sha256": "d47df0191fa097702ec114da7dadc8c5e0f35f06254ff7c9bc0c10a81a391f9b",
+      "exact_blocks": 40,
+      "max_risk": "345/76",
+      "max_risk_float": 4.5394736842105265,
+      "mean_risk": "70218504348059746941/31137973234763824000",
+      "mean_risk_float": 2.255076263912536,
+      "mean_states": "199/40",
+      "mean_states_float": 4.975,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        2,
+        1,
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "db6496ac028c4af70f9c384a26cb64a9829f2b5c09e2e4b05198359bb6572d04",
+      "exact_blocks": 40,
+      "max_risk": "1000/171",
+      "max_risk_float": 5.847953216374269,
+      "mean_risk": "154926355803083429909/57920828367747945600",
+      "mean_risk_float": 2.67479523634284,
+      "mean_states": "29/8",
+      "mean_states_float": 3.625,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        2,
+        1,
+        2,
+        0,
+        2,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "a1299777b6d208f135e804d8cd258935ae27942217ebd05703e0248f914ddff8",
+      "exact_blocks": 40,
+      "max_risk": "575/132",
+      "max_risk_float": 4.356060606060606,
+      "mean_risk": "159435617996401111314421/70056945464566662201600",
+      "mean_risk_float": 2.275800307009393,
+      "mean_states": "183/40",
+      "mean_states_float": 4.575,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        2,
+        1,
+        2,
+        1,
+        1,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "16e60b844b05c57f03bfdb93c973c69922da9507bd7054dce1dd3d8f1864e9f8",
+      "exact_blocks": 40,
+      "max_risk": "72500/14101",
+      "max_risk_float": 5.141479327707255,
+      "mean_risk": "12640876206913179739/4826735697312328800",
+      "mean_risk_float": 2.6189286092362587,
+      "mean_states": "147/40",
+      "mean_states_float": 3.675,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        2,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "certificate_bundle_sha256": "b522399d10e03f66d7a0788b4e7f26def14ef95c047510906e2f95e572aece9a",
+      "exact_blocks": 40,
+      "max_risk": "1000/171",
+      "max_risk_float": 5.847953216374269,
+      "mean_risk": "190725048442383999336643/76924438852557487758336",
+      "mean_risk_float": 2.4793817320910234,
+      "mean_states": "99/20",
+      "mean_states_float": 4.95,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        2,
+        2,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "6a133592193605338137d0cfa20e7eb5114fc097de211d80eb6fc1bf730daccb",
+      "exact_blocks": 40,
+      "max_risk": "144/23",
+      "max_risk_float": 6.260869565217392,
+      "mean_risk": "71329819096695925069/25065389837192664960",
+      "mean_risk_float": 2.845749440164498,
+      "mean_states": "19/5",
+      "mean_states_float": 3.8,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        2,
+        2,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "7bff36c829f7e7a541c9f6863ded61a6d9f39dce00b6794a9ac780db6de93511",
+      "exact_blocks": 40,
+      "max_risk": "144/23",
+      "max_risk_float": 6.260869565217392,
+      "mean_risk": "69736556150925642997/25065389837192664960",
+      "mean_risk_float": 2.7821851805970623,
+      "mean_states": "19/5",
+      "mean_states_float": 3.8,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        0,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "certificate_bundle_sha256": "75605042922b45f607fdf4e4ca54aaf945d4b113ed0128b9f9dfce67dd610427",
+      "exact_blocks": 40,
+      "max_risk": "8125/1673",
+      "max_risk_float": 4.856545128511656,
+      "mean_risk": "911656007884553248981/394144173526870166400",
+      "mean_risk_float": 2.3130013561456404,
+      "mean_states": "241/40",
+      "mean_states_float": 6.025,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        0,
+        1,
+        2,
+        1,
+        1,
+        0,
+        2
+      ],
+      "certificate_bundle_sha256": "211f6604ade58589de2fd3b0e70c9e0583aeed569062bc6cfb8ab4fc9ac6bd04",
+      "exact_blocks": 40,
+      "max_risk": "767/112",
+      "max_risk_float": 6.848214285714286,
+      "mean_risk": "156344693464921162220502607/59769811803400216168210560",
+      "mean_risk_float": 2.6157802534025536,
+      "mean_states": "149/40",
+      "mean_states_float": 3.725,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        0,
+        1,
+        2,
+        1,
+        1,
+        2,
+        0
+      ],
+      "certificate_bundle_sha256": "cd3bd7a8ea7bfbb790c7f6970f66ad64eb53b4a8eccd720af93ff7cb21a82c79",
+      "exact_blocks": 40,
+      "max_risk": "59/8",
+      "max_risk_float": 7.375,
+      "mean_risk": "27339074664566617251114213077/10492979919637222657184715180",
+      "mean_risk_float": 2.605463354923853,
+      "mean_states": "18/5",
+      "mean_states_float": 3.6,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        0,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0
+      ],
+      "certificate_bundle_sha256": "5bc554a8dd441537e01d5e97b23bb10d49723ecfa33d77ac7df5d0f7db9dd05f",
+      "exact_blocks": 40,
+      "max_risk": "391/53",
+      "max_risk_float": 7.377358490566038,
+      "mean_risk": "320795207707738230767/116740953807521451408",
+      "mean_risk_float": 2.747923477108595,
+      "mean_states": "151/40",
+      "mean_states_float": 3.775,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        0,
+        2,
+        0,
+        0,
+        2,
+        2,
+        1
+      ],
+      "certificate_bundle_sha256": "4fe8115d380e3ea264d17f4062d6a309a155302820e95de5cba675ca29031909",
+      "exact_blocks": 40,
+      "max_risk": "59/12",
+      "max_risk_float": 4.916666666666667,
+      "mean_risk": "7179608522514673649/3101003919832896000",
+      "mean_risk_float": 2.3152529658529297,
+      "mean_states": "22/5",
+      "mean_states_float": 4.4,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        0,
+        2,
+        0,
+        1,
+        2,
+        2,
+        0
+      ],
+      "certificate_bundle_sha256": "f006af1db5b3b7c92b794a7f99abd56aba69095e6b68fc47ec28f68cdfd8ab60",
+      "exact_blocks": 40,
+      "max_risk": "59/12",
+      "max_risk_float": 4.916666666666667,
+      "mean_risk": "22408710972157265141/9667835750067264000",
+      "mean_risk_float": 2.3178621928906225,
+      "mean_states": "23/5",
+      "mean_states_float": 4.6,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        2,
+        2
+      ],
+      "certificate_bundle_sha256": "38e26e0c30aea8021e97ffb0e5199caeb51fc702091c4819a6e6a208c4f473af",
+      "exact_blocks": 40,
+      "max_risk": "767/112",
+      "max_risk_float": 6.848214285714286,
+      "mean_risk": "19373377553426218379621/8485990305600670770600",
+      "mean_risk_float": 2.282983700869889,
+      "mean_states": "51/10",
+      "mean_states_float": 5.1,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        0,
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      "certificate_bundle_sha256": "d3122c5957212a78304da9f9d6a4e433f5fbef5cbd5641a25bd778c66a078fef",
+      "exact_blocks": 40,
+      "max_risk": "767/112",
+      "max_risk_float": 6.848214285714286,
+      "mean_risk": "1041504733486156771/414322601406505344",
+      "mean_risk_float": 2.513753123654248,
+      "mean_states": "33/8",
+      "mean_states_float": 4.125,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "certificate_bundle_sha256": "eeea1405768fa217af3c631192c1951c06ffade07233e96b5820077599aad046",
+      "exact_blocks": 40,
+      "max_risk": "11701/1479",
+      "max_risk_float": 7.911426639621366,
+      "mean_risk": "64259905158199240994639/22252496088796599225600",
+      "mean_risk_float": 2.887761665108302,
+      "mean_states": "129/40",
+      "mean_states_float": 3.225,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        1,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "10d5238843f973ee21fe8f5a09c78b846578c7b0f6635e611f9eecad8c0946ed",
+      "exact_blocks": 40,
+      "max_risk": "8",
+      "max_risk_float": 8.0,
+      "mean_risk": "943143183092794133/311239015822162560",
+      "mean_risk_float": 3.0302858419000156,
+      "mean_states": "121/40",
+      "mean_states_float": 3.025,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        2
+      ],
+      "certificate_bundle_sha256": "ee69e0562547a1a60f6557fa729633bb41aafeb007de145f80f1fbd14f167c9b",
+      "exact_blocks": 40,
+      "max_risk": "500/57",
+      "max_risk_float": 8.771929824561404,
+      "mean_risk": "81945080541622086461/27850433152436294400",
+      "mean_risk_float": 2.942326968241559,
+      "mean_states": "25/8",
+      "mean_states_float": 3.125,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "certificate_bundle_sha256": "7a7107f02769ddfad4930459bdf9009fb529f510faa38048257a58ab6fb2c4e9",
+      "exact_blocks": 40,
+      "max_risk": "305773/39984",
+      "max_risk_float": 7.647383953581433,
+      "mean_risk": "3391540492878150778813/1194982746880052312000",
+      "mean_risk_float": 2.838150175584569,
+      "mean_states": "113/40",
+      "mean_states_float": 2.825,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        2,
+        0,
+        2
+      ],
+      "certificate_bundle_sha256": "c751d78d2659101dfd9ed78c662aed88de1cff7994aa82d12137af8f7d0f08a5",
+      "exact_blocks": 40,
+      "max_risk": "217/44",
+      "max_risk_float": 4.931818181818182,
+      "mean_risk": "2694303526650874607896663/1097751641638904815763200",
+      "mean_risk_float": 2.4543835093959627,
+      "mean_states": "15/4",
+      "mean_states_float": 3.75,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        2,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "60fb20967fe3fb0e5cb28adbab3bb13a284e8c5036ea2543503da580b7932207",
+      "exact_blocks": 40,
+      "max_risk": "238/29",
+      "max_risk_float": 8.206896551724139,
+      "mean_risk": "36387877638822923901/13126292550426735680",
+      "mean_risk_float": 2.7721367247479147,
+      "mean_states": "11/4",
+      "mean_states_float": 2.75,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        2
+      ],
+      "certificate_bundle_sha256": "91a8f1bdd068fec2e785ca5d0fb569e141296d11441fca7b638565f1e6a03515",
+      "exact_blocks": 40,
+      "max_risk": "11701/1479",
+      "max_risk_float": 7.911426639621366,
+      "mean_risk": "1333274120412069442787/461422995821200385280",
+      "mean_risk_float": 2.889483472836512,
+      "mean_states": "31/10",
+      "mean_states_float": 3.1,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "8e314eda462764efa268c60c27c58c5ae1e228e8e71c1d561b810cd243faa2cf",
+      "exact_blocks": 40,
+      "max_risk": "9",
+      "max_risk_float": 9.0,
+      "mean_risk": "380728466645001/109259940222400",
+      "mean_risk_float": 3.48461170553474,
+      "mean_states": "11/5",
+      "mean_states_float": 2.2,
+      "methods": [
+        "certificate_guided",
+        "coverage_weighted_target_blind",
+        "random_seeded",
+        "uniform"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "25ff0b3a8240adacda53fc07b1cc516b302f634ecb1efabfced22477ddb4ebb0",
+      "exact_blocks": 40,
+      "max_risk": "238/29",
+      "max_risk_float": 8.206896551724139,
+      "mean_risk": "4981231741549318553/1817486660828317248",
+      "mean_risk_float": 2.7407253373068103,
+      "mean_states": "109/40",
+      "mean_states_float": 2.725,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "b0ab294e47c37aa96df95bec28225ca2a227bed9b460c7da9e512a5c412f1f79",
+      "exact_blocks": 40,
+      "max_risk": "8",
+      "max_risk_float": 8.0,
+      "mean_risk": "4375267574397755831/1438428965015940480",
+      "mean_risk_float": 3.041698742731637,
+      "mean_states": "29/10",
+      "mean_states_float": 2.9,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        1,
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      "certificate_bundle_sha256": "e81796e2d16ceecbebf46f6092a7b51116b56db70c68e46da06f420ac80454c7",
+      "exact_blocks": 40,
+      "max_risk": "500/57",
+      "max_risk_float": 8.771929824561404,
+      "mean_risk": "226061144931093387583627/84779874898440022933632",
+      "mean_risk_float": 2.666448201320158,
+      "mean_states": "149/40",
+      "mean_states_float": 3.725,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "53874c7cbe292268d08cf0905f2e3b73f712ba45a3ab3b997bd34d7c6483581b",
+      "exact_blocks": 40,
+      "max_risk": "500/57",
+      "max_risk_float": 8.771929824561404,
+      "mean_risk": "76547945713132027247/24261177165358573440",
+      "mean_risk_float": 3.1551620595900576,
+      "mean_states": "109/40",
+      "mean_states_float": 2.725,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "b6a521715d9f4c1e14fc6ae19715fda796cedf840d871a12317189f5baff0963",
+      "exact_blocks": 40,
+      "max_risk": "153/19",
+      "max_risk_float": 8.052631578947368,
+      "mean_risk": "6951975861200052862831/2238318234033637275520",
+      "mean_risk_float": 3.1058925203285366,
+      "mean_states": "109/40",
+      "mean_states_float": 2.725,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        2,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      "certificate_bundle_sha256": "fa8d7514c677c1a79d88033958c55b37ffa862acaacd815506f5344bfa6f8965",
+      "exact_blocks": 40,
+      "max_risk": "767/112",
+      "max_risk_float": 6.848214285714286,
+      "mean_risk": "33681929093415728026927/14358307112159272970400",
+      "mean_risk_float": 2.34581478375625,
+      "mean_states": "97/20",
+      "mean_states_float": 4.85,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        2,
+        0,
+        2,
+        1,
+        1,
+        0
+      ],
+      "certificate_bundle_sha256": "3f7efa2d9753ab8a888245875c3b4822f941958b5501488e18f831f30c929890",
+      "exact_blocks": 40,
+      "max_risk": "59/8",
+      "max_risk_float": 7.375,
+      "mean_risk": "3224980603771548799169/1158317212409487567360",
+      "mean_risk_float": 2.7841946655209124,
+      "mean_states": "31/8",
+      "mean_states_float": 3.875,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        2,
+        0,
+        2,
+        2,
+        0,
+        0
+      ],
+      "certificate_bundle_sha256": "fb0a82d17df4377a680e0a79b650bdcbeed69edaf89e60c52698e2e52423506d",
+      "exact_blocks": 40,
+      "max_risk": "119/22",
+      "max_risk_float": 5.409090909090909,
+      "mean_risk": "216573091542984519407/89978322492486489600",
+      "mean_risk_float": 2.40694742404282,
+      "mean_states": "93/20",
+      "mean_states_float": 4.65,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "certificate_bundle_sha256": "4eab31fd677250936077e3e161541c75e0bf1914614af25faea5c40bc2df4a9c",
+      "exact_blocks": 40,
+      "max_risk": "3000/361",
+      "max_risk_float": 8.310249307479225,
+      "mean_risk": "1002660428594949762143/373338909235129219200",
+      "mean_risk_float": 2.685657465087501,
+      "mean_states": "15/4",
+      "mean_states_float": 3.75,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        2,
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "certificate_bundle_sha256": "4699f4a0923a3164de6252be9ab48cb419a006ff6c38687d328d3b0a13ac9ee1",
+      "exact_blocks": 40,
+      "max_risk": "3000/361",
+      "max_risk_float": 8.310249307479225,
+      "mean_risk": "44113399960560122228551/16426912006345685644800",
+      "mean_risk_float": 2.685434727081949,
+      "mean_states": "37/10",
+      "mean_states_float": 3.7,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        2,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "7109bea1138734a3ae60ffaa2af034e043e4e8d0bea77d268cb4c6bf96e0ad16",
+      "exact_blocks": 40,
+      "max_risk": "3000/361",
+      "max_risk_float": 8.310249307479225,
+      "mean_risk": "278435441878815560128261/87475329452510769369600",
+      "mean_risk_float": 3.1830167845206527,
+      "mean_states": "11/4",
+      "mean_states_float": 2.75,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        2,
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "f3bfa9e73ce550e6c0596eb16e28477589e184019751f7c6cef0e47b80d84a30",
+      "exact_blocks": 40,
+      "max_risk": "7",
+      "max_risk_float": 7.0,
+      "mean_risk": "1707103979973485774087557/661464602726227613913600",
+      "mean_risk_float": 2.5807941542716777,
+      "mean_states": "67/20",
+      "mean_states_float": 3.35,
+      "methods": [
+        "certificate_guided",
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "f81a0fdd7f2b1b467217329ea8337f5a5e1015cf721d343643a1c0ead0e4ca3a",
+      "exact_blocks": 40,
+      "max_risk": "391/53",
+      "max_risk_float": 7.377358490566038,
+      "mean_risk": "416874448376933477572787/133514976532779595353600",
+      "mean_risk_float": 3.122304772113603,
+      "mean_states": "27/10",
+      "mean_states_float": 2.7,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "certificate_bundle_sha256": "8b790d1014b9965716984bd95b901aa53d566f560a9a43cf60bda6fda4537dd6",
+      "exact_blocks": 40,
+      "max_risk": "59/8",
+      "max_risk_float": 7.375,
+      "mean_risk": "4033866799555086851611/1447896515511859459200",
+      "mean_risk_float": 2.7860187218760153,
+      "mean_states": "151/40",
+      "mean_states_float": 3.775,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "c42cffbe4293f94e17def777961860a8930293f4e700435ad266401d953a9c53",
+      "exact_blocks": 40,
+      "max_risk": "3000/361",
+      "max_risk_float": 8.310249307479225,
+      "mean_risk": "5132458587413572182043/1825212445149520627200",
+      "mean_risk_float": 2.8119787376275114,
+      "mean_states": "27/8",
+      "mean_states_float": 3.375,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "03d41e85353c3ce8adeb02fe196bce5ccb9c529df61e309eaf6317b02a9bfdd2",
+      "exact_blocks": 40,
+      "max_risk": "59/8",
+      "max_risk_float": 7.375,
+      "mean_risk": "49545138660148211503/18011964919238690400",
+      "mean_risk_float": 2.7506792780408285,
+      "mean_states": "27/8",
+      "mean_states_float": 3.375,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        2,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      "certificate_bundle_sha256": "808c103d54382609bd188ccc1a74435a894814f2900da7bea655a6ba3e0d1077",
+      "exact_blocks": 40,
+      "max_risk": "3335/708",
+      "max_risk_float": 4.71045197740113,
+      "mean_risk": "939855484560986020556078993/410841051786259465510339200",
+      "mean_risk_float": 2.28763771408595,
+      "mean_states": "24/5",
+      "mean_states_float": 4.8,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        2,
+        1,
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "1be2ab94260370cd9be89187e75a23bda27eb9bc9985c5c2b5c483f44df85fca",
+      "exact_blocks": 40,
+      "max_risk": "55420/11233",
+      "max_risk_float": 4.933677557197543,
+      "mean_risk": "2612425680488386292758831/1080950191527641683248000",
+      "mean_risk_float": 2.4167863616328176,
+      "mean_states": "151/40",
+      "mean_states_float": 3.775,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        2,
+        1,
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "a909bcb40de4c62adbfa621254abd008fdb1a062989ee326f930257c514b8f35",
+      "exact_blocks": 40,
+      "max_risk": "36/5",
+      "max_risk_float": 7.2,
+      "mean_risk": "781234095576825699337/291269113385896245600",
+      "mean_risk_float": 2.6821728074606566,
+      "mean_states": "39/10",
+      "mean_states_float": 3.9,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        2,
+        1,
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "certificate_bundle_sha256": "93c912aaa7f1337fe5762f6365977cce98b5b785e631cee85120d02b4d32e3e0",
+      "exact_blocks": 40,
+      "max_risk": "435/59",
+      "max_risk_float": 7.372881355932203,
+      "mean_risk": "12646967651567420251/4732207532148096000",
+      "mean_risk_float": 2.6725302230831303,
+      "mean_states": "159/40",
+      "mean_states_float": 3.975,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        2,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "87e215cf6ed22b830bd1f163a26def30f760151bb9bd53a17b60156d078fff0e",
+      "exact_blocks": 40,
+      "max_risk": "90/11",
+      "max_risk_float": 8.181818181818182,
+      "mean_risk": "4444417695768593/1427934431523600",
+      "mean_risk_float": 3.112480235543041,
+      "mean_states": "59/20",
+      "mean_states_float": 2.95,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "4af6950cdb906f5ba4d3d15b792522f05cbc1f5349b54f14c74d3506f4059b50",
+      "exact_blocks": 40,
+      "max_risk": "90/11",
+      "max_risk_float": 8.181818181818182,
+      "mean_risk": "300942919743997/98478236656800",
+      "mean_risk_float": 3.0559332697313955,
+      "mean_states": "59/20",
+      "mean_states_float": 2.95,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        2,
+        1,
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "c5ea191cc5a847327e15b92e239cbb3eebc378214a63efa91e627c5722b54460",
+      "exact_blocks": 40,
+      "max_risk": "1000/171",
+      "max_risk_float": 5.847953216374269,
+      "mean_risk": "232968334952470963361/86881242551621918400",
+      "mean_risk_float": 2.681457218041616,
+      "mean_states": "71/20",
+      "mean_states_float": 3.55,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        2
+      ],
+      "certificate_bundle_sha256": "58f2e86b5f4337682a1a7544287503675832fab851fcb1dad3428dd20391f3ff",
+      "exact_blocks": 40,
+      "max_risk": "22820/4063",
+      "max_risk_float": 5.616539502830421,
+      "mean_risk": "1365199539503434379317319/565620873915863880576000",
+      "mean_risk_float": 2.4136300523210674,
+      "mean_states": "99/20",
+      "mean_states_float": 4.95,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "0e901097ec00e08b8089b80216622a8ba4fb62e3886af6f0a6e7973d5ba3b172",
+      "exact_blocks": 40,
+      "max_risk": "144/23",
+      "max_risk_float": 6.260869565217392,
+      "mean_risk": "1208995734129174179/435163018006817100",
+      "mean_risk_float": 2.77825937430702,
+      "mean_states": "77/20",
+      "mean_states_float": 3.85,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        2,
+        2,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "a1d75398e97fcb80cc47677b82257285ac5db2f7472593f826c6d358e57c155d",
+      "exact_blocks": 40,
+      "max_risk": "144/23",
+      "max_risk_float": 6.260869565217392,
+      "mean_risk": "14258407215862271723/5013077967438532992",
+      "mean_risk_float": 2.844242062157215,
+      "mean_states": "147/40",
+      "mean_states_float": 3.675,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      "certificate_bundle_sha256": "aa401493007f15e13d6860cbcdc473210086b16d91c398b80c2f0d2af76f90c2",
+      "exact_blocks": 40,
+      "max_risk": "1000/171",
+      "max_risk_float": 5.847953216374269,
+      "mean_risk": "374686499285101013/149501104638745860",
+      "mean_risk_float": 2.5062456908963493,
+      "mean_states": "183/40",
+      "mean_states_float": 4.575,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "certificate_bundle_sha256": "b3f40d649e923f4d52a867fa8ff4afd968aa6f37304d5c5058bf125895facfab",
+      "exact_blocks": 40,
+      "max_risk": "120/23",
+      "max_risk_float": 5.217391304347826,
+      "mean_risk": "67426087839550478014489809/27797322118540217345502400",
+      "mean_risk_float": 2.4256324962532534,
+      "mean_states": "101/20",
+      "mean_states_float": 5.05,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        0,
+        1,
+        1,
+        1,
+        2,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "4aa917a0943934bcf8945747845869a53bad49de51a6fcb036c01b5f27866d0f",
+      "exact_blocks": 40,
+      "max_risk": "217/44",
+      "max_risk_float": 4.931818181818182,
+      "mean_risk": "10970232318708786349/4393595586416836800",
+      "mean_risk_float": 2.4968689318207082,
+      "mean_states": "163/40",
+      "mean_states_float": 4.075,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0,
+        2
+      ],
+      "certificate_bundle_sha256": "a11bdcbbb0e70450031adbbe1ef6b55245ecb3ab92ee783b5f70b99828a75f77",
+      "exact_blocks": 40,
+      "max_risk": "124/23",
+      "max_risk_float": 5.391304347826087,
+      "mean_risk": "1209006071406938439449519/508892398039033450041600",
+      "mean_risk_float": 2.3757597403021227,
+      "mean_states": "107/20",
+      "mean_states_float": 5.35,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        0,
+        1,
+        2,
+        1,
+        2,
+        0,
+        0
+      ],
+      "certificate_bundle_sha256": "f23217101a7c6268fc07980f26cf969d1a5e70eb147e1beff73c3663e019fcec",
+      "exact_blocks": 40,
+      "max_risk": "1495/336",
+      "max_risk_float": 4.449404761904762,
+      "mean_risk": "11418713112578245356864463/4789476123135339463027200",
+      "mean_risk_float": 2.384125699556302,
+      "mean_states": "201/40",
+      "mean_states_float": 5.025,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        0
+      ],
+      "certificate_bundle_sha256": "fcad4e9ee5e8ba648dcf4226df004983d8f9c796bac70c88835d9dd811914ea9",
+      "exact_blocks": 40,
+      "max_risk": "767/172",
+      "max_risk_float": 4.459302325581396,
+      "mean_risk": "526846846767436153813501402261/236569584122030575224916598400",
+      "mean_risk_float": 2.227026981184829,
+      "mean_states": "117/20",
+      "mean_states_float": 5.85,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2
+      ],
+      "certificate_bundle_sha256": "c41f8827215d7b822539640fee2b5b02b6975783e1b5a145c1f53dde737967e5",
+      "exact_blocks": 40,
+      "max_risk": "11701/1734",
+      "max_risk_float": 6.7479815455594006,
+      "mean_risk": "1795937360495619851957/737418732136262668800",
+      "mean_risk_float": 2.435437672288152,
+      "mean_states": "213/40",
+      "mean_states_float": 5.325,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "certificate_bundle_sha256": "3ca0314cbf6029d1d63fcc1edb6a95c6676df9e603a2ce6db2e8b6b942d55ba9",
+      "exact_blocks": 40,
+      "max_risk": "899/118",
+      "max_risk_float": 7.61864406779661,
+      "mean_risk": "189071619911683936565659/69463622021034857616000",
+      "mean_risk_float": 2.721879660326805,
+      "mean_states": "171/40",
+      "mean_states_float": 4.275,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "1ca427ed8fdce92a8cc6681900ef7886203904d3e392fd3e4c75f1c778f01912",
+      "exact_blocks": 40,
+      "max_risk": "8",
+      "max_risk_float": 8.0,
+      "mean_risk": "242247095300973372109/74976423383788617600",
+      "mean_risk_float": 3.2309769440582836,
+      "mean_states": "129/40",
+      "mean_states_float": 3.225,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "800666d6ba4fd89ef1808eaf580cc44ddf411c65b4d51242e452b5f87f90c889",
+      "exact_blocks": 40,
+      "max_risk": "8",
+      "max_risk_float": 8.0,
+      "mean_risk": "368331755161959948509/115434219444367824000",
+      "mean_risk_float": 3.1908367980906487,
+      "mean_states": "129/40",
+      "mean_states_float": 3.225,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "certificate_bundle_sha256": "04d0d4a926b48727c51304671ada58aba8dce0ed9a689dd4e7e94eaecb18ed5c",
+      "exact_blocks": 40,
+      "max_risk": "8",
+      "max_risk_float": 8.0,
+      "mean_risk": "33451700634642701219/10494019949487984000",
+      "mean_risk_float": 3.1876917325924135,
+      "mean_states": "27/8",
+      "mean_states_float": 3.375,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        1,
+        1,
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "certificate_bundle_sha256": "4efafd5a30b63da9f86f4c061207d5b5f8160d142e585777d2bb82f9f7df5da9",
+      "exact_blocks": 40,
+      "max_risk": "1495/336",
+      "max_risk_float": 4.449404761904762,
+      "mean_risk": "16105406947310281451993971/6707994078324343808203200",
+      "mean_risk_float": 2.4009274246904835,
+      "mean_states": "99/20",
+      "mean_states_float": 4.95,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "certificate_bundle_sha256": "676d0ec34db7a37255271750b88c31d175ec682f5b52a18ee146e29b5bdd69c9",
+      "exact_blocks": 40,
+      "max_risk": "122087/21032",
+      "max_risk_float": 5.804821224800304,
+      "mean_risk": "581441545577553493608712289/208492946833766055478617600",
+      "mean_risk_float": 2.7887828073203065,
+      "mean_states": "161/40",
+      "mean_states_float": 4.025,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "certificate_bundle_sha256": "623c484ad399619e8c0100553bbb465272cc40bf9e6b51f5fb5d007838440b57",
+      "exact_blocks": 40,
+      "max_risk": "34/7",
+      "max_risk_float": 4.857142857142857,
+      "mean_risk": "2872732957125435714311/1130116637751775128000",
+      "mean_risk_float": 2.5419791737960575,
+      "mean_states": "103/20",
+      "mean_states_float": 5.15,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      "certificate_bundle_sha256": "702bd396e9d03ab52fcc547f3c421f4b260379e71dd2b73d5297f72397ae0f21",
+      "exact_blocks": 40,
+      "max_risk": "217/34",
+      "max_risk_float": 6.382352941176471,
+      "mean_risk": "4238249045834107131909647/1703991394577403327396000",
+      "mean_risk_float": 2.48724791646334,
+      "mean_states": "51/10",
+      "mean_states_float": 5.1,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        1,
+        2,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "41ed168225e5341bf0af5dff4c01482ddb80e3c112f3428d1ffff348fd88235f",
+      "exact_blocks": 40,
+      "max_risk": "217/34",
+      "max_risk_float": 6.382352941176471,
+      "mean_risk": "239151778532171878837/83451169046011536000",
+      "mean_risk_float": 2.865769063106994,
+      "mean_states": "4",
+      "mean_states_float": 4.0,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        1,
+        2,
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      "certificate_bundle_sha256": "8c10871abb4e3a9888c6280b65ddd69e7fc1e14fe8e03d6d3ce410137635d6bd",
+      "exact_blocks": 40,
+      "max_risk": "403/86",
+      "max_risk_float": 4.686046511627907,
+      "mean_risk": "341323936355584633205168982563/148359905509386860107944048000",
+      "mean_risk_float": 2.3006481109816344,
+      "mean_states": "41/8",
+      "mean_states_float": 5.125,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        1,
+        2,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "certificate_bundle_sha256": "9eb18d05622f6ab6a816a8b67a5b5076d00c2b11bc6e8158db995ed99534e7a8",
+      "exact_blocks": 40,
+      "max_risk": "217/34",
+      "max_risk_float": 6.382352941176471,
+      "mean_risk": "59068580862134809657/20600916208011216000",
+      "mean_risk_float": 2.8672793125173928,
+      "mean_states": "31/8",
+      "mean_states_float": 3.875,
+      "methods": [
+        "certificate_guided"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      "certificate_bundle_sha256": "eb5ef35aaf133a04fea83470f4b183f318f824623dd053f5e0c3b2aeca2d849e",
+      "exact_blocks": 40,
+      "max_risk": "217/44",
+      "max_risk_float": 4.931818181818182,
+      "mean_risk": "26788448474073644835793/10513771378198149600000",
+      "mean_risk_float": 2.547939032574308,
+      "mean_states": "207/40",
+      "mean_states_float": 5.175,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    },
+    {
+      "allocation": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "certificate_bundle_sha256": "4323ffa094ffae308a7bd06787a7ec43d774450a12935457b49e6896542f8021",
+      "exact_blocks": 40,
+      "max_risk": "5249/708",
+      "max_risk_float": 7.413841807909605,
+      "mean_risk": "3049840308388430837447/1064831761569443868000",
+      "mean_risk_float": 2.8641522712407683,
+      "mean_states": "35/8",
+      "mean_states_float": 4.375,
+      "methods": [
+        "random_seeded"
+      ],
+      "zero_risk_blocks": 0
+    }
+  ],
+  "guided_evaluations": 50,
+  "protocol_sha256": "6b0b71b801075dc2198a96540b1500b526355e05e0251b73e8c2dc90087b3cef",
+  "random_evaluations": 50,
+  "stage": "development",
+  "unique_allocations": 98
+}

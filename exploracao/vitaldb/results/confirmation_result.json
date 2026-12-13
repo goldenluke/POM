@@ -1,0 +1,192 @@
+{
+  "block_size": 8,
+  "complete_blocks": 39,
+  "controls": {
+    "guided": {
+      "fixed_phase_zero_mean_risk": "67830197537/27339536952",
+      "phase_revealed_additional_bits": 5,
+      "phase_revealed_mean_risk": "17573497969/7786576980"
+    },
+    "uniform": {
+      "fixed_phase_zero_mean_risk": "1375249601/346070088",
+      "phase_revealed_additional_bits": 5,
+      "phase_revealed_mean_risk": "2865938753/741578760"
+    }
+  },
+  "controls_private_sha256": "560997e9c67c1aa1b9a8cbdc3ea5000f5baadbdabafd55d151ced7dfa7cfc719",
+  "coverage_summary": {
+    "maximum": "1",
+    "mean": "3157/3170",
+    "median": "1",
+    "minimum": "187/240"
+  },
+  "data_audit": {
+    "all_track_hashes_verified": true,
+    "download_manifest_sha256": "19bcb4b08e2f8edc87f2932aa2713a8b0a45dd4f8c01e3e5c38296b2a908bd4e",
+    "downloaded_tracks": 327,
+    "eligible_records": 317,
+    "excluded_below_coverage": 10,
+    "excluded_missing_operation_start": 0,
+    "minimum_coverage": "3/4",
+    "stage": "confirmation",
+    "track_counts": {
+      "Solar8000/ART_MBP": 324,
+      "Solar8000/FEM_MBP": 3
+    }
+  },
+  "identifiers_emitted": false,
+  "outcome": "positive",
+  "predictive_result_sha256": "182a18e99fa16096c6f695762f9d90c089ea4dc1c80446bc85e79fc7e639e807",
+  "primary": {
+    "bootstrap_interval_95": [
+      "-3845320541978053183/1714761366150432600",
+      "-56188882100645486083/75220967972872121400"
+    ],
+    "bootstrap_interval_95_float": [
+      -2.2424814425406825,
+      -0.7469842999216599
+    ],
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 20261213,
+    "estimand": "guided_selected_minus_uniform_mean_exact_minimax_risk_by_block",
+    "exact_sign_test_pvalue": "1/8388608",
+    "mean_difference": "-2459270925528726011040511/1696431579742436038476975",
+    "mean_difference_float": -1.4496729222065705,
+    "paired_differences": [
+      "-425250/155111",
+      "0",
+      "-1655380/239717",
+      "0",
+      "-429/68",
+      "-19/236",
+      "-11/472",
+      "0",
+      "-286/51",
+      "0",
+      "-17/236",
+      "-35/348",
+      "0",
+      "0",
+      "-310526680/43713817",
+      "-17129/4701",
+      "0",
+      "-5175/48314",
+      "-1/24",
+      "0",
+      "-1417500/239717",
+      "0",
+      "-14335/1972",
+      "-197/108",
+      "0",
+      "-17/472",
+      "0",
+      "-279031/517650",
+      "-893/246",
+      "0",
+      "-21/76",
+      "-8550/98707",
+      "-19/174",
+      "-675/493",
+      "-35/264",
+      "0",
+      "-221778/84799",
+      "0",
+      "0"
+    ]
+  },
+  "protocol_sha256": "6b0b71b801075dc2198a96540b1500b526355e05e0251b73e8c2dc90087b3cef",
+  "representations": {
+    "coverage_weighted": {
+      "allocation": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "8c5f9400dc97d73542378777e7605fd4c952c9366ebdc9106f46c078545cba40",
+      "exact_blocks": 39,
+      "max_risk": "133400/14101",
+      "max_risk_float": 9.460321962981348,
+      "mean_risk": "404917263545/103387065496",
+      "mean_risk_float": 3.9165176185474193,
+      "mean_states": "107/39",
+      "mean_states_float": 2.7435897435897436,
+      "zero_risk_blocks": 0
+    },
+    "guided": {
+      "allocation": [
+        1,
+        2,
+        1,
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "certificate_bundle_sha256": "ef1f233c6466771880237ddf7ffb80d79b31801a4fc937a248874c92abde0eed",
+      "exact_blocks": 39,
+      "max_risk": "99011/17850",
+      "max_risk_float": 5.546834733893557,
+      "mean_risk": "88261937534974496375784643/35779284227295014629696200",
+      "mean_risk_float": 2.466844696340849,
+      "mean_states": "55/13",
+      "mean_states_float": 4.230769230769231,
+      "zero_risk_blocks": 0
+    },
+    "random_baseline": {
+      "allocation": [
+        1,
+        2,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      "certificate_bundle_sha256": "780a4a78043a2c966e4740309ac0d48e651c6ec7ca5211a917fc0f354ca89a31",
+      "exact_blocks": 39,
+      "max_risk": "117013/19992",
+      "max_risk_float": 5.852991196478591,
+      "mean_risk": "64358694282153723694/29245964830933650345",
+      "mean_risk_float": 2.2006008231973633,
+      "mean_states": "209/39",
+      "mean_states_float": 5.358974358974359,
+      "zero_risk_blocks": 0
+    },
+    "uniform": {
+      "allocation": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "certificate_bundle_sha256": "8c5f9400dc97d73542378777e7605fd4c952c9366ebdc9106f46c078545cba40",
+      "exact_blocks": 39,
+      "max_risk": "133400/14101",
+      "max_risk_float": 9.460321962981348,
+      "mean_risk": "404917263545/103387065496",
+      "mean_risk_float": 3.9165176185474193,
+      "mean_states": "107/39",
+      "mean_states_float": 2.7435897435897436,
+      "zero_risk_blocks": 0
+    }
+  },
+  "status": "confirmation_complete",
+  "target_summary": {
+    "maximum": "230/239",
+    "mean": "3726977103163253318923/39729150096478418141280",
+    "median": "1/40",
+    "minimum": "0"
+  },
+  "unused_eligible_records": 5
+}

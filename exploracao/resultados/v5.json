@@ -1,0 +1,17 @@
+{
+  "iterator_regressions": 2,
+  "star_cases": 140,
+  "subset_checks": 4940,
+  "certificate_checks": 840,
+  "lp_checks": 100,
+  "perturbation_checks": 140,
+  "trimmed_prior_checks": 138,
+  "extremal_combinations": 36,
+  "edge_cases": 4,
+  "counterexample": {
+    "risk": "3/23",
+    "pair": "1/21",
+    "ratio": "63/23",
+    "critical_order": 4
+  }
+}

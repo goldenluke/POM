@@ -1,0 +1,22 @@
+# Validação empírica do POM — PhysioNet/CinC Challenge 2012
+
+## Escopo
+
+A análise usa registros reais do conjunto A e o desfecho de mortalidade hospitalar. A entrada é a janela de 0–24 h; o kernel estocástico usa frequências de observações reais quantizadas. O controle usa apenas a última observação real. O estudo é por blocos e não é uma estimativa populacional ou uma validação clínica.
+
+Esquema de amostragem: `legacy_balanced`; posições: 800; registros distintos: 705; registros reutilizados em mais de um bloco: 61; máximo de aparições de um registro: 30; blocos homogêneos: 0; substituições automáticas: 30.
+
+## Resultados por protocolo
+
+| Protocolo | Blocos | Excesso coletivo certificado | Sem excesso certificado | Inconclusivos | Fração de risco global com gap zero | Mediana de Δ inferior |
+|---|---:|---:|---:|---:|---:|---:|
+| uniform_observation | 100 | 99 | 1 | 0 | 0.240 | 0.0384416 |
+| last_observation | 100 | 0 | 100 | 0 | 1.000 | 0 |
+
+A classificação positiva exige que o limite inferior do risco global seja maior que o limite superior de todos os pares. Quando o solucionador retorna intervalo não degenerado, os limites são preservados; isso não é tratado como igualdade exata. A diferença Δ inferior é o limite inferior do risco global menos o maior limite superior pareado.
+
+## Interpretação
+
+O protocolo de seleção uniforme produz um kernel não determinístico construído de observações reais e, nesta execução, apresentou excesso coletivo certificado na maioria dos blocos. O controle da última observação é determinístico e não apresentou excesso coletivo. O contraste é compatível com a hipótese de que a aleatoriedade da representação, e não apenas a presença de dados longitudinais, é necessária para o fenômeno coletivo.
+
+Isso não demonstra que o processo clínico seja aleatório nem que o POM melhore decisões. A seleção uniforme é uma intervenção representacional auditável; a base fornece os valores observados, não a lei de aquisição. A confirmação deve incluir outras janelas, parâmetros, sementes, partições e uma avaliação aplicada pré-especificada.

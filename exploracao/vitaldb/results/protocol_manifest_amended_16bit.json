@@ -1,0 +1,29 @@
+{
+  "confirmation_track_values_accessed": false,
+  "development_download_manifest_sha256": "46804907b7bd7edeed57d0b461a7d64bd0dc797406612c95a53ae3c1b67596df",
+  "development_track_values_accessed": true,
+  "files_sha256": {
+    "Protocolo_de_Validacao_Independente_VitalDB.md": "9fdda3cfa8a7dc2567e675cc40abfcd6ceba9fd98615f2b327a72945bd27f757",
+    "vitaldb/README.md": "54cd8f1d7e1f4a13b499e4cdb1426cc320f8e8085fb1944549906a47f3999b98",
+    "vitaldb/audit_metadata.py": "5481ba95933234029838e62031a7bd61d4edc1c8c69e09b7086ba98cfa0e783a",
+    "vitaldb/config/metadata_protocol.json": "07f4ae5714ee5d742881781ef6c1edf17e4d871a7a1062ab50868ef654dfabe2",
+    "vitaldb/download_stage.py": "f0145c1c3831425f33d7cb6b530711e3ff87de39e4aaa3d6b1187c53d3fbe2e2",
+    "vitaldb/freeze_protocol.py": "0b2b680c6b0068d6477952b024fa1610519976b13c76c4c720e013c05788ad42",
+    "vitaldb/results/development_download_summary.json": "c7b31538a2693e773ff793f8939e36f5dde15c5ecab77484a3e7012ec0f10e95",
+    "vitaldb/results/metadata_audit.json": "4cc3315e377ff888085f94d6bddfdff84b8572b5d0a68cb0568340e7b313be9b",
+    "vitaldb/results/metadata_manifest.json": "758202957a768d7479032e3453d66dbd64363e66bbb2e8e4ea21dfff03c69c15",
+    "vitaldb/results/protocol_manifest_original_64bit.json": "2d7cf17f253e5a6b68fd9f549c0e46c4417484b6c875f6f59cbb39c79031a236",
+    "vitaldb/stage_gate.py": "39650adc5790850ca4aca907b4fafbdffc12ef90e80b826a7aae95c3e31d2833",
+    "vitaldb/tests/test_stage_gate.py": "ad29846a2801f430c9bd5b4e62a604ffabb30a651cfadfc7d1cf60b0924acd5e"
+  },
+  "original_protocol_manifest_sha256": "2d7cf17f253e5a6b68fd9f549c0e46c4417484b6c875f6f59cbb39c79031a236",
+  "protocol_frozen_date": "2026-12-11",
+  "protocol_sha256": "07f4ae5714ee5d742881781ef6c1edf17e4d871a7a1062ab50868ef654dfabe2",
+  "source_sha256": {
+    "cases": "d74684b4794b5095c32ca607ab5d6b1f8d04f888a607f4fd48470c8ffe885a0b",
+    "tracks": "82b31333be20ca912ded93f46bf3ae42db281da40515a9945acc57749da9ffd0"
+  },
+  "status": "protocol_amended_after_development_track_download_before_targets",
+  "targets_computed": false,
+  "track_values_downloaded": true
+}

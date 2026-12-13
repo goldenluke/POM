@@ -1,0 +1,12 @@
+{
+  "confirmation_result_sha256": "a194e1f560255f02d6e9404f83f81b41eabf42e810105cc4035974dce7fa3c6b",
+  "files_sha256": {
+    "results/confirmation_predictive_result.json": "182a18e99fa16096c6f695762f9d90c089ea4dc1c80446bc85e79fc7e639e807",
+    "results/confirmation_result.json": "a194e1f560255f02d6e9404f83f81b41eabf42e810105cc4035974dce7fa3c6b",
+    "results/final_manifest.json": "a888f161751d5dcb3ec48a1b48a1a9af9fd3e34d7b608ae5b94d1ae14b2c3d2a"
+  },
+  "final_manifest_sha256": "a888f161751d5dcb3ec48a1b48a1a9af9fd3e34d7b608ae5b94d1ae14b2c3d2a",
+  "predictive_result_sha256": "182a18e99fa16096c6f695762f9d90c089ea4dc1c80446bc85e79fc7e639e807",
+  "protocol_sha256": "6b0b71b801075dc2198a96540b1500b526355e05e0251b73e8c2dc90087b3cef",
+  "status": "study_complete"
+}

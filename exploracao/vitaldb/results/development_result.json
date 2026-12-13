@@ -1,0 +1,132 @@
+{
+  "block_size": 8,
+  "candidate_catalog_sha256": "72380a2b382536c665a6e7085c404a3dfb12cabf1a6096ac8e1d5097951f3758",
+  "complete_blocks": 40,
+  "coverage_summary": {
+    "maximum": "1",
+    "mean": "3889/3900",
+    "median": "1",
+    "minimum": "61/80"
+  },
+  "coverage_weighted": {
+    "allocation": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "certificate_bundle_sha256": "8e314eda462764efa268c60c27c58c5ae1e228e8e71c1d561b810cd243faa2cf",
+    "exact_blocks": 40,
+    "max_risk": "9",
+    "max_risk_float": 9.0,
+    "mean_risk": "380728466645001/109259940222400",
+    "mean_risk_float": 3.48461170553474,
+    "mean_states": "11/5",
+    "mean_states_float": 2.2,
+    "zero_risk_blocks": 0
+  },
+  "coverage_weighted_allocation": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "data_audit": {
+    "all_track_hashes_verified": true,
+    "download_manifest_sha256": "46804907b7bd7edeed57d0b461a7d64bd0dc797406612c95a53ae3c1b67596df",
+    "downloaded_tracks": 328,
+    "eligible_records": 325,
+    "excluded_below_coverage": 3,
+    "excluded_missing_operation_start": 0,
+    "minimum_coverage": "3/4",
+    "stage": "development",
+    "track_counts": {
+      "Solar8000/ART_MBP": 326,
+      "Solar8000/FEM_MBP": 2
+    }
+  },
+  "exhaustive_catalog_size": 1107,
+  "exhaustive_search_executed": false,
+  "exhaustive_search_reason": "catalog_size_exceeds_prespecified_threshold_250",
+  "guided_best": {
+    "allocation": [
+      0,
+      2,
+      1,
+      1,
+      1,
+      2,
+      0,
+      1
+    ],
+    "certificate_bundle_sha256": "03e61844acb935670899a2120102aa7e00676accf7876ab16615693595a09d69",
+    "exact_blocks": 40,
+    "max_risk": "55420/11233",
+    "max_risk_float": 4.933677557197543,
+    "mean_risk": "14223569420491595949859/5874729301780661322000",
+    "mean_risk_float": 2.421144650219093,
+    "mean_states": "151/40",
+    "mean_states_float": 3.775,
+    "zero_risk_blocks": 0
+  },
+  "identifiers_emitted": false,
+  "protocol_sha256": "6b0b71b801075dc2198a96540b1500b526355e05e0251b73e8c2dc90087b3cef",
+  "random_best": {
+    "allocation": [
+      2,
+      0,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+    ],
+    "certificate_bundle_sha256": "fcad4e9ee5e8ba648dcf4226df004983d8f9c796bac70c88835d9dd811914ea9",
+    "exact_blocks": 40,
+    "max_risk": "767/172",
+    "max_risk_float": 4.459302325581396,
+    "mean_risk": "526846846767436153813501402261/236569584122030575224916598400",
+    "mean_risk_float": 2.227026981184829,
+    "mean_states": "117/20",
+    "mean_states_float": 5.85,
+    "zero_risk_blocks": 0
+  },
+  "status": "development_complete_exact",
+  "target_summary": {
+    "maximum": "221/239",
+    "mean": "8291752312250924641/92124827653327599000",
+    "median": "7/240",
+    "minimum": "0"
+  },
+  "uniform": {
+    "allocation": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "certificate_bundle_sha256": "8e314eda462764efa268c60c27c58c5ae1e228e8e71c1d561b810cd243faa2cf",
+    "exact_blocks": 40,
+    "max_risk": "9",
+    "max_risk_float": 9.0,
+    "mean_risk": "380728466645001/109259940222400",
+    "mean_risk_float": 3.48461170553474,
+    "mean_states": "11/5",
+    "mean_states_float": 2.2,
+    "zero_risk_blocks": 0
+  },
+  "unused_eligible_records": 5
+}

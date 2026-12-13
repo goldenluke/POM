@@ -36,7 +36,7 @@ $$
 
 A constante é ótima e pode ser atingida simultaneamente em todas as ordens por construções extremais. O resultado quantifica a relação entre obstruções locais e globais de recuperabilidade.
 
-## Escopo e estágio da pesquisa
+## Estágio da pesquisa
 
 Este repositório disponibiliza inicialmente apenas os manuscritos em PDF. O código-fonte, as formalizações em Lean, os certificados computacionais e os materiais de reprodução experimental ainda não estão disponíveis neste repositório.
 

@@ -1,0 +1,31 @@
+test_activity_interval (__main__.CertificateTests.test_activity_interval) ... ok
+test_activity_missing (__main__.CertificateTests.test_activity_missing) ... ok
+test_bad_interval_type (__main__.CertificateTests.test_bad_interval_type) ... ok
+test_bound_approximate_transport (__main__.CertificateTests.test_bound_approximate_transport) ... ok
+test_bound_bad_transport (__main__.CertificateTests.test_bound_bad_transport) ... ok
+test_bound_pass (__main__.CertificateTests.test_bound_pass) ... ok
+test_canonical_history_permutation (__main__.CertificateTests.test_canonical_history_permutation) ... ok
+test_duplicate (__main__.CertificateTests.test_duplicate) ... ok
+test_error (__main__.CertificateTests.test_error) ... ok
+test_error_fail (__main__.CertificateTests.test_error_fail) ... ok
+test_event_vs_dict (__main__.CertificateTests.test_event_vs_dict) ... ok
+test_global_before_activity_end (__main__.CertificateTests.test_global_before_activity_end) ... ok
+test_missing (__main__.CertificateTests.test_missing) ... ok
+test_missing_target (__main__.CertificateTests.test_missing_target) ... ok
+test_missing_target_bad_transport (__main__.CertificateTests.test_missing_target_bad_transport) ... ok
+test_protocol_changed (__main__.CertificateTests.test_protocol_changed) ... ok
+test_protocol_mismatch (__main__.CertificateTests.test_protocol_mismatch) ... ok
+test_revision_out_of_order (__main__.CertificateTests.test_revision_out_of_order) ... ok
+test_robust (__main__.CertificateTests.test_robust) ... ok
+test_robust_endpoints (__main__.CertificateTests.test_robust_endpoints) ... ok
+test_robust_pass (__main__.CertificateTests.test_robust_pass) ... ok
+test_target_forged (__main__.CertificateTests.test_target_forged) ... ok
+test_transport_forged (__main__.CertificateTests.test_transport_forged) ... ok
+test_transport_protocol (__main__.CertificateTests.test_transport_protocol) ... ok
+test_true_version_conflict (__main__.CertificateTests.test_true_version_conflict) ... ok
+test_type_tags (__main__.CertificateTests.test_type_tags) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.213s
+
+OK

@@ -1,0 +1,33 @@
+{
+  "confirmation_values_accessed_before_lock": false,
+  "development_lock_sha256": "24e5c48658c0c01420ef780ac23ea51682592230f09a689edbd509ebe3b6d36b",
+  "files_sha256": {
+    "config/frozen_after_development.json": "24e5c48658c0c01420ef780ac23ea51682592230f09a689edbd509ebe3b6d36b",
+    "confirmation_controls.py": "d91a51f4843ca4e5135e21bf99156472c2014b27901b996d6d0524a1ac45a1d3",
+    "confirmation_statistics.py": "b54138cac73cf3ce78bd9202517c56a4962cb89bd75df3d64ace45750a2a7747",
+    "freeze_future_stages.py": "1eac9f723bc821e316d4a0c41f159d1bf9d61d20e5e45950bc860971364e9d36",
+    "lock_after_validation.py": "877d13e826984c97e340b121f8690be4729d7c7818c1e51200b9a13241d4aea6",
+    "predictive_models.py": "8774a9545828810933ba39312390592c1b76708206e97a2ccdb2258285351cbe",
+    "results/development_candidate_catalog.json": "72380a2b382536c665a6e7085c404a3dfb12cabf1a6096ac8e1d5097951f3758",
+    "results/validation_plan.json": "0c362465fc8f69f2a773bddcf5ab1ee666d768d9cd4cbf58e7b256e231207bb6",
+    "run_confirmation.py": "fe85b879d2f550125bc6309a79e69268f566fe578be08e178d7a00148f6d9e81",
+    "run_validation.py": "ead0ce170927a09619076ebe951d71963e3997d3bd6b88c311fe6539492cda43",
+    "stage_evaluator.py": "0cfe166aff9ab9f3b2c03e90200240405bf5dee6d31b419b34b8f8826e08988e",
+    "stage_gate.py": "0dd7d66ac2f3589cbc98d7d2a22627b7580f4bbd7303226afefb200f6580ddb0",
+    "tests/test_confirmation_controls.py": "06360fc1505fd073ec1604f2fee23e72ce3ffdb7168257ca552a1302281a6752",
+    "tests/test_confirmation_statistics.py": "f6e0004299c6382537d24d39759d6724ba70a906e61edbbdc72c0e4d698cdf11",
+    "tests/test_predictive_models.py": "67a5b30105e62ff115b7adc768f3587321197043da4de2ad3e10ace49599e6ad",
+    "tests/test_stage_evaluator.py": "86e5221d8cb7eb05bcb4fbdf3ed4f25f1469d0ceee71af27666eaa7408a15320",
+    "tests/test_stage_gate.py": "29a93599cfcc6d5ebe19e6a2e24a838a494c26ad4363f0d12625352a401427e3"
+  },
+  "protocol_sha256": "6b0b71b801075dc2198a96540b1500b526355e05e0251b73e8c2dc90087b3cef",
+  "runtime": {
+    "numpy": "2.2.4",
+    "python": "3.13.5",
+    "scikit_learn": "1.9.0",
+    "scipy": "1.18.0"
+  },
+  "status": "code_locked_before_validation",
+  "validation_plan_sha256": "0c362465fc8f69f2a773bddcf5ab1ee666d768d9cd4cbf58e7b256e231207bb6",
+  "validation_values_accessed_before_lock": false
+}

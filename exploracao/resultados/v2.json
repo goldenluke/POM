@@ -1,0 +1,8 @@
+{
+  "tests": 16,
+  "failures": 0,
+  "errors": 0,
+  "network_lp_instances": 200,
+  "stochastic_random_instances": 80,
+  "scope": "synthetic internal verification"
+}

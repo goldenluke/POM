@@ -1,0 +1,19 @@
+test_example_61 (__main__.Tests.test_example_61) ... ok
+test_family_uniform (__main__.Tests.test_family_uniform) ... ok
+test_full_projection (__main__.Tests.test_full_projection) ... ok
+test_helly (__main__.Tests.test_helly) ... ok
+test_hybrid_example (__main__.Tests.test_hybrid_example) ... ok
+test_input (__main__.Tests.test_input) ... ok
+test_network_dimension (__main__.Tests.test_network_dimension) ... ok
+test_nonmetric_uncertainty (__main__.Tests.test_nonmetric_uncertainty) ... ok
+test_nonuniform_profile (__main__.Tests.test_nonuniform_profile) ... ok
+test_processing_after_cutoff (__main__.Tests.test_processing_after_cutoff) ... ok
+test_random_hybrid (__main__.Tests.test_random_hybrid) ... ok
+test_reductions (__main__.Tests.test_reductions) ... ok
+test_residual_bound (__main__.Tests.test_residual_bound) ... ok
+test_zero_distance (__main__.Tests.test_zero_distance) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 3.726s
+
+OK

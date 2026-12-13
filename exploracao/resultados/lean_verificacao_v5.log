@@ -1,0 +1,16 @@
+EMAR-SB/TORM v5 — registro positivo de verificação Lean
+Data: 2026-12-09
+Projeto: formalizacao/
+Toolchain: leanprover/lean4:v4.19.0
+Mathlib: rev c44e0c8ee63ca166450922a373c7409c5d26b00b, fixado em lake-manifest.json
+Compilador C: /usr/bin/gcc (fallback LEAN_CC)
+Comando: PATH=/tmp/emar-elan/bin:$PATH ELAN_HOME=/tmp/emar-elan bash formalizacao/verificar.sh
+Resultado: Build completed successfully.
+Auditoria: 17 declarações de teoremas inspecionadas; saída sem sorryAx.
+Axiomas reportados: propext, Classical.choice, Quot.sound.
+Código de saída: 0
+
+Escopo: o núcleo finito de estrelas, incluindo starRatio, starProfile,
+starProfile_le_iff, star_feasible_ratio_iff e
+starProfile_le_iff_feasible. Este registro não certifica a mecanização
+integral dos módulos de rede, minimax, constantes 7.24/7.26 ou algoritmo 7.27.

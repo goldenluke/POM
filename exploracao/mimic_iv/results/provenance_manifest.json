@@ -1,0 +1,548 @@
+{
+  "code": {
+    "__init__.py": "9451b961a4cd9b75769416c14f6f50a70fddb77e82d59d452e49335ea64b4fa2",
+    "certificates.py": "feacfe39e38c67450d419e6143c8b02ed676fd0b92f6eebe73135465922d34c2",
+    "cohort.py": "b0eb33914c7cc7164eeb49972b7f72daf27017f007bc59ad95f60f19670170e9",
+    "dictionary.py": "eb73a950163e846d7337d135d5d94485e8ffadd3977fbe81152bae3b98947686",
+    "evaluation.py": "689c6161ab58af6e88af50cceb0f4bc5066513fe38c2e74ef74670cd01859a08",
+    "extraction.py": "91efed17a028f0abf1e511034ae6d0e589b8531ea2d0b24008a5627a94bc60bf",
+    "fault_injection.py": "03560acfa721076e80c546f32865751c7d6308094f2b710e73002d119e5fa68e",
+    "independent_pom.py": "d45a6c95ed79802000cf1d9bd0d0d7abdfc69220952d886283921ee3e5508895",
+    "io.py": "e00d6b7a7f6c7eb25bbcda65c4ff4daa79d30ce38a0fcce081024fce09328664",
+    "networks.py": "2f31a601ea6d21545a867a08d60cbf786d1915fac8825972ef2503f4269b20ae",
+    "plots.py": "c7f332922c8481ef1f2d1ef09d56735767b276b4693a15438b367d4d8d0bad9f",
+    "pom.py": "ba4530436072fee31a81527a189357cbdb2b44c67beea8fef5973bb4bcec8013",
+    "provenance.py": "f51c63941ead30fc0589542b4efca6ce8305b11d942a66d09bbf383a3ad428ee",
+    "recoverability.py": "08aa2746f71c965ec930e135d434c18149926226b9d2a4d07cd3bedd258f0ed1",
+    "representations.py": "e22ae6dda623e0091acf3ae22d6daeadebf2113eb0be3485c45592e9978842df",
+    "semantics.py": "a5cafe3063d2791538d0f60d43fb7602e0ea777d6a41ea9b4ee80d545476a020",
+    "srbe.py": "18570df0309ed70002fa46607b7e58fc64b0f044b3e572ba81b5a854531942da",
+    "typed_history.py": "bf7f419396e0d6b6896719f64f55f16e59ea0cc3c7ae8032eaa2db57147c6cc6"
+  },
+  "config": {
+    "chart_items": {
+      "dbp": {
+        "itemid": 220180,
+        "label": "Non Invasive Blood Pressure diastolic",
+        "linksto": "chartevents",
+        "unit": "mmHg"
+      },
+      "heart_rate": {
+        "itemid": 220045,
+        "label": "Heart Rate",
+        "linksto": "chartevents",
+        "unit": "bpm"
+      },
+      "sbp": {
+        "itemid": 220179,
+        "label": "Non Invasive Blood Pressure systolic",
+        "linksto": "chartevents",
+        "unit": "mmHg"
+      }
+    },
+    "dataset_doi": "10.13026/dp1f-ex47",
+    "dataset_name": "MIMIC-IV Clinical Database Demo",
+    "dataset_release": "2.2",
+    "first_icu_stay_per_subject": true,
+    "future_window_hours": [
+      24,
+      48
+    ],
+    "input_window_hours": 6,
+    "lab_items": {
+      "bicarbonate": {
+        "category": "Chemistry",
+        "fluid": "Blood",
+        "itemid": 50882,
+        "label": "Bicarbonate",
+        "unit": "mEq/L"
+      },
+      "bun": {
+        "category": "Chemistry",
+        "fluid": "Blood",
+        "itemid": 51006,
+        "label": "Urea Nitrogen",
+        "unit": "mg/dL"
+      },
+      "chloride": {
+        "category": "Chemistry",
+        "fluid": "Blood",
+        "itemid": 50902,
+        "label": "Chloride",
+        "unit": "mEq/L"
+      },
+      "creatinine": {
+        "category": "Chemistry",
+        "fluid": "Blood",
+        "itemid": 50912,
+        "label": "Creatinine",
+        "unit": "mg/dL"
+      },
+      "potassium": {
+        "category": "Chemistry",
+        "fluid": "Blood",
+        "itemid": 50971,
+        "label": "Potassium",
+        "unit": "mEq/L"
+      },
+      "sodium": {
+        "category": "Chemistry",
+        "fluid": "Blood",
+        "itemid": 50983,
+        "label": "Sodium",
+        "unit": "mEq/L"
+      }
+    },
+    "output_items": {
+      "urine_output": [
+        {
+          "itemid": 226559,
+          "label": "Foley",
+          "unit": "mL"
+        },
+        {
+          "itemid": 226560,
+          "label": "Void",
+          "unit": "mL"
+        },
+        {
+          "itemid": 226566,
+          "label": "Urine and GU Irrigant Out",
+          "unit": "mL"
+        },
+        {
+          "itemid": 227489,
+          "label": "GU Irrigant/Urine Volume Out",
+          "unit": "mL"
+        }
+      ]
+    },
+    "pom_kernel": {
+      "features": [
+        "creatinine",
+        "bun",
+        "urine_output"
+      ],
+      "global_subproblem_size": 8,
+      "mask_probability": "1/5",
+      "noise_probability": "1/10",
+      "profile_subproblem_size": 6,
+      "quantization": {
+        "bun": 1.0,
+        "creatinine": 0.1,
+        "urine_output": 100.0
+      },
+      "target_scale": "1"
+    },
+    "pom_sensitivity": [
+      {
+        "history_selection": "first8",
+        "mask_probability": "1/5",
+        "name": "base",
+        "noise_probability": "1/10",
+        "target_scale": "1"
+      },
+      {
+        "history_selection": "first8",
+        "mask_probability": "0",
+        "name": "sem_mascaramento",
+        "noise_probability": "1/10",
+        "target_scale": "1"
+      },
+      {
+        "history_selection": "first8",
+        "mask_probability": "1/5",
+        "name": "sem_ruido",
+        "noise_probability": "0",
+        "target_scale": "1"
+      },
+      {
+        "history_selection": "first8",
+        "mask_probability": "1/4",
+        "name": "mascaramento_alto",
+        "noise_probability": "1/10",
+        "target_scale": "1"
+      },
+      {
+        "history_selection": "first8",
+        "mask_probability": "1/5",
+        "name": "ruido_alto",
+        "noise_probability": "1/5",
+        "target_scale": "1"
+      },
+      {
+        "full_profile": true,
+        "history_selection": "middle8",
+        "mask_probability": "1/5",
+        "name": "historicos_intermediarios",
+        "noise_probability": "1/10",
+        "publish": true,
+        "target_scale": "1"
+      },
+      {
+        "history_selection": "last8",
+        "mask_probability": "1/5",
+        "name": "historicos_finais",
+        "noise_probability": "1/10",
+        "target_scale": "1"
+      },
+      {
+        "history_selection": "first8",
+        "mask_probability": "1/5",
+        "name": "escala_alvo_dobrada",
+        "noise_probability": "1/10",
+        "target_scale": "2"
+      },
+      {
+        "history_selection": "first8",
+        "mask_probability": "1/5",
+        "name": "quantizacao_fina",
+        "noise_probability": "1/10",
+        "quantization": {
+          "bun": 0.5,
+          "creatinine": 0.05,
+          "urine_output": 50.0
+        },
+        "target_scale": "1"
+      },
+      {
+        "history_selection": "first8",
+        "mask_probability": "1/5",
+        "name": "quantizacao_grosseira",
+        "noise_probability": "1/10",
+        "quantization": {
+          "bun": 2.0,
+          "creatinine": 0.2,
+          "urine_output": 200.0
+        },
+        "target_scale": "1"
+      },
+      {
+        "full_profile": true,
+        "history_count": 4,
+        "history_selection": "first",
+        "mask_probability": "1/5",
+        "name": "historicos_quatro",
+        "noise_probability": "1/10",
+        "target_scale": "1"
+      },
+      {
+        "full_profile": true,
+        "history_count": 6,
+        "history_selection": "first",
+        "mask_probability": "1/5",
+        "name": "historicos_seis",
+        "noise_probability": "1/10",
+        "target_scale": "1"
+      },
+      {
+        "full_profile": true,
+        "history_selection": "first8",
+        "mask_probability": "1/5",
+        "name": "alvo_G0_retrospectivo",
+        "noise_probability": "1/10",
+        "target": "G0",
+        "target_scale": "1"
+      },
+      {
+        "full_profile": true,
+        "history_selection": "first8",
+        "mask_probability": "1/5",
+        "name": "alvo_G4_prospectivo",
+        "noise_probability": "1/10",
+        "target": "G4",
+        "target_scale": "1"
+      },
+      {
+        "full_profile": true,
+        "history_selection": "first8",
+        "mask_probability": "1/5",
+        "name": "alvo_G5_prospectivo",
+        "noise_probability": "1/10",
+        "target": "G5",
+        "target_scale": "1"
+      },
+      {
+        "features": [
+          "creatinine"
+        ],
+        "history_selection": "first8",
+        "mask_probability": "1/5",
+        "name": "dim_creatinina",
+        "noise_probability": "1/10",
+        "target_scale": "1"
+      },
+      {
+        "features": [
+          "creatinine",
+          "bun"
+        ],
+        "history_selection": "first8",
+        "mask_probability": "1/5",
+        "name": "dim_creatinina_bun",
+        "noise_probability": "1/10",
+        "target_scale": "1"
+      },
+      {
+        "features": [
+          "bun"
+        ],
+        "history_selection": "first8",
+        "mask_probability": "1/5",
+        "name": "dominio_bun",
+        "noise_probability": "1/10",
+        "target_scale": "1"
+      },
+      {
+        "features": [
+          "urine_output"
+        ],
+        "history_selection": "first8",
+        "mask_probability": "1/5",
+        "name": "dominio_diurese",
+        "noise_probability": "1/10",
+        "target_scale": "1"
+      },
+      {
+        "history_selection": "first8",
+        "mask_probability": "1/5",
+        "name": "escala_alvo_reduzida",
+        "noise_probability": "1/10",
+        "target_scale": "1/2"
+      },
+      {
+        "history_selection": "first8",
+        "mask_probability": "1/5",
+        "name": "escala_heterogenea",
+        "noise_probability": "1/10",
+        "target_scale": "1",
+        "target_scales": [
+          "1",
+          "1",
+          "2",
+          "1",
+          "1/2",
+          "1",
+          "2",
+          "1"
+        ]
+      }
+    ],
+    "primary_horizon_hours": 24,
+    "random_seed": 20261209,
+    "representation_scales": {
+      "bicarbonate": 10.0,
+      "bun": 10.0,
+      "chloride": 10.0,
+      "creatinine": 1.0,
+      "dbp": 10.0,
+      "heart_rate": 20.0,
+      "potassium": 1.0,
+      "sbp": 20.0,
+      "sodium": 10.0,
+      "urine_output": 500.0
+    },
+    "split": {
+      "test": 0.2,
+      "train": 0.6,
+      "validation": 0.2
+    }
+  },
+  "dataset": {
+    "files": [
+      {
+        "bytes": 1083,
+        "columns": [
+          "subject_id",
+          "gender",
+          "anchor_age",
+          "anchor_year",
+          "anchor_year_group",
+          "dod"
+        ],
+        "path": "mimic_iv_demo/mimic-iv-clinical-database-demo-2.2/hosp/patients.csv.gz",
+        "rows": 100,
+        "sha256": "59dcc6cd8450ddf03ad32cc7d76e41caa4c9633541715987f590c74835cf6fae"
+      },
+      {
+        "bytes": 11072,
+        "columns": [
+          "subject_id",
+          "hadm_id",
+          "admittime",
+          "dischtime",
+          "deathtime",
+          "admission_type",
+          "admit_provider_id",
+          "admission_location",
+          "discharge_location",
+          "insurance",
+          "language",
+          "marital_status",
+          "race",
+          "edregtime",
+          "edouttime",
+          "hospital_expire_flag"
+        ],
+        "path": "mimic_iv_demo/mimic-iv-clinical-database-demo-2.2/hosp/admissions.csv.gz",
+        "rows": 275,
+        "sha256": "910b9f160ffdf1e08ea673585393f347c773ccc87d66875c627584a903ae8493"
+      },
+      {
+        "bytes": 1963979,
+        "columns": [
+          "labevent_id",
+          "subject_id",
+          "hadm_id",
+          "specimen_id",
+          "itemid",
+          "order_provider_id",
+          "charttime",
+          "storetime",
+          "value",
+          "valuenum",
+          "valueuom",
+          "ref_range_lower",
+          "ref_range_upper",
+          "flag",
+          "priority",
+          "comments"
+        ],
+        "path": "mimic_iv_demo/mimic-iv-clinical-database-demo-2.2/hosp/labevents.csv.gz",
+        "rows": 107727,
+        "sha256": "d51a4cf1ea63245abe7d544b0d50a928e9ee2ec5eb9a5ce85500aed0bd6c6dfc"
+      },
+      {
+        "bytes": 13520,
+        "columns": [
+          "itemid",
+          "label",
+          "fluid",
+          "category"
+        ],
+        "path": "mimic_iv_demo/mimic-iv-clinical-database-demo-2.2/hosp/d_labitems.csv.gz",
+        "rows": 1622,
+        "sha256": "72ea5f020469fd24543bd98ab3bd0a4f645a5a4b7802d9d52af20d736f9d76db"
+      },
+      {
+        "bytes": 5667,
+        "columns": [
+          "subject_id",
+          "hadm_id",
+          "stay_id",
+          "first_careunit",
+          "last_careunit",
+          "intime",
+          "outtime",
+          "los"
+        ],
+        "path": "mimic_iv_demo/mimic-iv-clinical-database-demo-2.2/icu/icustays.csv.gz",
+        "rows": 140,
+        "sha256": "e05e81aa52a3022e522b6832a898101a69b84e64c17bb344d819e458d5bc21b3"
+      },
+      {
+        "bytes": 5549389,
+        "columns": [
+          "subject_id",
+          "hadm_id",
+          "stay_id",
+          "caregiver_id",
+          "charttime",
+          "storetime",
+          "itemid",
+          "value",
+          "valuenum",
+          "valueuom",
+          "warning"
+        ],
+        "path": "mimic_iv_demo/mimic-iv-clinical-database-demo-2.2/icu/chartevents.csv.gz",
+        "rows": 668862,
+        "sha256": "90f096ad3db847ed1aaec073f8d86053c51fea7b616d3b046410e030f083d560"
+      },
+      {
+        "bytes": 57073,
+        "columns": [
+          "itemid",
+          "label",
+          "abbreviation",
+          "linksto",
+          "category",
+          "unitname",
+          "param_type",
+          "lownormalvalue",
+          "highnormalvalue"
+        ],
+        "path": "mimic_iv_demo/mimic-iv-clinical-database-demo-2.2/icu/d_items.csv.gz",
+        "rows": 4014,
+        "sha256": "1690467a822345226a041c1149237c418aa60098c6b699fb4cef64d73588a01f"
+      },
+      {
+        "bytes": 96413,
+        "columns": [
+          "subject_id",
+          "hadm_id",
+          "stay_id",
+          "caregiver_id",
+          "charttime",
+          "storetime",
+          "itemid",
+          "value",
+          "valueuom"
+        ],
+        "path": "mimic_iv_demo/mimic-iv-clinical-database-demo-2.2/icu/outputevents.csv.gz",
+        "rows": 9362,
+        "sha256": "3bcf68adaa11070d6c24e13d4bfaaf718606cd33b0df7f28e0de240c357a869e"
+      },
+      {
+        "bytes": 788253,
+        "columns": [
+          "subject_id",
+          "hadm_id",
+          "stay_id",
+          "caregiver_id",
+          "starttime",
+          "endtime",
+          "storetime",
+          "itemid",
+          "amount",
+          "amountuom",
+          "rate",
+          "rateuom",
+          "orderid",
+          "linkorderid",
+          "ordercategoryname",
+          "secondaryordercategoryname",
+          "ordercomponenttypedescription",
+          "ordercategorydescription",
+          "patientweight",
+          "totalamount",
+          "totalamountuom",
+          "isopenbag",
+          "continueinnextdept",
+          "statusdescription",
+          "originalamount",
+          "originalrate"
+        ],
+        "path": "mimic_iv_demo/mimic-iv-clinical-database-demo-2.2/icu/inputevents.csv.gz",
+        "rows": 20404,
+        "sha256": "69597dca47e554e16645ca505167e9f39b07c1724e915ba54ccfb40f5fa0078a"
+      }
+    ],
+    "root": "mimic_iv_demo/mimic-iv-clinical-database-demo-2.2"
+  },
+  "environment": {
+    "numpy": "2.2.4",
+    "platform": "Linux-6.12.95+deb13-amd64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+    "scipy": "1.18.0",
+    "sklearn": "1.9.0"
+  },
+  "execution_assurance": "local_replay_of_downloaded_deidentified_demo; no attestation of source clinical acquisition",
+  "run_id": "c219f66810bac7c4",
+  "seed": 20261209,
+  "source_archive": {
+    "bytes": 16189661,
+    "path": "/home/ld/EMAR/mimic_iv_demo_2.2.zip",
+    "sha256": "97301a03820e8f41af211cf3462ddc19aefe75bbed05f11753859affaafeb8ec"
+  }
+}

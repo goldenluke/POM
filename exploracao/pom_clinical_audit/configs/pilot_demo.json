@@ -1,0 +1,21 @@
+{
+  "analysis_label": "public_demo_pilot",
+  "confirmatory": false,
+  "seed_partition": 20261210,
+  "seed_blocks": 20261211,
+  "seed_search": 20261212,
+  "seed_models": 20261213,
+  "seed_statistics": 20261214,
+  "window_hours": 24,
+  "minimum_measurements": 8,
+  "plausible_map_min": 20,
+  "plausible_map_max": 200,
+  "block_size": 8,
+  "search_budget": 12,
+  "external_demo_maximum_blocks": 32,
+  "bootstrap_repetitions": 10000,
+  "permutation_repetitions": 999,
+  "primary_channel": "C1_independent_p_1_4",
+  "nominal_payload_bits": 100,
+  "target": "proportion_of_registered_noninvasive_MAP_measurements_below_65"
+}

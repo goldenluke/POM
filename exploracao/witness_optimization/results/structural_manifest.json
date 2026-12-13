@@ -1,0 +1,9 @@
+{
+  "files_sha256": {
+    "../teoria/codigo/perfis_minimax/resultados_estruturais.py": "dc302fd961e2e7606b801fd35cc176fe810888a6d6658cca273b1d9f5315c974",
+    "results/structural_certificates.json": "c9f26bebe65b626544f50073d42fa3fa82f61b950f383fd23fd00cbfc9967f6f",
+    "run_structural_certificates.py": "9d59bd38d51a64b23ba3f83ea3a65d431650cf693b4baf8e7abc94bdf0f82084",
+    "structural_theorems.py": "d927edb259f617820214e32dc3fc81cbe444511126ca85a9ef9d790969f20327"
+  },
+  "status": "structural_artifacts_hashed"
+}

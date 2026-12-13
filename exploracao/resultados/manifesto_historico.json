@@ -1,0 +1,79 @@
+{
+  "procedure": "EMAR-SB-procedure-1",
+  "serialization": "typed-v3 + optional physical_available; legacy None omitted",
+  "python": "3.13.5",
+  "scipy": "1.17.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "hash_algorithm": "SHA-256",
+  "scope": "unsigned reproducibility manifest; synthetic experiments only",
+  "files": {
+    "EMAR_SB_adversarial.json": {
+      "sha256": "06cdd68c599478fcb02028c011b736353b163d4b28213bc08c06477cc50decfa",
+      "bytes": 1309
+    },
+    "EMAR_SB_adversarial.py": {
+      "sha256": "fc41b31fc175b033823555b66f37ab8222c887f1489f6e2de1d98b349f6527ad",
+      "bytes": 3207
+    },
+    "EMAR_SB_auditoria.json": {
+      "sha256": "828ead178c1d351fe1975c36389aa572e22bc86c01a01eaea33f22c737b2fb37",
+      "bytes": 95
+    },
+    "EMAR_SB_auditoria.log": {
+      "sha256": "fc40c4f3fc62715c5a33c21a1baed5ee1307cacb95b0e6eb7b215e7637635110",
+      "bytes": 953
+    },
+    "EMAR_SB_auditoria.py": {
+      "sha256": "b64589c683db5b104d440982dc3e0b1402a119f869f93bc036338966c7605927",
+      "bytes": 3667
+    },
+    "EMAR_SB_certificacao.json": {
+      "sha256": "42540ace59d0af2525d38e69f50d3f1e7f3c2dd1cd7f75b60b4bbde1966954c9",
+      "bytes": 144
+    },
+    "EMAR_SB_certificacao.log": {
+      "sha256": "832b67fd45732258dd7926596b891b05199e658b95235aeb36cffda670ba10a0",
+      "bytes": 2143
+    },
+    "EMAR_SB_certificacao.py": {
+      "sha256": "5888e95966c05f71cf20a4821f1371db54b4224e939bc1ea983f977da469cb3b",
+      "bytes": 11900
+    },
+    "EMAR_SB_novas_verificacoes.json": {
+      "sha256": "e0254e015d42dc14e34c4e4884bfce39807009dee8a0a2da379720e72cc5aa38",
+      "bytes": 117
+    },
+    "EMAR_SB_novas_verificacoes.log": {
+      "sha256": "12250687f00061b081a03ead6a83b2f77a67e31e0c01e91ef7085f2797519da2",
+      "bytes": 977
+    },
+    "EMAR_SB_novas_verificacoes.py": {
+      "sha256": "e327073a72c1d3d8dbaa9d8ae24ed417e587449423c69a497eceac1d66b9e510",
+      "bytes": 4919
+    },
+    "EMAR_SB_restricoes.py": {
+      "sha256": "cc46e328c1408beb29efb892222300793a365852681837ebca72e2d2f93a32ed",
+      "bytes": 4797
+    },
+    "EMAR_SB_resultado_lp.json": {
+      "sha256": "aa1aef709913fa217c90ad19bc2100f30b18db7f78c0c156c040e501a5736ac0",
+      "bytes": 130
+    },
+    "EMAR_SB_resultados.json": {
+      "sha256": "07f921e2e745b4101f0a70c03834c3abbce9c5bae826f5ec30a488b5747be326",
+      "bytes": 16107
+    },
+    "EMAR_SB_testes.log": {
+      "sha256": "35af93c12506e4f4233f2282372296faaa73e753b9b8d3b048510e0ce7043de6",
+      "bytes": 6041
+    },
+    "EMAR_SB_validacao.py": {
+      "sha256": "d9ad2e90e5ef568c2d0d77e98ee99a847e95112a016c962adc02a8ecf79aeec7",
+      "bytes": 41090
+    },
+    "EMAR_SB_verificacao_lp.py": {
+      "sha256": "b4ec031b50b8ca5228e15e5c6af14d21db43274d21b4c42e4ba9eabf89967d2c",
+      "bytes": 1370
+    }
+  }
+}

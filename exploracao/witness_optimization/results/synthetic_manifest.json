@@ -1,0 +1,6 @@
+{
+  "result": "results/synthetic_screening.json",
+  "result_sha256": "3ad6e6c16ecd1cc2a98b7b1493659e968cfba0b508b8b3ba74fd076b59a6f560",
+  "script": "run_synthetic_screening.py",
+  "script_sha256": "498c633129fea8eea88b35d2a6d883167195f6d3453d03f20631cd907ab629aa"
+}

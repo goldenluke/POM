@@ -1,0 +1,11 @@
+{
+  "code_sha256": {
+    "pom_clinical_audit/src/pom_audit/finite_solver.py": "2620ff5092e78badc15fe337ca9eab59f84498007002bfc6b12469d5bb8282fb",
+    "pom_clinical_audit/src/pom_audit/general_kernel.py": "e466b8c184c0b858941b7701adb3ea40e6ca1ee26307a4035b3f3b1fc83c75bb",
+    "witness_optimization/external_benchmark.py": "f391156b7fa36bb3f0a94203a278a6e7df283cbe6cd938776d78fe163e4b798c",
+    "witness_optimization/run_external_benchmark.py": "666d486bda71d36eb1ba99de129800823c83d61e767607ebbc9c7ab991f112a9"
+  },
+  "result": "results/external_benchmark.json",
+  "result_sha256": "663bb186fca37b2abba4f40a2f09421cd76c6ae078e283404e2704ef481e963a",
+  "status": "external_benchmark_artifacts_hashed"
+}

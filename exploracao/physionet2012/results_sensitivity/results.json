@@ -1,0 +1,3761 @@
+{
+  "dataset": "PhysioNet/CinC Challenge 2012 — set A",
+  "target": "In-hospital_death",
+  "protocol": {
+    "input_window_hours": 24.0,
+    "block_size": 8,
+    "n_blocks": 20,
+    "seed": 20261210,
+    "parameters": [
+      "HR",
+      "NISysABP",
+      "RespRate",
+      "Temp",
+      "Creatinine",
+      "BUN",
+      "Urine"
+    ],
+    "quantization": {
+      "HR": 5.0,
+      "NISysABP": 10.0,
+      "RespRate": 2.0,
+      "Temp": 0.5,
+      "Creatinine": 0.1,
+      "BUN": 5.0,
+      "Urine": 100.0
+    },
+    "stochastic_kernel": "seleção uniforme entre observações reais válidas na janela",
+    "deterministic_control": "última observação real válida na janela"
+  },
+  "records_available": 4000,
+  "records_eligible": 3994,
+  "modes": {
+    "uniform_observation": {
+      "summary": {
+        "blocks": 20,
+        "status_counts": {
+          "collective_excess_certified": 19,
+          "no_collective_excess_certified": 1,
+          "inconclusive_between_bounds": 0
+        },
+        "certified_collective_fraction": 0.95,
+        "exactly_classified_fraction": 1.0,
+        "global_optimal_fraction": 0.2,
+        "delta_lower_median": 0.030830243390375208,
+        "delta_lower_mean": 0.03440789409899815,
+        "delta_lower_min": 0.0,
+        "delta_lower_max": 0.11175036953100367
+      },
+      "blocks": [
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 73,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132551,
+            135104,
+            135643,
+            137432,
+            137569,
+            138268,
+            139644,
+            141206
+          ],
+          "outcomes": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.31686163675356144,
+            "upper": 0.31686163675356155,
+            "lower_exact": "4185338483385390188678488819740519252058621777398800302537403/13208725821991917622597930276076093806989774137985405177456176",
+            "upper_exact": "3104613476619035094399507061135342577/9798009971884484473698022392426685973",
+            "gap_exact": "1016699343073176300999130499513234747187873667396959920084931753465587907677217/11303976532427713586733438312238119984259120582783015452600293686349524838163065011322833271152",
+            "optimal": false,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.26473099914602904,
+            "upper": 0.26473099914602904,
+            "lower_exact": "310/1171",
+            "upper_exact": "310/1171",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            132551,
+            135643
+          ],
+          "pair_max_lower": {
+            "lower": 0.26473099914602904,
+            "upper": 0.26473099914602904,
+            "lower_exact": "310/1171",
+            "upper_exact": "310/1171",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            132551,
+            135643
+          ],
+          "delta_lower_exact": "806326359226797447937152022332558963993816118558519549259884353/15467417937552535536062176353285105847985025515580909462801182096",
+          "delta_upper_exact": "598119289836699908695435826937213506037/11473469677076731318700384221531649274383",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 73
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 65,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132551,
+            133671,
+            135474,
+            135739,
+            136327,
+            136883,
+            138171,
+            140870
+          ],
+          "outcomes": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.28017728983921514,
+            "upper": 0.28017728983921525,
+            "lower_exact": "1073686854830669284190371138062152010435859415093538983054/3832169464722940328607100592198372559659486910942235827613",
+            "upper_exact": "3810057802755165288385369887087204559992140585917/13598738873309950594494059184320178747041538763210",
+            "gap_exact": "545696732614007800385518239868747204377529107560451099289842115677274215767294423845554683/7444667409862747717897375526735052482577966418785283273529623036842781270451355161354194604706027826645390",
+            "optimal": false,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.1926040061633282,
+            "upper": 0.1926040061633282,
+            "lower_exact": "125/649",
+            "upper_exact": "125/649",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            132551,
+            136327
+          ],
+          "pair_max_lower": {
+            "lower": 0.1926040061633282,
+            "upper": 0.1926040061633282,
+            "lower_exact": "125/649",
+            "upper_exact": "125/649",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            132551,
+            136327
+          ],
+          "delta_lower_exact": "217801585694736824363663294577540084815436896527927321550421/2487077982605188273266008284336743791219007005201511052120837",
+          "delta_upper_exact": "772885154824358447850347658679573416054706894858883/8825581528778157935826644410623796006829958657323290",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 65
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 73,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132551,
+            133923,
+            134268,
+            139110,
+            139401,
+            139742,
+            139958,
+            142362
+          ],
+          "outcomes": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.3178962949257597,
+            "upper": 0.31789629492575977,
+            "lower_exact": "148578723727617523832768466760493/467381111699700758409598326918652",
+            "upper_exact": "492747576967000544660072994211505314375196198887/1550026171528909505427883057945131454463054869272",
+            "gap_exact": "798197012109681886894816524742753028089756330188089135350243639/13931787600246399635362473853848704668532297761349453206973706007333736931508872",
+            "optimal": false,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.3067484662576687,
+            "upper": 0.3067484662576687,
+            "lower_exact": "50/163",
+            "upper_exact": "50/163",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            132551,
+            139958
+          ],
+          "pair_max_lower": {
+            "lower": 0.3067484662576687,
+            "upper": 0.3067484662576687,
+            "lower_exact": "50/163",
+            "upper_exact": "50/163",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            132551,
+            139958
+          ],
+          "delta_lower_exact": "849276382616618464261343736027759/76183121207051223620764527287740276",
+          "delta_upper_exact": "2816546469175613508197745159218793520004236954981/252654265959212249384744938445056427077477943691336",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 73
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 85,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            133172,
+            137745,
+            138205,
+            138292,
+            138496,
+            139319,
+            140578,
+            141342
+          ],
+          "outcomes": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "outcome_prevalence": 0.25,
+          "global": {
+            "lower": 0.3198428550801366,
+            "upper": 0.3198428550801367,
+            "lower_exact": "63229532821297070147669600294504511354154185729382339962163529450905470049068193317859545260731128561218302468857511397053314426917/197689370942661548423008504265667426282141384334187090650349359952015514621153654245505784320883380588429435126486037466089764474120",
+            "upper_exact": "53922242891213048548364384481506057/168589799755579389689317624023620496",
+            "gap_exact": "19563316600826320618126687839074250840611076805214808538961272110697422681987609163328833410198058028594986043300567135783615730832396732926526574131/198383401553748602491578005795296505853055019809693410535419432741117916801299833234163478494474029092018608159148402262096365089377463668910094480497805406439842640",
+            "optimal": false,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.20809248554913296,
+            "upper": 0.20809248554913296,
+            "lower_exact": "36/173",
+            "upper_exact": "36/173",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            133172,
+            140578
+          ],
+          "pair_max_lower": {
+            "lower": 0.20809248554913296,
+            "upper": 0.20809248554913296,
+            "lower_exact": "36/173",
+            "upper_exact": "36/173",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            133172,
+            140578
+          ],
+          "delta_lower_exact": "3821891824148577392318534697385253118111584295152409550041713636734087792127265891151493094554683539907306662558852122910991874788321/34200261173080447877180471237960464746810459489814366682510439271698684029459582184472500687512824841798292276882084481633529254022760",
+          "delta_upper_exact": "3259315228978999370051604050450210005/29166035357715234416251948956086345808",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 85
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 64,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            133219,
+            133640,
+            135081,
+            136033,
+            136539,
+            137405,
+            137487,
+            142475
+          ],
+          "outcomes": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.25,
+          "global": {
+            "lower": 0.25925925925925924,
+            "upper": 0.25925925925925924,
+            "lower_exact": "7/27",
+            "upper_exact": "7/27",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.25925925925925924,
+            "upper": 0.25925925925925924,
+            "lower_exact": "7/27",
+            "upper_exact": "7/27",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            133640,
+            136539
+          ],
+          "pair_max_lower": {
+            "lower": 0.25925925925925924,
+            "upper": 0.25925925925925924,
+            "lower_exact": "7/27",
+            "upper_exact": "7/27",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            133640,
+            136539
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 64
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 75,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132597,
+            135415,
+            135898,
+            136547,
+            136565,
+            137001,
+            138404,
+            141881
+          ],
+          "outcomes": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.228337329997189,
+            "upper": 0.2283373299971891,
+            "lower_exact": "314606859051609808020371274150933378468084160548020300645193856917707827640666149860089329349480207652039142143283517099/1377816141826143052222251633984809521728609710921249221047352746794899465004991977370225745022533423293248378980646659860",
+            "upper_exact": "52926934693278572174122511137613897/231792737061128463305477758274103856",
+            "gap_exact": "269858022248956540446784342008421845394943968663065375918182443552222366955294115137425367016487080566345509354255005787346548720905328703/3471388855227018040167869161559359945256352462972770910798033619426181327729289591142254951569650251745952398982487140565451993967689800745282529577678480",
+            "optimal": false,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.2241112828438949,
+            "upper": 0.2241112828438949,
+            "lower_exact": "145/647",
+            "upper_exact": "145/647",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            135415,
+            136565
+          ],
+          "pair_max_lower": {
+            "lower": 0.2241112828438949,
+            "upper": 0.2241112828438949,
+            "lower_exact": "145/647",
+            "upper_exact": "145/647",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            135415,
+            136565
+          ],
+          "delta_lower_exact": "3767297241600803216953727447856515218202043790987997465574277140496542057787162240795063060846347973348310014510669883353/891447043761514554787796807188171760558410482966048246017637227176299953858229809358536057029579124870731701200478388929420",
+          "delta_upper_exact": "633779872687609017362989756291132239/149969900878550115758644109603345194832",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 75
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 70,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132878,
+            135907,
+            136188,
+            136726,
+            136856,
+            138506,
+            140803,
+            142290
+          ],
+          "outcomes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.19563623028969562,
+            "upper": 0.19563623028969562,
+            "lower_exact": "1067/5454",
+            "upper_exact": "1067/5454",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "active_exact_repair"
+          },
+          "pair_max_upper": {
+            "lower": 0.19518072289156627,
+            "upper": 0.19518072289156627,
+            "lower_exact": "81/415",
+            "upper_exact": "81/415",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            138506,
+            142290
+          ],
+          "pair_max_lower": {
+            "lower": 0.19518072289156627,
+            "upper": 0.19518072289156627,
+            "lower_exact": "81/415",
+            "upper_exact": "81/415",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            138506,
+            142290
+          ],
+          "delta_lower_exact": "1031/2263410",
+          "delta_upper_exact": "1031/2263410",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 70
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 66,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            133767,
+            134608,
+            134855,
+            136472,
+            137436,
+            138691,
+            140998,
+            142160
+          ],
+          "outcomes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.29785961884867473,
+            "upper": 0.2978596188486748,
+            "lower_exact": "32038828154416234781397451088110801/107563516928735861083289130395981400",
+            "upper_exact": "679956250554707147394193953229966393/2282807764217792599415136542700344700",
+            "gap_exact": "479626465157283853316635529911917951563883751921403/8615678301455796362817589650283250326066307012282498601149237711880",
+            "optimal": false,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.27045555064130916,
+            "upper": 0.27045555064130916,
+            "lower_exact": "1223/4522",
+            "upper_exact": "1223/4522",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            138691,
+            142160
+          ],
+          "pair_max_lower": {
+            "lower": 0.27045555064130916,
+            "upper": 0.27045555064130916,
+            "lower_exact": "1223/4522",
+            "upper_exact": "1223/4522",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            138691,
+            142160
+          ],
+          "delta_lower_exact": "350773676590164620437280719635573419/12800058514519567468911406517121786600",
+          "delta_upper_exact": "7444428141316457142942975389036485817/271654123941917319330401248581341019300",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 66
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 79,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132551,
+            133605,
+            134079,
+            135291,
+            135313,
+            136151,
+            141352,
+            141663
+          ],
+          "outcomes": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.3406602475928473,
+            "upper": 0.34066024759284735,
+            "lower_exact": "133099338567451215929/390709921418626506350",
+            "upper_exact": "722797139756278083317732572644827618/2121753697015319999558189519721237575",
+            "gap_exact": "220243971091294423296387470448503192337/6631921761844287602670560767965128776980541495364768810",
+            "optimal": false,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.31645569620253167,
+            "upper": 0.31645569620253167,
+            "lower_exact": "25/79",
+            "upper_exact": "25/79",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            132551,
+            141663
+          ],
+          "pair_max_lower": {
+            "lower": 0.31645569620253167,
+            "upper": 0.31645569620253167,
+            "lower_exact": "25/79",
+            "upper_exact": "25/79",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            132551,
+            141663
+          ],
+          "delta_lower_exact": "747099711362983399641/30866083792071494001650",
+          "delta_upper_exact": "51356096396999602444887787922916993/2121753697015319999558189519721237575",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 79
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 65,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132694,
+            134414,
+            134587,
+            136622,
+            136840,
+            137037,
+            137339,
+            137448
+          ],
+          "outcomes": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.25,
+          "global": {
+            "lower": 0.3354594408843576,
+            "upper": 0.33545944088435764,
+            "lower_exact": "14024084075994246609638671882761519332197312218775729321391057381124816153950618664851789200265438410233489411054453329853909808233908272525506884415198730843207338357273547166552445699565003309849448485348371297038545040469936419903247619264279278391986724317449015337839274586823768331437/41805602605856451579609377024041422366663666113736686816235734582022815200028545298894237325082855003104196125365993872484890931839834021193544498000254498344956375960050148885424573302387736518823364750243295688288559021137944533759343630506938330951389392761232563922640198949857035234400",
+            "upper_exact": "8365061566292435503283981064168526321254342592645702610581/24936133990565223851700538121746883258901168002493236943000",
+            "gap_exact": "163189675112847325913271761210263793528355173592388390102617015194799110133548742326546221266304578151790640555520669694657194031055952813825745502305050097424328835810678260554012100941607496655216905241349853462248235832335044439728202439098739154643206050733037415901780210658676153132407037338171411567277076181880283/2454314881856281387511818228461763227907092103385017424313720120980229595298949191872805971484382768728671663914640460280859104398554044235068597340559826531035415280310856869382429446268483742792282056290666172440642800673631542649786731247331329455839778684814256843608005063852757843241804556601056921635440605010080682962922958284000",
+            "optimal": false,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.2753623188405797,
+            "upper": 0.2753623188405797,
+            "lower_exact": "19/69",
+            "upper_exact": "19/69",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            136622,
+            137339
+          ],
+          "pair_max_lower": {
+            "lower": 0.2753623188405797,
+            "upper": 0.2753623188405797,
+            "lower_exact": "19/69",
+            "upper_exact": "19/69",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            136622,
+            137339
+          ],
+          "delta_lower_exact": "57785117244110145350830065484585936318334962311509424555834667413059608607350109065260981880580335082377014326934465394235616354394274800527543187547958986542378401136973975223017286841539411507322671744805000472725662130268222277298852249867813973656895171813521114593582055481185448471851/961528859934698386331015671552952714433264320615943796773421895386524749600656541874567458476905665071396510883417859067152491432316182487451523454005853461933996647081153424364765185954917939932937389255595800830636857486172724276464903501659581611881956033508348970220724575846711810391200",
+          "delta_upper_exact": "1498589887730997051366441581368659916629383287611333017581/24936133990565223851700538121746883258901168002493236943000",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 65
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 78,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132721,
+            133585,
+            133901,
+            134058,
+            135298,
+            137642,
+            137692,
+            140170
+          ],
+          "outcomes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "outcome_prevalence": 0.25,
+          "global": {
+            "lower": 0.2699606940595651,
+            "upper": 0.26996069405956513,
+            "lower_exact": "10391075625882851270306769275448788321676691083297433951428902175472670286349694382701036232535588429359696396558922665659516966084383154457769487589843105270864496204692830724266094888777501342804945345188532199318097839873885912729800048629616420799045845723311915603637062689651157996675188881732868700995096659433910488020814033/38491068716804111772927492206907439816170697078021108317175775203399598551047597056804573250111727562339954426859500113988157661397694874553460226217878169761312324818161703227915012154664253774563097520596848701093341328236007697839609154230525620545838477853857927490016709559687879723828431317898158536508693471769640734230619400",
+            "upper_exact": "1277973346419955121444024953820010424327169489/4733923769428368295923717016787542818137155600",
+            "gap_exact": "10293750403351611110141727080055512341425908462440169134162392209988255373319343494130720961293372583753980558035172407638126081683778511326287628310462658876594128829279344197764887518674105887921458703860201353178700055480982048164492726800333840355288636908933830286685266474796479059176321272748490573814406809427815692768070542517635736028596857577/187757629533359356323722274561106342778450242042359649767682473677165020064537599462958481983921011135489697224148649769620214168778417230989326254573879036720760662763109049158177537189104970004080786342631582489494986580607292924730269305139744298105956941459297838006674131700986762886706155499076150502133253665512957840626814229485419135458136077732712303963519600",
+            "optimal": false,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.22151898734177214,
+            "upper": 0.22151898734177214,
+            "lower_exact": "35/158",
+            "upper_exact": "35/158",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            132721,
+            137642
+          ],
+          "pair_max_lower": {
+            "lower": 0.22151898734177214,
+            "upper": 0.22151898734177214,
+            "lower_exact": "35/158",
+            "upper_exact": "35/158",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            132721,
+            137642
+          ],
+          "delta_lower_exact": "147301271900673294328003659139574080629471396715127886612307205802847977978292907739301830493356253578466812858113638592309081246206608897478235560784737345575329515852903820728508783506798165026736475659449191476996256105906852393461043642705498883572448449699127601612035535187903586570342373593678852989710500339310215704608469107/3040794428627524830061271884345687745477485069163667557056886241068568285532760167487561286758826477424856399721900509005064455250417895089723357871212375411143673660634774555005285960218476048190484704127151047386373964930644608129329123184211524023121239750454776271711320055215342498182446074113954524384186784269801618004218932600",
+          "delta_upper_exact": "18116228402180009415412923557998824204446166631/373979977784841095377973644326215882632835292400",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 78
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 85,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            133086,
+            133147,
+            133740,
+            135951,
+            137436,
+            137761,
+            140861,
+            142457
+          ],
+          "outcomes": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.2971708923636654,
+            "upper": 0.29717089236366545,
+            "lower_exact": "41949014864747645134421495018322616297468005789676878653727461430460143697328418796683783592923124572381174808479156869839001/141161250791050512366115728123243535895776133658572814540340403837385111232974779205104769312954554375849721410791994185028080",
+            "upper_exact": "812811522620812044598234388607455284529609009/2735165332498739325715756502575227268300612080",
+            "gap_exact": "6192171975679434537122170808805007173746843105787802180591079818004169214898422502147237916458741923063985102884354421137767626436048368561319255349/98110302349935356440416724977222084437054496437920665528660923790573059105489116226730783338308415581761609682603958903624118574995754516693341997840214054367233490",
+            "optimal": false,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.24372759856630824,
+            "upper": 0.24372759856630824,
+            "lower_exact": "68/279",
+            "upper_exact": "68/279",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            133086,
+            133147
+          ],
+          "pair_max_lower": {
+            "lower": 0.24372759856630824,
+            "upper": 0.24372759856630824,
+            "lower_exact": "68/279",
+            "upper_exact": "68/279",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            133086,
+            133147
+          ],
+          "delta_lower_exact": "2104810093473158151607727597731449506080796526536897755646814278156192527712343858327651309144642058136566715631829162103171839/39383988970703092950146288146384946514921541290741815256754972670630446033999963398224230638314320670862072273610966377622834320",
+          "delta_upper_exact": "4531463577921365143803994694040507793257699119/84790125307460919097188451579832045317318974480",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 85
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 66,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            133487,
+            133981,
+            134696,
+            136083,
+            138293,
+            139055,
+            139289,
+            142310
+          ],
+          "outcomes": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.25,
+          "global": {
+            "lower": 0.31588785046728973,
+            "upper": 0.31588785046728973,
+            "lower_exact": "169/535",
+            "upper_exact": "169/535",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "active_exact_repair"
+          },
+          "pair_max_upper": {
+            "lower": 0.30501089324618735,
+            "upper": 0.30501089324618735,
+            "lower_exact": "140/459",
+            "upper_exact": "140/459",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            133981,
+            139055
+          ],
+          "pair_max_lower": {
+            "lower": 0.30501089324618735,
+            "upper": 0.30501089324618735,
+            "lower_exact": "140/459",
+            "upper_exact": "140/459",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            133981,
+            139055
+          ],
+          "delta_lower_exact": "2671/245565",
+          "delta_upper_exact": "2671/245565",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 66
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 71,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132551,
+            132710,
+            135075,
+            137193,
+            140170,
+            140781,
+            141185,
+            141909
+          ],
+          "outcomes": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.2869121250346524,
+            "upper": 0.28691212503465247,
+            "lower_exact": "7805877258960119807855136931538179858186636146983513104314790040464219977455826775259623198530193788217465689415979688840566988609264969314111691342105499267598724085731236527083482591570068619546/27206508815259547626269807277816965640329373865596985061572847957748380677970669095374633335120497539195270080019269042631842382723495716407109349227402258730895225036547830300336722967365444992175",
+            "upper_exact": "1577333706335655001624519342360516707/5497619545166133986649733278438248380",
+            "gap_exact": "45722211715682179348431197178174389660092229587153046625872762479359537533671408456601579983539001990431984793113115502454341080645248550242659470441174191290738815395217750028013060695901185597399343456568491632243/695679230783747018838788038944262917884373789317027961175217865030066305869253833479244952161990073022285418527429120276601053525634641308247056463763996661326476129333895562984907167110626811079896987416699960247447656909068867100",
+            "optimal": false,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.24444444444444444,
+            "upper": 0.24444444444444444,
+            "lower_exact": "11/45",
+            "upper_exact": "11/45",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            132551,
+            132710
+          ],
+          "pair_max_lower": {
+            "lower": 0.24444444444444444,
+            "upper": 0.24444444444444444,
+            "lower_exact": "11/45",
+            "upper_exact": "11/45",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            132551,
+            132710
+          ],
+          "delta_lower_exact": "128377480704568808554353782378349312530309911339978404979911664902858546982308258858177968512427771700340704058042287725617896981378940095448946342946475607412580514705875334358154972789217760409/3022945423917727514029978586424107293369930429510776117952538661972042297552296566152737037235610837688363342224363226959093598080388412934123261025266917636766136115171981144481858107485049443575",
+          "delta_upper_exact": "2101240357655400243991260868680503927/49478575906495205879847599505944235420",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 71
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 73,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132551,
+            133743,
+            134010,
+            134044,
+            134933,
+            137675,
+            139717,
+            141693
+          ],
+          "outcomes": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.3189054826038245,
+            "upper": 0.3189054826038247,
+            "lower_exact": "13722194035364728337878567927866732328617880135025253355026864436402659552056473228542423465521011055124191788186047762039038018049651227797054054009581125626339187079209673424136302785294530798457237247765195770040115042622138915555682122939549596634955830127138974281516202972499734149256410961799937697031/43029031433779947370006115163465331038961003761497808325101670657555584571025887078983411118293953720238367794266405844920357846805057385800217681257741955375042885483687725376626146202515299452179602460817893046892507112627590457276376861951683883088473452106350802607125627616277707449021193805814935032800",
+            "upper_exact": "122812718295569859700513941279835586403561235621/385106951730082801099869234917951263667309113642",
+            "gap_exact": "8217311009486401527555194301158390691223001561637032634141575102971084428749465718020272292830586552143251650845945813074116193584168684478741384069011855727803678632041891087754952445671542168449094044792877181392284954006796701039168873705397124476596593943091200229061661859307954657802253261114408780209334516376098678256816959/52929404263648296737406402340075341939377906277203114288785383313938708651820386110830126775494614397799280180149958088217142375800787617901226015077291864473364440649896441812909396987625534710873655652430163327019285058573906970519910363826145115151347011714865420979280437163723763643180774710894593322880414709715034003231394130069582855040800",
+            "optimal": false,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.2846832397754611,
+            "upper": 0.2846832397754611,
+            "lower_exact": "355/1247",
+            "upper_exact": "355/1247",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            132551,
+            134010
+          ],
+          "pair_max_lower": {
+            "lower": 0.2846832397754611,
+            "upper": 0.2846832397754611,
+            "lower_exact": "355/1247",
+            "upper_exact": "355/1247",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            132551,
+            134010
+          ],
+          "delta_lower_exact": "42703948909486858627497751698130760347798609140576022751335043459578696248842609371006770104891795698959223090777383356184962160281853700089514616359285337160575393978263261655713666776031362794242231962159234734725196120163084078251670263087687639706554527227622465198165286114618193946981876006981869105899/1247841911579618473730177339740494600129869109083436441427948449069111952559750725290518922430524657886912666033725769502690377557346664188206312756474516705876243679026944035922158239872943684113208471363718898359882706266200123261014928996598832609565730111084173275606643200872053516021614620368633115951200",
+          "delta_upper_exact": "566706615530904160554734702761457849770556050913/16559598924393560447294377101471904337694291886606",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 73
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 76,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132584,
+            134590,
+            137304,
+            139018,
+            139547,
+            139914,
+            142213,
+            142640
+          ],
+          "outcomes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.25103697663700497,
+            "upper": 0.251036976637005,
+            "lower_exact": "3413930632421521760231593148689463/13599313846732646096201956097982351",
+            "upper_exact": "8306705161153/33089568207971",
+            "gap_exact": "106025273444885169921268797530/3718970438950945213545820738102633701387235701",
+            "optimal": false,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.24272930648769575,
+            "upper": 0.24272930648769575,
+            "lower_exact": "217/894",
+            "upper_exact": "217/894",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            137304,
+            139914
+          ],
+          "pair_max_lower": {
+            "lower": 0.24272930648769575,
+            "upper": 0.24272930648769575,
+            "lower_exact": "217/894",
+            "upper_exact": "217/894",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            137304,
+            139914
+          ],
+          "delta_lower_exact": "33667626881285416923739933888736585/4052595526326328536668182917198740598",
+          "delta_upper_exact": "245758112941075/29582073977926074",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 76
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 79,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            134794,
+            134908,
+            135638,
+            137642,
+            139354,
+            139729,
+            140505,
+            142315
+          ],
+          "outcomes": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.25,
+          "global": {
+            "lower": 0.2549211874586325,
+            "upper": 0.2549211874586327,
+            "lower_exact": "4224146699721534881093866242960561334817451110587341097911180774547407882771861224281103133011888380899856104063129389841645138124281019901135511139747357403/16570402569645218258945194977484539201612976581496438856571291289698039624712876239398577014695310900832365641680435843241858245464975642770375512074827385940",
+            "upper_exact": "794657976997670923202847264411331284735876262507/3117269242779688183909581257379422392063788046352",
+            "gap_exact": "2544931365815278963197387970896529843855766653286557252108219232451792750260166090568180941590232391079113158716301341290793144394264276856655373493085953069457667742807688518444318019767/14460920008631732591591261604295058398866871729660809571948789546445464478548161408529703448357354141316372256565860842607066557618810613305028600710045921408824516519385543786274614556869203098191409040",
+            "optimal": false,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.21398801771294607,
+            "upper": 0.21398801771294607,
+            "lower_exact": "1643/7678",
+            "upper_exact": "1643/7678",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            134908,
+            135638
+          ],
+          "pair_max_lower": {
+            "lower": 0.21398801771294607,
+            "upper": 0.21398801771294607,
+            "lower_exact": "1643/7678",
+            "upper_exact": "1643/7678",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            134908,
+            135638
+          ],
+          "delta_lower_exact": "236719406297038691708715893883822364567194050167770723109791563545505391841777037213565810005494689930978109896170516579899012419057940442235976736001764320037/5783070496806181172371873047142104181362928826942257160943380660104615829024793807550103378128663504390495608946472109291408527667276499326861053714114757693060",
+          "delta_upper_exact": "489855290750544831094009645137905307020627091686205/11967196623031222938028882447079602563132882309945328",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 79
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 86,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132721,
+            135498,
+            135672,
+            135906,
+            136398,
+            136641,
+            136709,
+            138247
+          ],
+          "outcomes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.18484848484848485,
+            "upper": 0.18484848484848485,
+            "lower_exact": "61/330",
+            "upper_exact": "61/330",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "active_exact_repair"
+          },
+          "pair_max_upper": {
+            "lower": 0.1782006920415225,
+            "upper": 0.1782006920415225,
+            "lower_exact": "103/578",
+            "upper_exact": "103/578",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            135498,
+            138247
+          ],
+          "pair_max_lower": {
+            "lower": 0.1782006920415225,
+            "upper": 0.1782006920415225,
+            "lower_exact": "103/578",
+            "upper_exact": "103/578",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            135498,
+            138247
+          ],
+          "delta_lower_exact": "317/47685",
+          "delta_upper_exact": "317/47685",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 86
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 62,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132821,
+            133539,
+            134240,
+            134326,
+            135561,
+            136203,
+            138166,
+            140229
+          ],
+          "outcomes": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "outcome_prevalence": 0.375,
+          "global": {
+            "lower": 0.3147254330291135,
+            "upper": 0.31472543302911365,
+            "lower_exact": "22377189946319273092325461123600641507958479028651138565980243245443992922528632101953285433335797146012862711016842150738927403946399048148093730227375892917200884383521201928291/71100672516190593397451829910224398806828051551529691082421395994315409949285040221642782094754647744200308388886151884009497629766299890188437858494409272365359833241973982746880",
+            "upper_exact": "895894546767184212689143656045512171016815674139/2846590878101387987518798286711921526977701011408",
+            "gap_exact": "619248055942066948751732065556050079490460887311926071136690304840074033020534194112777184786990114091183372931325684462466097950901663735242508048502206866585774937800045253233143677430480260343715238484901/3907833754469072531901511888423319257634454176101011319139000046625968738175290888055875406239991588441305071880568331654783181297208472898241453909864461926373519954335576463467334836371233992934665862713791007663857701120",
+            "optimal": false,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.2783357245337159,
+            "upper": 0.2783357245337159,
+            "lower_exact": "194/697",
+            "upper_exact": "194/697",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            136203,
+            140229
+          ],
+          "pair_max_lower": {
+            "lower": 0.2783357245337159,
+            "upper": 0.2783357245337159,
+            "lower_exact": "194/697",
+            "upper_exact": "194/697",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            136203,
+            140229
+          ],
+          "delta_lower_exact": "106080642614326954485011258856830221324848110704299030029322277598663149225950516003690601214861702846829734243225030209834697669175173991921434436503858736729953456845372064183771/2915127573163814329295525026319200351079950113612717334379277235766931807920686649087354065884940557512212643944332227244389402820418295497725952198270780166979753162920933292622080",
+          "delta_upper_exact": "72199868745058126665686260641609206965046528661731/1984073842036667427300602405838209304303457604951376",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 62
+        },
+        {
+          "mode": "uniform_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 76,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            133009,
+            133079,
+            133653,
+            137581,
+            139111,
+            140366,
+            142069,
+            142560
+          ],
+          "outcomes": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.21397670549084857,
+            "upper": 0.21397670549084863,
+            "lower_exact": "1556456350472309379226072019056069/7273952306639642337875194808727680",
+            "upper_exact": "11316799996548379/52887999983869160",
+            "gap_exact": "1155682796412997837168842552267/16002695069726391145570228570486640283343726720",
+            "optimal": false,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.18653846153846154,
+            "upper": 0.18653846153846154,
+            "lower_exact": "97/520",
+            "upper_exact": "97/520",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            133079,
+            139111
+          ],
+          "pair_max_lower": {
+            "lower": 0.18653846153846154,
+            "upper": 0.18653846153846154,
+            "lower_exact": "97/520",
+            "upper_exact": "97/520",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            133079,
+            139111
+          ],
+          "delta_lower_exact": "199584477887606866199352987428021/7273952306639642337875194808727680",
+          "delta_upper_exact": "9432499997123107/343771999895149540",
+          "collective_status": "collective_excess_certified",
+          "decoder_state_count": 76
+        }
+      ]
+    },
+    "last_observation": {
+      "summary": {
+        "blocks": 20,
+        "status_counts": {
+          "collective_excess_certified": 0,
+          "no_collective_excess_certified": 20,
+          "inconclusive_between_bounds": 0
+        },
+        "certified_collective_fraction": 0.0,
+        "exactly_classified_fraction": 1.0,
+        "global_optimal_fraction": 1.0,
+        "delta_lower_median": 0.0,
+        "delta_lower_mean": 0.0,
+        "delta_lower_min": 0.0,
+        "delta_lower_max": 0.0
+      },
+      "blocks": [
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 8,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132551,
+            135104,
+            135643,
+            137432,
+            137569,
+            138268,
+            139644,
+            141206
+          ],
+          "outcomes": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            132551,
+            135104
+          ],
+          "pair_max_lower": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            132551,
+            135104
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 8
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 7,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132551,
+            133671,
+            135474,
+            135739,
+            136327,
+            136883,
+            138171,
+            140870
+          ],
+          "outcomes": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            132551,
+            133671
+          ],
+          "pair_max_lower": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            132551,
+            133671
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 7
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 7,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132551,
+            133923,
+            134268,
+            139110,
+            139401,
+            139742,
+            139958,
+            142362
+          ],
+          "outcomes": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            132551,
+            133923
+          ],
+          "pair_max_lower": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            132551,
+            133923
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 7
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 7,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            133172,
+            137745,
+            138205,
+            138292,
+            138496,
+            139319,
+            140578,
+            141342
+          ],
+          "outcomes": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "outcome_prevalence": 0.25,
+          "global": {
+            "lower": 0.5,
+            "upper": 0.5,
+            "lower_exact": "1/2",
+            "upper_exact": "1/2",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "pair_bound"
+          },
+          "pair_max_upper": {
+            "lower": 0.5,
+            "upper": 0.5,
+            "lower_exact": "1/2",
+            "upper_exact": "1/2",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            137745,
+            138292
+          ],
+          "pair_max_lower": {
+            "lower": 0.5,
+            "upper": 0.5,
+            "lower_exact": "1/2",
+            "upper_exact": "1/2",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            137745,
+            138292
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 7
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 7,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            133219,
+            133640,
+            135081,
+            136033,
+            136539,
+            137405,
+            137487,
+            142475
+          ],
+          "outcomes": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.25,
+          "global": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            133219,
+            133640
+          ],
+          "pair_max_lower": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            133219,
+            133640
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 7
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 4,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132597,
+            135415,
+            135898,
+            136547,
+            136565,
+            137001,
+            138404,
+            141881
+          ],
+          "outcomes": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.5,
+            "upper": 0.5,
+            "lower_exact": "1/2",
+            "upper_exact": "1/2",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "pair_bound"
+          },
+          "pair_max_upper": {
+            "lower": 0.5,
+            "upper": 0.5,
+            "lower_exact": "1/2",
+            "upper_exact": "1/2",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            135415,
+            136565
+          ],
+          "pair_max_lower": {
+            "lower": 0.5,
+            "upper": 0.5,
+            "lower_exact": "1/2",
+            "upper_exact": "1/2",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            135415,
+            136565
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 4
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 7,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132878,
+            135907,
+            136188,
+            136726,
+            136856,
+            138506,
+            140803,
+            142290
+          ],
+          "outcomes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            132878,
+            135907
+          ],
+          "pair_max_lower": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            132878,
+            135907
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 7
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 6,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            133767,
+            134608,
+            134855,
+            136472,
+            137436,
+            138691,
+            140998,
+            142160
+          ],
+          "outcomes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            133767,
+            134608
+          ],
+          "pair_max_lower": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            133767,
+            134608
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 6
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 7,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132551,
+            133605,
+            134079,
+            135291,
+            135313,
+            136151,
+            141352,
+            141663
+          ],
+          "outcomes": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            132551,
+            133605
+          ],
+          "pair_max_lower": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            132551,
+            133605
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 7
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 7,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132694,
+            134414,
+            134587,
+            136622,
+            136840,
+            137037,
+            137339,
+            137448
+          ],
+          "outcomes": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.25,
+          "global": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            132694,
+            134414
+          ],
+          "pair_max_lower": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            132694,
+            134414
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 7
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 7,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132721,
+            133585,
+            133901,
+            134058,
+            135298,
+            137642,
+            137692,
+            140170
+          ],
+          "outcomes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "outcome_prevalence": 0.25,
+          "global": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            132721,
+            133585
+          ],
+          "pair_max_lower": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            132721,
+            133585
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 7
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 7,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            133086,
+            133147,
+            133740,
+            135951,
+            137436,
+            137761,
+            140861,
+            142457
+          ],
+          "outcomes": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.5,
+            "upper": 0.5,
+            "lower_exact": "1/2",
+            "upper_exact": "1/2",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "pair_bound"
+          },
+          "pair_max_upper": {
+            "lower": 0.5,
+            "upper": 0.5,
+            "lower_exact": "1/2",
+            "upper_exact": "1/2",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            133086,
+            137761
+          ],
+          "pair_max_lower": {
+            "lower": 0.5,
+            "upper": 0.5,
+            "lower_exact": "1/2",
+            "upper_exact": "1/2",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            133086,
+            137761
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 7
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 8,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            133487,
+            133981,
+            134696,
+            136083,
+            138293,
+            139055,
+            139289,
+            142310
+          ],
+          "outcomes": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.25,
+          "global": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            133487,
+            133981
+          ],
+          "pair_max_lower": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            133487,
+            133981
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 8
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 5,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132551,
+            132710,
+            135075,
+            137193,
+            140170,
+            140781,
+            141185,
+            141909
+          ],
+          "outcomes": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.5,
+            "upper": 0.5,
+            "lower_exact": "1/2",
+            "upper_exact": "1/2",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "pair_bound"
+          },
+          "pair_max_upper": {
+            "lower": 0.5,
+            "upper": 0.5,
+            "lower_exact": "1/2",
+            "upper_exact": "1/2",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            132551,
+            141185
+          ],
+          "pair_max_lower": {
+            "lower": 0.5,
+            "upper": 0.5,
+            "lower_exact": "1/2",
+            "upper_exact": "1/2",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            132551,
+            141185
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 5
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 8,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132551,
+            133743,
+            134010,
+            134044,
+            134933,
+            137675,
+            139717,
+            141693
+          ],
+          "outcomes": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            132551,
+            133743
+          ],
+          "pair_max_lower": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            132551,
+            133743
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 8
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 7,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132584,
+            134590,
+            137304,
+            139018,
+            139547,
+            139914,
+            142213,
+            142640
+          ],
+          "outcomes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            132584,
+            134590
+          ],
+          "pair_max_lower": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            132584,
+            134590
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 7
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 7,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            134794,
+            134908,
+            135638,
+            137642,
+            139354,
+            139729,
+            140505,
+            142315
+          ],
+          "outcomes": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.25,
+          "global": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            134794,
+            134908
+          ],
+          "pair_max_lower": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            134794,
+            134908
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 7
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 7,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132721,
+            135498,
+            135672,
+            135906,
+            136398,
+            136641,
+            136709,
+            138247
+          ],
+          "outcomes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "sparse_normalized"
+          },
+          "pair_max_upper": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            132721,
+            135498
+          ],
+          "pair_max_lower": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "lower_exact": "0",
+            "upper_exact": "0",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            132721,
+            135498
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 7
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 7,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            132821,
+            133539,
+            134240,
+            134326,
+            135561,
+            136203,
+            138166,
+            140229
+          ],
+          "outcomes": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "outcome_prevalence": 0.375,
+          "global": {
+            "lower": 0.5,
+            "upper": 0.5,
+            "lower_exact": "1/2",
+            "upper_exact": "1/2",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "pair_bound"
+          },
+          "pair_max_upper": {
+            "lower": 0.5,
+            "upper": 0.5,
+            "lower_exact": "1/2",
+            "upper_exact": "1/2",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            133539,
+            138166
+          ],
+          "pair_max_lower": {
+            "lower": 0.5,
+            "upper": 0.5,
+            "lower_exact": "1/2",
+            "upper_exact": "1/2",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            133539,
+            138166
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 7
+        },
+        {
+          "mode": "last_observation",
+          "input_hours": 24.0,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "histories": 8,
+          "skipped_without_observation": 0,
+          "states": 7,
+          "kernel_origin": "frequências dos estados quantizados realmente observados na janela",
+          "record_ids": [
+            133009,
+            133079,
+            133653,
+            137581,
+            139111,
+            140366,
+            142069,
+            142560
+          ],
+          "outcomes": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome_prevalence": 0.125,
+          "global": {
+            "lower": 0.5,
+            "upper": 0.5,
+            "lower_exact": "1/2",
+            "upper_exact": "1/2",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "pair_bound"
+          },
+          "pair_max_upper": {
+            "lower": 0.5,
+            "upper": 0.5,
+            "lower_exact": "1/2",
+            "upper_exact": "1/2",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_upper_record_ids": [
+            133079,
+            139111
+          ],
+          "pair_max_lower": {
+            "lower": 0.5,
+            "upper": 0.5,
+            "lower_exact": "1/2",
+            "upper_exact": "1/2",
+            "gap_exact": "0",
+            "optimal": true,
+            "method": "exact_pair"
+          },
+          "pair_max_lower_record_ids": [
+            133079,
+            139111
+          ],
+          "delta_lower_exact": "0",
+          "delta_upper_exact": "0",
+          "collective_status": "no_collective_excess_certified",
+          "decoder_state_count": 7
+        }
+      ]
+    }
+  },
+  "interpretation": "resultado por blocos amostrados; não é uma estimativa populacional nem uma validação clínica",
+  "sensitivity": {
+    "scenarios": {
+      "base_24h": {
+        "records_eligible": 3994,
+        "protocol": {
+          "input_window_hours": 24.0,
+          "block_size": 8,
+          "n_blocks": 20,
+          "seed": 20261210,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "stochastic_kernel": "seleção uniforme entre observações reais válidas na janela",
+          "deterministic_control": "última observação real válida na janela"
+        },
+        "modes": {
+          "uniform_observation": {
+            "blocks": 20,
+            "status_counts": {
+              "collective_excess_certified": 19,
+              "no_collective_excess_certified": 1,
+              "inconclusive_between_bounds": 0
+            },
+            "certified_collective_fraction": 0.95,
+            "exactly_classified_fraction": 1.0,
+            "global_optimal_fraction": 0.2,
+            "delta_lower_median": 0.030830243390375208,
+            "delta_lower_mean": 0.03440789409899815,
+            "delta_lower_min": 0.0,
+            "delta_lower_max": 0.11175036953100367
+          },
+          "last_observation": {
+            "blocks": 20,
+            "status_counts": {
+              "collective_excess_certified": 0,
+              "no_collective_excess_certified": 20,
+              "inconclusive_between_bounds": 0
+            },
+            "certified_collective_fraction": 0.0,
+            "exactly_classified_fraction": 1.0,
+            "global_optimal_fraction": 1.0,
+            "delta_lower_median": 0.0,
+            "delta_lower_mean": 0.0,
+            "delta_lower_min": 0.0,
+            "delta_lower_max": 0.0
+          }
+        }
+      },
+      "base_6h": {
+        "records_eligible": 3894,
+        "protocol": {
+          "input_window_hours": 6.0,
+          "block_size": 8,
+          "n_blocks": 20,
+          "seed": 20261211,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp",
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "stochastic_kernel": "seleção uniforme entre observações reais válidas na janela",
+          "deterministic_control": "última observação real válida na janela"
+        },
+        "modes": {
+          "uniform_observation": {
+            "blocks": 20,
+            "status_counts": {
+              "collective_excess_certified": 19,
+              "no_collective_excess_certified": 1,
+              "inconclusive_between_bounds": 0
+            },
+            "certified_collective_fraction": 0.95,
+            "exactly_classified_fraction": 1.0,
+            "global_optimal_fraction": 0.95,
+            "delta_lower_median": 0.032698771524784745,
+            "delta_lower_mean": 0.03358024061102497,
+            "delta_lower_min": 0.0,
+            "delta_lower_max": 0.08004570603800817
+          },
+          "last_observation": {
+            "blocks": 20,
+            "status_counts": {
+              "collective_excess_certified": 0,
+              "no_collective_excess_certified": 20,
+              "inconclusive_between_bounds": 0
+            },
+            "certified_collective_fraction": 0.0,
+            "exactly_classified_fraction": 1.0,
+            "global_optimal_fraction": 1.0,
+            "delta_lower_median": 0.0,
+            "delta_lower_mean": 0.0,
+            "delta_lower_min": 0.0,
+            "delta_lower_max": 0.0
+          }
+        }
+      },
+      "vitals_24h": {
+        "records_eligible": 3929,
+        "protocol": {
+          "input_window_hours": 24.0,
+          "block_size": 8,
+          "n_blocks": 20,
+          "seed": 20261212,
+          "parameters": [
+            "HR",
+            "NISysABP",
+            "RespRate",
+            "Temp"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "stochastic_kernel": "seleção uniforme entre observações reais válidas na janela",
+          "deterministic_control": "última observação real válida na janela"
+        },
+        "modes": {
+          "uniform_observation": {
+            "blocks": 20,
+            "status_counts": {
+              "collective_excess_certified": 20,
+              "no_collective_excess_certified": 0,
+              "inconclusive_between_bounds": 0
+            },
+            "certified_collective_fraction": 1.0,
+            "exactly_classified_fraction": 1.0,
+            "global_optimal_fraction": 0.5,
+            "delta_lower_median": 0.031070965803388077,
+            "delta_lower_mean": 0.040338114988553025,
+            "delta_lower_min": 0.0011396939107782482,
+            "delta_lower_max": 0.09368135953212141
+          },
+          "last_observation": {
+            "blocks": 20,
+            "status_counts": {
+              "collective_excess_certified": 0,
+              "no_collective_excess_certified": 20,
+              "inconclusive_between_bounds": 0
+            },
+            "certified_collective_fraction": 0.0,
+            "exactly_classified_fraction": 1.0,
+            "global_optimal_fraction": 1.0,
+            "delta_lower_median": 0.0,
+            "delta_lower_mean": 0.0,
+            "delta_lower_min": 0.0,
+            "delta_lower_max": 0.0
+          }
+        }
+      },
+      "renal_24h": {
+        "records_eligible": 3992,
+        "protocol": {
+          "input_window_hours": 24.0,
+          "block_size": 8,
+          "n_blocks": 20,
+          "seed": 20261213,
+          "parameters": [
+            "Creatinine",
+            "BUN",
+            "Urine"
+          ],
+          "quantization": {
+            "HR": 5.0,
+            "NISysABP": 10.0,
+            "RespRate": 2.0,
+            "Temp": 0.5,
+            "Creatinine": 0.1,
+            "BUN": 5.0,
+            "Urine": 100.0
+          },
+          "stochastic_kernel": "seleção uniforme entre observações reais válidas na janela",
+          "deterministic_control": "última observação real válida na janela"
+        },
+        "modes": {
+          "uniform_observation": {
+            "blocks": 20,
+            "status_counts": {
+              "collective_excess_certified": 17,
+              "no_collective_excess_certified": 3,
+              "inconclusive_between_bounds": 0
+            },
+            "certified_collective_fraction": 0.85,
+            "exactly_classified_fraction": 1.0,
+            "global_optimal_fraction": 0.85,
+            "delta_lower_median": 0.023655306331249393,
+            "delta_lower_mean": 0.02947103199021724,
+            "delta_lower_min": 0.0,
+            "delta_lower_max": 0.09627107708228927
+          },
+          "last_observation": {
+            "blocks": 20,
+            "status_counts": {
+              "collective_excess_certified": 0,
+              "no_collective_excess_certified": 20,
+              "inconclusive_between_bounds": 0
+            },
+            "certified_collective_fraction": 0.0,
+            "exactly_classified_fraction": 1.0,
+            "global_optimal_fraction": 1.0,
+            "delta_lower_median": 0.0,
+            "delta_lower_mean": 0.0,
+            "delta_lower_min": 0.0,
+            "delta_lower_max": 0.0
+          }
+        }
+      }
+    },
+    "interpretation": "sensibilidade por blocos; não é uma análise confirmatória independente"
+  },
+  "provenance": {
+    "outcomes_path": "physionet2012/data/Outcomes-a.txt",
+    "outcomes_sha256": "2613ea60ccda29f87571a7d6b09ad130858a8ccd66325bd073365925026883c2",
+    "set_a_archive": "physionet2012/data/set-a.zip",
+    "set_a_archive_sha256": "1433638192fda622e8bb11a4559b8af2dbb1c69f0e1c3b5b606cc12aabd0a4c5"
+  }
+}

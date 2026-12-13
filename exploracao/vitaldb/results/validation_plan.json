@@ -1,0 +1,31 @@
+{
+  "candidate_catalog_sha256": "72380a2b382536c665a6e7085c404a3dfb12cabf1a6096ac8e1d5097951f3758",
+  "candidate_generation_allowed": false,
+  "coverage_allocation": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "evaluate_every_frozen_candidate": true,
+  "exact_certificate_required_for_every_block": true,
+  "guided_selection_rule": "minimum_validation_mean_risk_then_lexicographic_allocation_among_certificate_guided_candidates",
+  "identifiers_emitted": false,
+  "protocol_sha256": "6b0b71b801075dc2198a96540b1500b526355e05e0251b73e8c2dc90087b3cef",
+  "random_baseline_selection_rule": "minimum_validation_mean_risk_then_lexicographic_allocation_among_seeded_random_candidates",
+  "status": "validation_plan_frozen",
+  "uniform_allocation": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ]
+}

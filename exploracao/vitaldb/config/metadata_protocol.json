@@ -1,0 +1,162 @@
+{
+  "protocol_status": "software_repaired_during_development_before_validation",
+  "amendment": {
+    "date": "2026-12-11",
+    "original_protocol_manifest_sha256": "2d7cf17f253e5a6b68fd9f549c0e46c4417484b6c875f6f59cbb39c79031a236",
+    "development_download_manifest_sha256": "46804907b7bd7edeed57d0b461a7d64bd0dc797406612c95a53ae3c1b67596df",
+    "values_downloaded_before_amendment": "development_map_tracks_only",
+    "targets_kernels_and_risks_computed_before_amendment": false,
+    "validation_or_confirmation_values_accessed": false,
+    "reason": "target_blind_capacity_audits_found_64_and_then_16_bits_structurally_too_identifying_for_an_overlap_endpoint",
+    "change": "replace_high_resolution_payloads_with_an_8_bit_packet_selection_and_quantization_budget",
+    "intermediate_16bit_protocol_sha256": "07f4ae5714ee5d742881781ef6c1edf17e4d871a7a1062ab50868ef654dfabe2",
+    "intermediate_16bit_manifest_sha256": "304ad6fe72d43c730fe7473eb5b989a3b3f0cb7a4032d19da265647c12f7fd9f",
+    "intermediate_16bit_snapshot_sha256": "6907d032f96129ad9dc88d0fb698e09289668a926d845941c28ab3845693e979",
+    "capacity_check": {
+      "phase_outputs_per_eight_subject_block": 240,
+      "uniform_occupancy_expected_collision_pairs_at_16_bits": "28680/65536",
+      "uniform_occupancy_expected_collision_pairs_at_8_bits": "28680/256",
+      "used_targets_or_risks": false
+    }
+  },
+  "software_repair": {
+    "date": "2026-12-11",
+    "pre_repair_protocol_sha256": "8f33c9a30c640011f27228953e12f72d0bbd419c8a288390b1c762a7403482b8",
+    "pre_repair_manifest_sha256": "2fa92ee35092a86761d239ab95d9aff3eb0568229834c64874500a1167baa770",
+    "pre_repair_solver_sha256": "8d89caf30a64505b23ac4dcd249094960f458d077d7c0abbbbaf2fd4b9dbef77",
+    "first_repair_solver_sha256": "be7f6e4311de17dadac67204c88c79d4f2dd0bdae198288310b731563b8d9506",
+    "first_repair_manifest_sha256": "d272c4397cc0771fb9709f548f7d58a34dca2ea71c7f43844419b026fbb6b1af",
+    "first_repair_snapshot_sha256": "ce51d1d1d04ce0f9d970e7af3b07e7d6d8d9884adbcf1d17f35bef3b4426c32c",
+    "repaired_solver_sha256": "2620ff5092e78badc15fe337ca9eab59f84498007002bfc6b12469d5bb8282fb",
+    "deviation_record_sha256": "38865c686ce69cc39cabd17f2bea25b8eda9e0f481024f56f3ff78464ab3964c",
+    "trigger": {
+      "completed_candidate_allocations_before_failure": 9,
+      "failing_allocation": [0, 1, 1, 2, 0, 1, 1, 2],
+      "zero_based_block_index": 19,
+      "rational_certificate_gap": "7618819888261177/3615154689266909014900388405760"
+    },
+    "second_trigger": {
+      "completed_candidate_allocations_before_failure": 28,
+      "failing_allocation": [0, 2, 1, 1, 0, 1, 2, 1],
+      "zero_based_block_index": 5,
+      "rational_certificate_gap": "15463985108407/21254267671160378822763425640"
+    },
+    "repair": "snap_only_numerical_proposals_near_exact_targets_recompute_exact_bayes_value_and_signed_subgradients_from_the_rational_prior_then_solve_the_active_system_over_rationals",
+    "acceptance_rule": "unchanged_exact_primal_dual_equality_with_zero_rational_gap",
+    "scientific_design_changed": false,
+    "development_targets_and_partial_risks_accessed_before_repair": true,
+    "validation_or_confirmation_values_accessed": false,
+    "restart_rule": "discard_all_results_from_both_interrupted_runs_and_recompute_all_development_candidates_under_the_repaired_frozen_solver"
+  },
+  "source": {
+    "name": "VitalDB Open Dataset",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "cases_url": "https://api.vitaldb.net/cases",
+    "tracks_url": "https://api.vitaldb.net/trks",
+    "cases_sha256": "d74684b4794b5095c32ca607ab5d6b1f8d04f888a607f4fd48470c8ffe885a0b",
+    "tracks_sha256": "82b31333be20ca912ded93f46bf3ae42db281da40515a9945acc57749da9ffd0"
+  },
+  "identity_unit": "subjectid",
+  "case_rule": "first_eligible_case_per_subject_by_caseid",
+  "target_blind_eligibility": {
+    "minimum_age_years": 18,
+    "minimum_operation_duration_seconds": 14400,
+    "required_track_groups": {
+      "map": ["Solar8000/ART_MBP", "Solar8000/FEM_MBP"],
+      "heart_rate": ["Solar8000/HR"],
+      "oxygen_saturation": ["Solar8000/PLETH_SPO2"]
+    }
+  },
+  "split": {
+    "algorithm": "sha256_salted_subjectid_mod_100",
+    "salt": "vitaldb-pom-intervention-20261211",
+    "development_buckets": [0, 39],
+    "validation_buckets": [40, 59],
+    "confirmation_buckets": [60, 99],
+    "block_order_algorithm": "sha256_salted_subjectid_lexicographic",
+    "block_order_salt": "vitaldb-pom-block-order-20261211"
+  },
+  "planned_target": {
+    "name": "intraoperative_hypotension_burden",
+    "window": "first_four_hours_from_opstart",
+    "definition": "fraction_of_one_minute_bins_with_median_invasive_map_below_65_mmHg",
+    "minimum_covered_minute_fraction": 0.75,
+    "valid_map_range_mm_hg": [20, 160],
+    "hypotension_threshold_mm_hg": 65,
+    "normalized_absolute_loss_scale": "1/20",
+    "status": "not_computed_during_metadata_audit"
+  },
+  "representation_budget": {
+    "primary_cost": "fixed_length_payload_bits",
+    "packet_count": 8,
+    "packet_duration_minutes": 30,
+    "scalar_per_packet": "median_invasive_map_in_one_selected_minute",
+    "total_payload_bits": 8,
+    "allowed_bits_per_packet": [0, 1, 2],
+    "zero_bits_means_packet_omitted": true,
+    "missing_value_uses_one_reserved_code_per_retained_packet": true,
+    "numeric_range_mm_hg": [20, 160],
+    "quantization": "uniform_endpoint_grid_with_half_up_rounding_after_clipping",
+    "one_bit_packet_semantics": "zero_is_missing_and_one_is_present_without_amplitude_information",
+    "comparability_rule": "sum_of_fixed_packet_code_lengths_must_equal_8_bits"
+  },
+  "stochastic_kernel": {
+    "phase_offsets_minutes": [0, 29],
+    "phase_distribution": "uniform_over_30_integer_offsets",
+    "sampling_rule": "for_phase_r_use_minute_r_within_each_30_minute_packet",
+    "phase_is_hidden_from_decoder": true,
+    "row_probability": "exact_empirical_frequency_among_30_phase_outputs",
+    "interpretation": "audit_subsampling_protocol_not_a_model_of_clinical_acquisition"
+  },
+  "development_policy": {
+    "development": "candidate_generation_and_witness_analysis",
+    "validation": "candidate_selection_and_hyperparameter_freezing",
+    "confirmation": "single_frozen_evaluation_only",
+    "confirmation_tracks_must_not_be_downloaded_before_freeze": true
+  },
+  "primary_comparison": {
+    "selected_method": "certificate_guided_bit_reallocation_beam_search",
+    "candidate_rule": {
+      "initial_allocation": [1, 1, 1, 1, 1, 1, 1, 1],
+      "move": "transfer_one_bit_between_two_packets_while_allowed_values_and_total_cost_hold",
+      "maximum_exact_candidate_evaluations": 50,
+      "beam_width": 5,
+      "random_search_seed": 20261211,
+      "development_permutation_seed": 20261212,
+      "confirmation_bootstrap_seed": 20261213,
+      "tie_break": "risk_then_lexicographic_bit_allocation"
+    },
+    "baselines": [
+      "uniform_1_bit_per_packet",
+      "random_cost_matched_search_with_50_evaluations_and_frozen_seeds",
+      "target_blind_coverage_weighted_bit_allocation",
+      "exhaustive_catalog_minimum_only_if_catalog_size_at_most_250"
+    ],
+    "confirmation_block_size": 8,
+    "confirmation_block_construction": "sha256_order_then_disjoint_consecutive_blocks",
+    "expected_complete_confirmation_blocks_from_metadata": 40,
+    "primary_estimand": "mean_paired_difference_in_exact_minimax_risk_selected_minus_uniform_across_disjoint_confirmation_blocks",
+    "success_rule": "two_sided_95_percent_block_bootstrap_interval_is_strictly_below_zero"
+  },
+  "diagnostic_controls": [
+    "fixed_phase_zero_removes_protocol_randomness",
+    "phase_revealed_with_separate_cost_accounting",
+    "target_permutation_within_development_only",
+    "full_trajectory_target_recomputed_independently_of_phase"
+  ],
+  "downstream_models": {
+    "status": "secondary_not_implied_by_minimax_result",
+    "models": ["ridge", "histogram_gradient_boosting"],
+    "metrics": ["mae", "rmse", "calibration_slope_by_target_decile"],
+    "comparison": "same_frozen_representations_and_same_training_subjects"
+  },
+  "scope_limits": [
+    "metadata access does not preserve a fully blinded confirmation cohort",
+    "development map values were downloaded before the target blind amendments but no targets kernels or risks were computed",
+    "validation and confirmation values remain unaccessed until their assigned stage",
+    "VitalDB is perioperative and does not validate ICU generalization",
+    "observed sampling gaps are not equivalent to clinical availability timestamps",
+    "predictive benefit requires a separate model evaluation"
+  ]
+}

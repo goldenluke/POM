@@ -1,0 +1,14 @@
+test_dimension (__main__.Tests.test_dimension) ... ok
+test_extreme (__main__.Tests.test_extreme) ... ok
+test_hybrid_random (__main__.Tests.test_hybrid_random) ... ok
+test_input (__main__.Tests.test_input) ... ok
+test_pair_bound (__main__.Tests.test_pair_bound) ... ok
+test_pair_random (__main__.Tests.test_pair_random) ... ok
+test_profile (__main__.Tests.test_profile) ... ok
+test_robust_vector_tv (__main__.Tests.test_robust_vector_tv) ... ok
+test_signed_capture (__main__.Tests.test_signed_capture) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.921s
+
+OK

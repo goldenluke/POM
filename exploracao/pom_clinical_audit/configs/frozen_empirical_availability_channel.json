@@ -1,0 +1,49 @@
+{
+  "calibration_records": 25,
+  "codec": {
+    "bins": 4,
+    "count_mode": "omit",
+    "identifier": "h6:q10:mean:count-omit:ordered",
+    "interval_hours": 6,
+    "nominal_payload_bits": 36,
+    "packet_order": "ordered",
+    "quantization_mm_hg": 10,
+    "statistics": [
+      "mean"
+    ]
+  },
+  "codec_sha256": "5a616053e56032f7bc8a6e5fb256c24ce4547d3c57810a350f7282b86c2cf43a",
+  "config_sha256": "ce51ff0f132cb7963651c8aec1c4e37d597151c607b390f9475215e0e474c009",
+  "confirmatory": false,
+  "estimator": "joint_empirical_mask_distribution_without_target",
+  "freeze_sequence": "codec_then_patient_partition_then_joint_masks_then_evaluation_targets",
+  "grace_minutes": 60,
+  "mask_distribution": {
+    "0111": {
+      "mass": "3/25",
+      "mass_float": 0.12
+    },
+    "1010": {
+      "mass": "1/25",
+      "mass_float": 0.04
+    },
+    "1011": {
+      "mass": "1/25",
+      "mass_float": 0.04
+    },
+    "1101": {
+      "mass": "2/25",
+      "mass_float": 0.08
+    },
+    "1111": {
+      "mass": "18/25",
+      "mass_float": 0.72
+    }
+  },
+  "packet_rule": "all_valid_events_in_each_six_hour_packet_stored_by_packet_end_plus_grace",
+  "seed_partition": 42001,
+  "selection_uses_target": false,
+  "source": "mimic_iv_demo",
+  "source_already_consulted": true,
+  "status": "frozen_after_target_blind_availability_calibration"
+}

@@ -1,0 +1,510 @@
+{
+  "analysis": "external multi-cohort validation of finite POM certificates",
+  "generated_on": "2026-12-10",
+  "common_protocol": {
+    "targets": {
+      "mortality_cohorts": "in-hospital mortality",
+      "challenge_2009": "official group H: acute hypotensive episode beginning in the one-hour forecast window",
+      "challenge_2015": "expert-adjudicated true alarm versus false alarm",
+      "challenge_2019": "any SepsisLabel == 1 at or after a clean 24-hour landmark"
+    },
+    "source_windows": {
+      "mortality_and_challenge_2019_hours": 24,
+      "challenge_2009_trailing_hours": 10,
+      "challenge_2015_pre_alarm_minutes": 5
+    },
+    "block_size": 8,
+    "seed": 20261210,
+    "stochastic_representation": "uniform selection among observed quantized events",
+    "deterministic_control": "last observed quantized event",
+    "quantization": {
+      "mortality_and_challenge_2019": {
+        "HR": 5.0,
+        "NISysABP": 10.0,
+        "RespRate": 2.0,
+        "Temp": 0.5,
+        "Creatinine": 0.1,
+        "BUN": 5.0,
+        "Urine": 100.0
+      },
+      "challenge_2009": {
+        "HR": 5.0,
+        "MAP": 5.0,
+        "SysABP": 10.0,
+        "DiasABP": 5.0,
+        "RespRate": 2.0,
+        "SpO2": 2.0
+      },
+      "challenge_2015": {
+        "ECG": 0.1,
+        "PLETH": 0.05,
+        "ABP": 5.0,
+        "RESP": 0.05
+      }
+    }
+  },
+  "cohorts": {
+    "challenge_2009_test_a_b": {
+      "status": "completed_open_external_cohort",
+      "source_records": 50,
+      "records_eligible": 50,
+      "outcome_counts": {"control_C": 31, "hypotension_H": 19},
+      "target": "official group H: acute hypotensive episode beginning in the one-hour forecast window",
+      "stratified_certificates": "100/100",
+      "simple_random_certificates": "99/100",
+      "simple_random_homogeneous_blocks": 1,
+      "disjoint_stratified_certificates": "4/4",
+      "disjoint_capacity_blocks": 4,
+      "deterministic_certificates": "0/100",
+      "sensitivity_certificates": {
+        "base_10h": "20/20",
+        "recent_2h": "20/20",
+        "hemodynamic_10h": "20/20",
+        "map_10h": "17/20"
+      },
+      "permutation": {
+        "blocks": 20,
+        "null_assignments": 1380,
+        "null_certificates": 1380,
+        "observed_delta_median": 0.04321273286762996,
+        "null_delta_median": 0.060841044595955386,
+        "median_one_sided_p": 0.7714285714285715,
+        "median_two_sided_p": 0.45714285714285713,
+        "median_e_pom_lower": -0.012023365879434648,
+        "median_z_pom_lower": -0.6437892895825535,
+        "blocks_e_pom_positive": 6,
+        "blocks_e_pom_negative": 14,
+        "blocks_observed_above_null_median": 4,
+        "complement_symmetry": {"pairs_audited": 700, "max_delta_difference_exact": "0", "status_mismatches": 0}
+      },
+      "aggregate_permutation": {
+        "blocks_disjoint": 4,
+        "joint_distribution": "Monte Carlo",
+        "observed_mean_delta_lower": 0.06914843511500003,
+        "null_mean_delta_lower": 0.06473615515783729,
+        "e_pom_lower": 0.004412279957162743,
+        "z_pom_lower": 0.4567747288994603,
+        "p_upper": 0.3203679632036796,
+        "p_lower": 0.6797320267973203,
+        "p_two_sided": 0.6407359264073592
+      },
+      "independent_lp": {
+        "block_identity_matches": true,
+        "classification_divergences": 0,
+        "max_global_difference": 6.995873597093194e-08,
+        "max_pair_difference": 3.0531133177191805e-16,
+        "max_delta_difference": 6.995873597093194e-08
+      },
+      "source_manifest_sha256": "90a1f89a5da9e56a2ce4d4b678079225c438f6f6594705fc4864b3ba3c743337",
+      "limitations": "50 test patients; records are reused in the 100-block analysis; only four disjoint stratified blocks are possible",
+      "artifacts": [
+        "physionet2012/results_challenge2009_100/results.json",
+        "physionet2012/results_challenge2009_100/independent_lp.json",
+        "physionet2012/results_challenge2009_aggregate/results.json"
+      ]
+    },
+    "challenge_2012_set_a": {
+      "status": "completed",
+      "records_eligible": 3994,
+      "stratified_certificates": "99/100",
+      "simple_random_certificates": "69/100",
+      "disjoint_stratified_certificates": "100/100",
+      "deterministic_certificates": "0/100",
+      "permutation": {
+        "blocks": 20,
+        "null_assignments": 1380,
+        "null_certificates": 1372,
+        "observed_delta_median": 0.05148641568803952,
+        "null_delta_median": 0.054307699780197526,
+        "median_one_sided_p": 0.6714285714285715,
+        "median_two_sided_p": 0.5428571428571428,
+        "median_e_pom_lower": -0.0063409818937727215,
+        "median_z_pom_lower": -0.3889426875390049,
+        "blocks_e_pom_positive": 8,
+        "blocks_e_pom_negative": 12,
+        "blocks_observed_above_null_median": 7,
+        "complement_symmetry": {"pairs_audited": 700, "max_delta_difference_exact": "0", "status_mismatches": 0}
+      },
+      "aggregate_permutation": {
+        "blocks_disjoint": 20,
+        "joint_distribution": "Monte Carlo",
+        "observed_mean_delta_lower": 0.0559157629343543,
+        "null_mean_delta_lower": 0.05847955799999098,
+        "e_pom_lower": -0.0025637950656366773,
+        "z_pom_lower": -0.5520835734410199,
+        "p_upper": 0.7118288171182882,
+        "p_lower": 0.2882711728827117,
+        "p_two_sided": 0.5765423457654234
+      },
+      "artifacts": [
+        "physionet2012/results_100/results.json",
+        "physionet2012/results_permutation_20_exact/results.json",
+        "physionet2012/results_set_a_aggregate/results.json"
+      ]
+    },
+    "challenge_2012_set_b": {
+      "status": "completed_external",
+      "records_eligible": 3988,
+      "stratified_certificates": "99/100",
+      "simple_random_certificates": "73/100",
+      "disjoint_stratified_certificates": "100/100",
+      "deterministic_certificates": "0/100",
+      "permutation": {
+        "blocks": 20,
+        "null_assignments": 1380,
+        "null_certificates": 1378,
+        "observed_delta_median": 0.05807861171960329,
+        "null_delta_median": 0.05379286727810055,
+        "median_one_sided_p": 0.4,
+        "median_two_sided_p": 0.5714285714285714,
+        "median_e_pom_lower": 0.004812254191092512,
+        "median_z_pom_lower": 0.2776220330685638,
+        "blocks_e_pom_positive": 14,
+        "blocks_e_pom_negative": 6,
+        "blocks_observed_above_null_median": 13,
+        "complement_symmetry": {"pairs_audited": 700, "max_delta_difference_exact": "0", "status_mismatches": 0}
+      },
+      "aggregate_permutation": {
+        "blocks_disjoint": 20,
+        "joint_distribution": "Monte Carlo",
+        "observed_mean_delta_lower": 0.05506537868616609,
+        "null_mean_delta_lower": 0.05609996944764146,
+        "e_pom_lower": -0.0010345907614753708,
+        "z_pom_lower": -0.24641792472497473,
+        "p_upper": 0.5968403159684031,
+        "p_lower": 0.4032596740325967,
+        "p_two_sided": 0.8065193480651934
+      },
+      "source_sha256": {
+        "set_b_zip": "54094c39631797af554ad4233164e004a699521351bd2f2bed50d6564ebc56dc",
+        "outcomes_b": "1305f29734da374a809483229a99f33a9230aa8d4fa74b1a2d6ad788136423d5"
+      },
+      "artifacts": [
+        "physionet2012/results_set_b_100/results.json",
+        "physionet2012/results_set_b_permutation_20_exact/results.json",
+        "physionet2012/results_set_b_aggregate/results.json"
+      ]
+    },
+    "challenge_2012_set_c": {
+      "status": "completed_external",
+      "records_eligible": 3993,
+      "stratified_certificates": "99/100",
+      "simple_random_certificates": "68/100",
+      "simple_random_homogeneous_blocks": 29,
+      "disjoint_stratified_certificates": "100/100",
+      "deterministic_certificates": "0/100",
+      "permutation": {
+        "blocks": 20,
+        "null_assignments": 1380,
+        "null_certificates": 1376,
+        "observed_delta_median": 0.06931707524837152,
+        "null_delta_median": 0.06292506064439733,
+        "median_one_sided_p": 0.4714285714285714,
+        "median_two_sided_p": 0.6,
+        "median_e_pom_lower": 0.005354271768396035,
+        "median_z_pom_lower": 0.25632393948519305,
+        "blocks_e_pom_positive": 11,
+        "blocks_e_pom_negative": 9,
+        "blocks_observed_above_null_median": 10,
+        "complement_symmetry": {"pairs_audited": 700, "max_delta_difference_exact": "0", "status_mismatches": 0}
+      },
+      "aggregate_permutation": {
+        "blocks_disjoint": 20,
+        "joint_distribution": "Monte Carlo",
+        "observed_mean_delta_lower": 0.05588860411912104,
+        "null_mean_delta_lower": 0.06130004265915421,
+        "e_pom_lower": -0.0054114385400331685,
+        "z_pom_lower": -1.126142303950373,
+        "p_upper": 0.8700129987001299,
+        "p_lower": 0.13008699130086993,
+        "p_two_sided": 0.26017398260173985
+      },
+      "source_sha256": {
+        "set_c_archive": "a4a56b95bcee4d50a3874fe298bf2998f2ed0dd98a676579573dc10419329ee1",
+        "outcomes_c": "0b32dcb7753c0f18f2f5fde498a28618b8879c5e527ce0dae8ad120dd7e205c9"
+      },
+      "artifacts": [
+        "physionet2012/results_set_c_100/results.json",
+        "physionet2012/results_set_c_permutation_20_exact/results.json",
+        "physionet2012/results_set_c_aggregate/results.json"
+      ]
+    },
+    "challenge_2015_stratified_sample": {
+      "status": "completed_open_external_sample",
+      "source_training_headers": 750,
+      "sampled_records": 175,
+      "records_eligible": 175,
+      "outcome_counts": {"false_alarm": 89, "true_alarm": 86},
+      "target": "expert-adjudicated true alarm versus false alarm",
+      "selection": "up to 20 records sampled without replacement per alarm-type x adjudication stratum with seed 20261210; smaller strata included in full",
+      "stratified_certificates": "97/100",
+      "simple_random_certificates": "92/100",
+      "simple_random_homogeneous_blocks": 0,
+      "disjoint_stratified_certificates": "20/21",
+      "disjoint_capacity_blocks": 21,
+      "deterministic_certificates": "0/100",
+      "sensitivity_certificates": {
+        "base_5min": "18/20",
+        "recent_2min": "19/20",
+        "ecg_5min": "19/20",
+        "non_ecg_5min": "17/20"
+      },
+      "permutation": {
+        "blocks": 20,
+        "null_assignments": 1380,
+        "null_certificates": 1294,
+        "observed_delta_median": 0.020218013036580246,
+        "null_delta_median": 0.02048642590051724,
+        "median_one_sided_p": 0.5428571428571428,
+        "median_two_sided_p": 0.6857142857142857,
+        "median_e_pom_lower": -0.00271194034921722,
+        "median_z_pom_lower": -0.22993037502386154,
+        "blocks_e_pom_positive": 8,
+        "blocks_e_pom_negative": 12,
+        "blocks_observed_above_null_median": 7,
+        "complement_symmetry": {"pairs_audited": 700, "max_delta_difference_exact": "0", "status_mismatches": 0}
+      },
+      "aggregate_permutation": {
+        "blocks_disjoint": 20,
+        "joint_distribution": "Monte Carlo",
+        "observed_mean_delta_lower": 0.021188712571050414,
+        "null_mean_delta_lower": 0.021750744261729044,
+        "e_pom_lower": -0.0005620316906786299,
+        "z_pom_lower": -0.16648150585184635,
+        "p_upper": 0.5547445255474452,
+        "p_lower": 0.4453554644535546,
+        "p_two_sided": 0.8907109289071092
+      },
+      "independent_lp": {
+        "block_identity_matches": true,
+        "classification_divergences": 0,
+        "max_global_difference": 1.080078734227996e-07,
+        "max_pair_difference": 4.163336342344337e-16,
+        "max_delta_difference": 1.0800787340545237e-07
+      },
+      "source_manifest_sha256": "620dda4de996d664be3e2e656a6f3adae368ad73e9d3fb8510dd69cb25c01fcf",
+      "limitations": "stratified sample of public training data; not the hidden test set and not representative of the original alarm-type distribution",
+      "artifacts": [
+        "physionet2012/results_challenge2015_100/results.json",
+        "physionet2012/results_challenge2015_100/independent_lp.json",
+        "physionet2012/results_challenge2015_aggregate/results.json"
+      ]
+    },
+    "challenge_2019_set_a": {
+      "status": "completed_open_external_cohort",
+      "source_records": 20336,
+      "records_eligible": 15596,
+      "outcome_counts": {"no_future_positive_label": 14631, "future_positive_label": 965},
+      "target": "any SepsisLabel == 1 at or after a clean 24-hour landmark",
+      "stratified_certificates": "100/100",
+      "simple_random_certificates": "38/100",
+      "simple_random_homogeneous_blocks": 62,
+      "disjoint_stratified_certificates": "99/100",
+      "deterministic_certificates": "0/100",
+      "permutation": {
+        "blocks": 20,
+        "null_assignments": 1380,
+        "null_certificates": 1380,
+        "observed_delta_median": 0.07705546460653812,
+        "null_delta_median": 0.0627590619339446,
+        "median_one_sided_p": 0.3857142857142857,
+        "median_two_sided_p": 0.6571428571428571,
+        "median_e_pom_lower": 0.005020828145842721,
+        "median_z_pom_lower": 0.3151523899340154,
+        "blocks_e_pom_positive": 13,
+        "blocks_e_pom_negative": 7,
+        "blocks_observed_above_null_median": 12,
+        "complement_symmetry": {"pairs_audited": 700, "max_delta_difference_exact": "0", "status_mismatches": 0}
+      },
+      "aggregate_permutation": {
+        "blocks_disjoint": 20,
+        "joint_distribution": "Monte Carlo",
+        "observed_mean_delta_lower": 0.05969740847683704,
+        "null_mean_delta_lower": 0.06285511330214728,
+        "e_pom_lower": -0.003157704825310241,
+        "z_pom_lower": -0.7476877505788961,
+        "p_upper": 0.773022697730227,
+        "p_lower": 0.22707729227077292,
+        "p_two_sided": 0.45415458454154584
+      },
+      "independent_lp": {
+        "block_identity_matches": true,
+        "classification_divergences": 0,
+        "max_global_difference": 7.771561172376096e-16,
+        "max_pair_difference": 1.942890293094024e-16,
+        "max_delta_difference": 8.257283745649602e-16
+      },
+      "source_inventory_sha256": "30c9db217e519d18bc6d4887df6409464386b0ca4a821625f36355a49cbfaca4",
+      "artifacts": [
+        "physionet2012/results_challenge2019_a_100/results.json",
+        "physionet2012/results_challenge2019_a_100/independent_lp.json",
+        "physionet2012/results_challenge2019_a_aggregate/results.json"
+      ]
+    },
+    "challenge_2019_set_b": {
+      "status": "completed_open_external_cohort",
+      "source_records": 20000,
+      "records_eligible": 14355,
+      "outcome_counts": {"no_future_positive_label": 13740, "future_positive_label": 615},
+      "target": "any SepsisLabel == 1 at or after a clean 24-hour landmark",
+      "stratified_certificates": "100/100",
+      "simple_random_certificates": "29/100",
+      "simple_random_homogeneous_blocks": 71,
+      "disjoint_stratified_certificates": "100/100",
+      "deterministic_certificates": "0/100",
+      "permutation": {
+        "blocks": 20,
+        "null_assignments": 1380,
+        "null_certificates": 1380,
+        "observed_delta_median": 0.06388727052027289,
+        "null_delta_median": 0.0625065077667554,
+        "median_one_sided_p": 0.5,
+        "median_two_sided_p": 0.6,
+        "median_e_pom_lower": 0.001353552931596641,
+        "median_z_pom_lower": 0.08615888420550366,
+        "blocks_e_pom_positive": 11,
+        "blocks_e_pom_negative": 9,
+        "blocks_observed_above_null_median": 10,
+        "complement_symmetry": {"pairs_audited": 700, "max_delta_difference_exact": "0", "status_mismatches": 0}
+      },
+      "aggregate_permutation": {
+        "blocks_disjoint": 20,
+        "joint_distribution": "Monte Carlo",
+        "observed_mean_delta_lower": 0.0675596779712847,
+        "null_mean_delta_lower": 0.06214091588198985,
+        "e_pom_lower": 0.005418762089294857,
+        "z_pom_lower": 1.140951012089354,
+        "p_upper": 0.12718728127187282,
+        "p_lower": 0.8729127087291271,
+        "p_two_sided": 0.25437456254374563
+      },
+      "independent_lp": {
+        "block_identity_matches": true,
+        "classification_divergences": 0,
+        "max_global_difference": 4.996003610813204e-16,
+        "max_pair_difference": 1.942890293094024e-16,
+        "max_delta_difference": 5.828670879282072e-16
+      },
+      "source_inventory_sha256": "27058cb3b5682168000816886170f1f5b9f5b059c535c4dffd4e661f3fc9dae0",
+      "artifacts": [
+        "physionet2012/results_challenge2019_b_100/results.json",
+        "physionet2012/results_challenge2019_b_100/independent_lp.json",
+        "physionet2012/results_challenge2019_b_aggregate/results.json"
+      ]
+    },
+    "mimic_iv_demo": {
+      "status": "completed_portability_demo",
+      "records_eligible": 88,
+      "outcome_counts": {"survived": 79, "died": 9},
+      "stratified_certificates": "20/20",
+      "simple_random_certificates": "63/100",
+      "simple_random_homogeneous_blocks": 37,
+      "deterministic_certificates": "0/100",
+      "permutation": {
+        "blocks": 20,
+        "null_assignments": 1380,
+        "null_certificates": 1380,
+        "observed_delta_median": 0.06718489924366117,
+        "null_delta_median": 0.06591501078722761,
+        "median_one_sided_p": 0.5285714285714285,
+        "median_two_sided_p": 0.45714285714285713,
+        "median_e_pom_lower": 0.000018334365804846542,
+        "median_z_pom_lower": 0.005163689685066447,
+        "blocks_e_pom_positive": 10,
+        "blocks_e_pom_negative": 10,
+        "blocks_observed_above_null_median": 9,
+        "complement_symmetry": {"pairs_audited": 700, "max_delta_difference_exact": "0", "status_mismatches": 0}
+      },
+      "aggregate_permutation": {
+        "blocks_disjoint": 2,
+        "joint_distribution": "exact",
+        "observed_mean_delta_lower": 0.051523019549218556,
+        "null_mean_delta_lower": 0.07687458331431904,
+        "e_pom_lower": -0.025351563765100484,
+        "z_pom_lower": -1.5227242498307647,
+        "p_upper": 0.9453061224489796,
+        "p_lower": 0.05551020408163265,
+        "p_two_sided": 0.1110204081632653
+      },
+      "limitations": "open 100-patient demo; 62 unique records in 160 stratified positions; not the full MIMIC-IV cohort",
+      "artifacts": [
+        "physionet2012/results_mimic_demo_20/results.json",
+        "physionet2012/results_mimic_demo_simple_100/results.json",
+        "physionet2012/results_mimic_demo_permutation_20_exact/results.json",
+        "physionet2012/results_mimic_demo_aggregate/results.json"
+      ]
+    },
+    "eicu_demo": {
+      "status": "completed_multicenter_demo",
+      "records_eligible": 1489,
+      "outcome_counts": {"survived": 1364, "died": 125},
+      "hospitals": 186,
+      "stratified_certificates": "100/100",
+      "simple_random_certificates": "46/100",
+      "simple_random_homogeneous_blocks": 52,
+      "disjoint_stratified_certificates": "30/30",
+      "deterministic_certificates": "0/100",
+      "permutation": {
+        "blocks": 20,
+        "null_assignments": 1380,
+        "null_certificates": 1372,
+        "observed_delta_median": 0.058038449682813416,
+        "null_delta_median": 0.048068856317345254,
+        "median_one_sided_p": 0.4,
+        "median_two_sided_p": 0.45714285714285713,
+        "median_e_pom_lower": 0.007893226803491901,
+        "median_z_pom_lower": 0.35103324365874733,
+        "blocks_e_pom_positive": 13,
+        "blocks_e_pom_negative": 7,
+        "blocks_observed_above_null_median": 14,
+        "complement_symmetry": {"pairs_audited": 700, "max_delta_difference_exact": "0", "status_mismatches": 0}
+      },
+      "aggregate_permutation": {
+        "blocks_disjoint": 20,
+        "joint_distribution": "Monte Carlo",
+        "observed_mean_delta_lower": 0.05539486517551444,
+        "null_mean_delta_lower": 0.05499949371841525,
+        "e_pom_lower": 0.00039537145709919036,
+        "z_pom_lower": 0.07538636006032756,
+        "p_upper": 0.4687531246875312,
+        "p_lower": 0.5313468653134686,
+        "p_two_sided": 0.9375062493750624
+      },
+      "within_site_replication": {
+        "block_size": 4,
+        "blocks_per_site": 10,
+        "sites_available": 186,
+        "sites_eligible": 29,
+        "sites_with_all_blocks_certified": 20,
+        "median_certificate_fraction": 1.0,
+        "minimum_certificate_fraction": 0.5,
+        "maximum_certificate_fraction": 1.0,
+        "deterministic_collective_certificates": 0
+      },
+      "limitations": "open demo; only 29 hospitals had at least two outcomes in each class for site-level blocks of four",
+      "artifacts": [
+        "physionet2012/results_eicu_demo_100/results.json",
+        "physionet2012/results_eicu_demo_simple_100/results.json",
+        "physionet2012/results_eicu_demo_disjoint_30/results.json",
+        "physionet2012/results_eicu_demo_permutation_20_exact/results.json",
+        "physionet2012/results_eicu_demo_sites/results.json",
+        "physionet2012/results_eicu_demo_aggregate/results.json"
+      ]
+    }
+  },
+  "not_executed": {
+    "mimic_iv_full": "requires individual PhysioNet credentialing, CITI training and signed DUA",
+    "eicu_full": "requires individual PhysioNet credentialing, CITI training and signed DUA"
+  },
+  "access_audit": {
+    "checked_on": "2026-12-10",
+    "mimic_iv_3_1_admissions_http_status_without_credentials": 403,
+    "eicu_2_0_patient_http_status_without_credentials": 403,
+    "local_filesystem": "open Challenge 2009 test signals, a reproducible Challenge 2015 training sample, MIMIC-IV Demo, eICU Demo, and both public Challenge 2019 training cohorts were materialized",
+    "challenge_2009_download_manifest_sha256": "90a1f89a5da9e56a2ce4d4b678079225c438f6f6594705fc4864b3ba3c743337",
+    "challenge_2015_download_manifest_sha256": "620dda4de996d664be3e2e656a6f3adae368ad73e9d3fb8510dd69cb25c01fcf",
+    "challenge_2019_download_manifest_sha256": "06d87016234af2ca7aaf544bb5c2a5098f17d43d7e26f79a079958ff8d5c8b09",
+    "challenge_2019_license_sha256": "bcdfcd4f31c790e30fb645dc36414907172405897adff329ad379eed85d12017"
+  },
+  "scientific_conclusion": "certificate frequency generalizes across acute-hypotension, mortality, adjudicated-alarm, and prospectively landmarked sepsis-label cohorts, but conditional outcome permutations yield similarly high certificate frequencies; the evidence supports computational portability and protocol-dependent geometry, not target-specific clinical information loss; the finite empirical problems are solved by linear programming and do not use or test the analytical heterogeneous-star theorem"
+}

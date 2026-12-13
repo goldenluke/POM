@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-11",
+  "classification": "development_software_deviation_before_validation",
+  "pre_repair_protocol_manifest_sha256": "2fa92ee35092a86761d239ab95d9aff3eb0568229834c64874500a1167baa770",
+  "pre_repair_solver_sha256": "8d89caf30a64505b23ac4dcd249094960f458d077d7c0abbbbaf2fd4b9dbef77",
+  "first_repair_solver_sha256": "be7f6e4311de17dadac67204c88c79d4f2dd0bdae198288310b731563b8d9506",
+  "first_repair_manifest_sha256": "d272c4397cc0771fb9709f548f7d58a34dca2ea71c7f43844419b026fbb6b1af",
+  "first_repair_snapshot_sha256": "ce51d1d1d04ce0f9d970e7af3b07e7d6d8d9884adbcf1d17f35bef3b4426c32c",
+  "repaired_solver_sha256": "2620ff5092e78badc15fe337ca9eab59f84498007002bfc6b12469d5bb8282fb",
+  "regression_test_sha256": "79fae2f1a8a1a2d8fa4412f03ab9e6028ef59536024dfb0b6292c52b5705425b",
+  "observed_gap": "7618819888261177/3615154689266909014900388405760",
+  "observed_gap_float": 2.107475653750542e-15,
+  "failing_allocation": [0, 1, 1, 2, 0, 1, 1, 2],
+  "zero_based_block_index": 19,
+  "completed_candidate_allocations_before_failure": 9,
+  "second_failure": {
+    "completed_candidate_allocations_before_failure": 28,
+    "failing_allocation": [0, 2, 1, 1, 0, 1, 2, 1],
+    "zero_based_block_index": 5,
+    "observed_gap": "15463985108407/21254267671160378822763425640",
+    "diagnosis": "The numerical signed-flow certificate and the exact Bayes value of the already rational prior differed slightly. The active decoder repair was using the former value as its equality right-hand side."
+  },
+  "diagnosis": "One numerical decoder coordinate differed from the exact target 31/240 by 1/57359998838173200. The dual proposal was already rational, but the unsnapped coordinate prevented the active exact linear-system repair from recognizing the correct vertex.",
+  "repair": "Numerical proposals within scale/10^10 of an exact target are snapped only as proposals. The Bayes value and signed subgradients are recomputed exactly from the rational prior by weighted medians. The active system is then solved over Fraction and accepted only when independent rational primal-dual verification returns gap exactly zero.",
+  "scientific_design_changed": false,
+  "acceptance_tolerance_changed": false,
+  "validation_or_confirmation_values_accessed": false,
+  "pre_repair_results_reused": false,
+  "first_repair_results_reused": false
+}

@@ -1,0 +1,12 @@
+{
+  "status": "superseded_after_second_development_reconstruction_failure",
+  "protocol_manifest_sha256": "d272c4397cc0771fb9709f548f7d58a34dca2ea71c7f43844419b026fbb6b1af",
+  "protocol_sha256": "4498c181373ea8c9c6823bced5147c3c0ffe123946fb8c39f5ae29d443a2402e",
+  "protocol_article_sha256": "1c2b56b52e7c7c3241ea148c40e5111d7b87464e73a19230c3b10a9aed7ca109",
+  "solver_sha256": "be7f6e4311de17dadac67204c88c79d4f2dd0bdae198288310b731563b8d9506",
+  "completed_candidate_allocations_before_failure": 28,
+  "failing_allocation": [0, 2, 1, 1, 0, 1, 2, 1],
+  "zero_based_block_index": 5,
+  "rational_certificate_gap": "15463985108407/21254267671160378822763425640",
+  "validation_or_confirmation_values_accessed": false
+}

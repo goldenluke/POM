@@ -1,0 +1,56 @@
+{
+  "codec": {
+    "bins": 4,
+    "count_mode": "omit",
+    "identifier": "h6:q10:mean:count-omit:ordered",
+    "interval_hours": 6,
+    "nominal_payload_bits": 36,
+    "packet_order": "ordered",
+    "quantization_mm_hg": 10,
+    "statistics": [
+      "mean"
+    ]
+  },
+  "freeze_sequence": "written_after_set_a_geometry_and_before_targets_or_external_sets",
+  "pre_freeze_config_sha256": "3134ef985718afc5ea8be8c66f28a362d08138a2993254731515f45778fbff38",
+  "ranking": [
+    "maximize_partial_mass_mean",
+    "maximize_pair_partial_overlap_mean",
+    "maximize_partial_shared_states",
+    "minimize_exclusive_mass_mean",
+    "maximize_deterministic_distinct_fraction",
+    "minimize_payload_bits",
+    "lexicographic_identifier"
+  ],
+  "selection_geometry": {
+    "blocks": 64,
+    "codec": "h6:q10:mean:count-omit:ordered",
+    "common_nonempty_mass_mean": 0.0,
+    "common_nonempty_states": 0.0,
+    "deterministic_distinct_fraction": 0.96875,
+    "exclusive_mass_mean": 0.8077468872070312,
+    "pair_partial_overlap_mean": 0.03578404017857143,
+    "partial_mass_mean": 0.18834686279296875,
+    "partial_mass_received_1": 0.03604888916015625,
+    "partial_mass_received_2": 0.074432373046875,
+    "partial_mass_received_3": 0.0580902099609375,
+    "partial_mass_received_4": 0.019775390625,
+    "partial_shared_states": 19.390625,
+    "partial_states_received_1": 9.25,
+    "partial_states_received_2": 7.75,
+    "partial_states_received_3": 2.140625,
+    "partial_states_received_4": 0.25,
+    "payload_bits": 36,
+    "states": 93.9375
+  },
+  "selection_source": "challenge_2012_set_a_geometry_partition",
+  "selection_uses_target": false,
+  "semantic_constraints": {
+    "bins": 4,
+    "interval_hours": 6,
+    "mask_observed": true,
+    "packet_order": "ordered",
+    "reason": "preserve temporal position and test partial overlap with one to three received packets"
+  },
+  "status": "frozen_after_target_blind_geometry_selection"
+}

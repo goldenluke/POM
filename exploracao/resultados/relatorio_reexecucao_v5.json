@@ -1,0 +1,61 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "cryptography": "46.0.4",
+  "runs": [
+    {
+      "script": "EMAR_SB_validacao.py",
+      "exit_code": 0,
+      "json_equal": true
+    },
+    {
+      "script": "EMAR_SB_verificacao_lp.py",
+      "exit_code": 0,
+      "json_equal": true
+    },
+    {
+      "script": "EMAR_SB_adversarial.py",
+      "exit_code": 0,
+      "json_equal": true
+    },
+    {
+      "script": "EMAR_SB_certificacao.py",
+      "exit_code": 0,
+      "json_equal": true
+    },
+    {
+      "script": "EMAR_SB_novas_verificacoes.py",
+      "exit_code": 0,
+      "json_equal": true
+    },
+    {
+      "script": "EMAR_SB_auditoria.py",
+      "exit_code": 0,
+      "json_equal": true
+    },
+    {
+      "script": "test_v2.py",
+      "exit_code": 0,
+      "json_equal": true
+    },
+    {
+      "script": "test_v3.py",
+      "exit_code": 0,
+      "json_equal": true
+    },
+    {
+      "script": "test_v4.py",
+      "exit_code": 0,
+      "json_equal": true
+    },
+    {
+      "script": "test_v5.py",
+      "exit_code": 0,
+      "json_equal": true
+    }
+  ],
+  "package_unchanged": true,
+  "all_equal": true,
+  "output_dir": "/mnt/data/emar5_reexecucao_final"
+}

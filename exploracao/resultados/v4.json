@@ -1,0 +1,12 @@
+{
+  "tests": 9,
+  "errors": 0,
+  "failures": 0,
+  "random_pair": 100,
+  "random_hybrid": 60,
+  "exact_hybrid": 47,
+  "profiles": 5,
+  "stress": 9,
+  "max_gap": "1/51254927548980",
+  "scope": "synthetic only"
+}

@@ -1,0 +1,21 @@
+test_chain (__main__.Tests.test_chain) ... ok
+test_collision_weights (__main__.Tests.test_collision_weights) ... ok
+test_disconnected (__main__.Tests.test_disconnected) ... ok
+test_fake_synthetic (__main__.Tests.test_fake_synthetic) ... ok
+test_invalid (__main__.Tests.test_invalid) ... ok
+test_joint_scaled_certificate (__main__.Tests.test_joint_scaled_certificate) ... ok
+test_joint_simplex_certificate (__main__.Tests.test_joint_simplex_certificate) ... ok
+test_ledger_rebound (__main__.Tests.test_ledger_rebound) ... ok
+test_lp_200 (__main__.Tests.test_lp_200) ... ok
+test_multiway_obstruction (__main__.Tests.test_multiway_obstruction) ... ok
+test_reverse (__main__.Tests.test_reverse) ... ok
+test_stochastic_disjoint (__main__.Tests.test_stochastic_disjoint) ... ok
+test_stochastic_identical (__main__.Tests.test_stochastic_identical) ... ok
+test_stochastic_random (__main__.Tests.test_stochastic_random) ... ok
+test_synthetic (__main__.Tests.test_synthetic) ... ok
+test_unrelated_graph_rebound (__main__.Tests.test_unrelated_graph_rebound) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.464s
+
+OK
